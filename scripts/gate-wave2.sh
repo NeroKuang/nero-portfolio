@@ -50,5 +50,7 @@ if grep -n 'demos.js' "$ROOT"/work/*.html; then
 fi
 echo "PASS"
 
+echo "== design-tokens-v3-check =="
+python3 "$ROOT/scripts/design-tokens-v3-check.py"
+
 echo "GATE WAVE2 PASS"
-exit 0
