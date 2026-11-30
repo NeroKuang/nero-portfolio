@@ -1,0 +1,764 @@
+:root {
+  --notify-ink: #142c3e;
+  --notify-muted: #526b7e;
+  --notify-paper: #f8fbfd;
+  --notify-line: #ccdae4;
+  --notify-accent: #176f85;
+  --notify-green: #14725f;
+  --notify-red: #b73741;
+  --notify-navy: #081a29;
+  --notify-cyan: #79d9ed;
+}
+
+body {
+  background: var(--notify-navy);
+}
+
+.notify-main {
+  background:
+    radial-gradient(ellipse at 82% 0%, rgba(36, 139, 170, 0.14), transparent 38rem),
+    var(--notify-navy);
+  color: #edf5fa;
+  font-family: "IBM Plex Sans", "Noto Sans TC", "PingFang TC", sans-serif;
+  line-height: 1.65;
+}
+
+.notify-main *,
+.notify-footer {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.notify-flow,
+.notify-wrap,
+.notify-guide,
+.notify-noscript {
+  width: min(100% - 4rem, 80rem);
+  margin-inline: auto;
+}
+
+.notify-flow {
+  display: grid;
+  grid-template-columns: 1fr 1.45fr;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem 0 1.5rem;
+  border-bottom: 1px solid #294154;
+}
+
+.notify-flow-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.notify-flow-mark {
+  flex: 0 0 44px;
+  color: var(--notify-cyan);
+}
+
+.notify-flow-label {
+  margin: 0 0 0.2rem;
+  color: #9eb8cb;
+  font: 0.7rem/1.5 "IBM Plex Mono", monospace;
+  letter-spacing: 0.12em;
+}
+
+.notify-flow-brand strong {
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.notify-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.notify-steps li {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.notify-step-number {
+  flex-shrink: 0;
+  color: var(--notify-cyan);
+  font: 0.75rem/1 "IBM Plex Mono", monospace;
+}
+
+.notify-steps strong,
+.notify-steps small {
+  display: block;
+}
+
+.notify-steps strong {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.notify-steps small {
+  margin-top: 0.15rem;
+  color: #9eb8cb;
+  font-size: 0.75rem;
+}
+
+.notify-app {
+  color: var(--notify-ink);
+}
+
+.notify-wrap {
+  padding: 2rem 0 1.5rem;
+}
+
+.notify-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 1.75rem;
+  color: #edf5fa;
+}
+
+.notify-head h1 {
+  max-width: 22ch;
+  margin: 0.45rem 0 0.65rem;
+  font-size: clamp(1.8rem, 3vw, 2.65rem);
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.notify-muted {
+  color: var(--notify-muted);
+}
+
+.notify-head .notify-muted {
+  max-width: 43rem;
+  margin: 0;
+  color: #a6becf;
+  font-size: 0.9rem;
+}
+
+.notify-kicker {
+  margin: 0;
+  color: var(--notify-cyan);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.notify-channel {
+  display: flex;
+  gap: 0.25rem;
+  padding: 0.3rem;
+  border: 1px solid #355468;
+  border-radius: 0.65rem;
+  background: #0f273a;
+}
+
+.notify-channel .notify-btn {
+  flex: 1 0 auto;
+  white-space: nowrap;
+  border-color: transparent;
+  background: transparent;
+  color: #bdd0dd;
+}
+
+.notify-channel .notify-btn[aria-pressed="true"] {
+  border-color: #85d6e5;
+  background: #b8edf5;
+  color: #113847;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.notify-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.1fr) minmax(0, 0.8fr);
+  gap: 1.25rem;
+  align-items: stretch;
+}
+
+.notify-grid.is-phone {
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  max-width: 66rem;
+  margin-inline: auto;
+}
+
+.notify-panel {
+  padding: 1.5rem;
+  border: 1px solid var(--notify-line);
+  border-radius: 0.9rem;
+  background: var(--notify-paper);
+  box-shadow: 0 10px 30px rgba(0, 9, 18, 0.1);
+}
+
+.notify-panel:has(.notify-phone) {
+  background: #e8f0f6;
+}
+
+.notify-grid > .notify-panel:last-child {
+  --notify-ink: #e4eff6;
+  --notify-muted: #a6bdce;
+  --notify-line: #355164;
+  --notify-paper: #112b3e;
+  --notify-green: #89e0c2;
+  --notify-red: #ffadb1;
+  color: var(--notify-ink);
+  border-color: #355164;
+  box-shadow: none;
+}
+
+.notify-panel h2 {
+  margin: 0 0 1rem;
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: -0.025em;
+}
+
+.notify-panel h2::before {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: var(--notify-muted);
+  font: 0.65rem/1.5 "IBM Plex Mono", monospace;
+  letter-spacing: 0.13em;
+  content: "01 / INPUT";
+}
+
+.notify-panel:has(.notify-phone) h2::before {
+  content: "02 / CHANNEL PREVIEW";
+}
+
+.notify-grid > .notify-panel:last-child h2::before {
+  color: var(--notify-cyan);
+  content: "03 / EVENT STREAM";
+}
+
+.notify-panel > .notify-muted {
+  margin: -0.35rem 0 1.25rem;
+  font-size: 0.875rem;
+}
+
+.notify-grid > .notify-panel:last-child > .notify-muted {
+  margin: 0;
+  padding: 1.5rem 1rem;
+  border: 1px dashed #4b677b;
+  border-radius: 0.55rem;
+  background: #0d2334;
+  line-height: 1.8;
+}
+
+.notify-source,
+.notify-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.notify-source {
+  padding: 0.3rem;
+  border: 1px solid var(--notify-line);
+  border-radius: 0.65rem;
+  background: #eaf1f6;
+}
+
+.notify-source .notify-btn {
+  flex: 1;
+  border-color: transparent;
+  background: transparent;
+}
+
+.notify-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.6rem 0.85rem;
+  border: 1px solid var(--notify-line);
+  border-radius: 0.45rem;
+  background: var(--notify-paper);
+  color: var(--notify-ink);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.4;
+  cursor: pointer;
+  transition: background-color 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.notify-btn.is-active,
+.notify-btn[aria-pressed="true"] {
+  border-color: var(--notify-accent);
+  background: #fff;
+  color: #12596b;
+  box-shadow: 0 2px 5px rgba(18, 61, 84, 0.08);
+}
+
+.notify-btn:hover {
+  border-color: #388ba3;
+  box-shadow: 0 0 0 1px #388ba3;
+}
+
+.notify-btn-primary {
+  width: 100%;
+  min-height: 52px;
+  margin-top: 0.35rem;
+  border-color: #176f85;
+  background: #176f85;
+  color: #fff;
+}
+
+.notify-btn-primary::after {
+  content: "→";
+  font: 1.2rem/1 "IBM Plex Mono", monospace;
+}
+
+.notify-btn-primary:hover {
+  border-color: #11566b;
+  background: #11566b;
+}
+
+.notify-main :focus-visible,
+.notify-footer a:focus-visible {
+  outline: 3px solid #0f7c96;
+  outline-offset: 3px;
+}
+
+.notify-field {
+  display: grid;
+  gap: 0.45rem;
+  margin: 1.25rem 0;
+}
+
+.notify-field label {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.notify-field input,
+.notify-field textarea {
+  width: 100%;
+  min-height: 48px;
+  border: 1px solid #b9cbd8;
+  border-radius: 0.45rem;
+  padding: 0.7rem 0.8rem;
+  background: #fff;
+  color: var(--notify-ink);
+  font: inherit;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.notify-field textarea {
+  min-height: 8rem;
+  resize: vertical;
+}
+
+.notify-field input:hover,
+.notify-field textarea:hover {
+  border-color: #5d8da7;
+}
+
+.notify-field:has(.notify-error:not(:empty)) input,
+.notify-field:has(.notify-error:not(:empty)) textarea {
+  border-color: var(--notify-red);
+  background: #fff8f8;
+}
+
+.notify-error {
+  color: var(--notify-red);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
+.notify-error:empty {
+  display: none;
+}
+
+.notify-phone {
+  position: relative;
+  width: min(100%, 22rem);
+  min-height: 33rem;
+  margin: 1.25rem auto 0.25rem;
+  overflow: hidden;
+  border: 0.5rem solid #122639;
+  border-radius: 2rem;
+  background: #dbe9f1;
+  box-shadow: 0 20px 35px rgba(18, 47, 67, 0.18), 0 0 0 1px #89a4b8;
+}
+
+.notify-phone::before {
+  position: absolute;
+  top: 0.6rem;
+  left: 50%;
+  width: 4.25rem;
+  height: 0.7rem;
+  border-radius: 99px;
+  background: #122639;
+  transform: translateX(-50%);
+  content: "";
+}
+
+.notify-phone.is-discord {
+  background: #1e1f22;
+  color: #f2f3f5;
+}
+
+.notify-lock {
+  min-height: 16rem;
+  padding: 1.5rem 0.85rem 1.15rem;
+  background:
+    radial-gradient(ellipse at 85% 10%, rgba(78, 202, 220, 0.4), transparent 65%),
+    linear-gradient(145deg, #163c59, #0b253c 70%);
+  color: #fff;
+}
+
+.is-discord .notify-lock {
+  background: linear-gradient(145deg, #424878, #222741 75%);
+}
+
+.notify-time {
+  display: block;
+  margin: 0.65rem 0 1.5rem;
+  text-align: center;
+  font: 3rem/1.25 "IBM Plex Sans", sans-serif;
+  font-weight: 400;
+  letter-spacing: -0.05em;
+  font-variant-numeric: tabular-nums;
+}
+
+.notify-banner {
+  padding: 0.9rem;
+  border: 1px solid #d4e6ee;
+  border-radius: 0.8rem;
+  background: #eff7fb;
+  color: #163449;
+  box-shadow: 0 6px 16px rgba(0, 14, 29, 0.1);
+  font-size: 0.8125rem;
+  line-height: 1.6;
+}
+
+.notify-banner small,
+.notify-banner strong {
+  display: block;
+}
+
+.notify-banner small {
+  margin-bottom: 0.35rem;
+  color: #4a677b;
+  font-size: 0.7rem;
+}
+
+.notify-banner strong {
+  margin-bottom: 0.2rem;
+  font-size: 0.875rem;
+}
+
+.notify-chat {
+  padding: 1rem 0.85rem 1.5rem;
+}
+
+.notify-chat-head {
+  padding-bottom: 0.8rem;
+  border-bottom: 1px solid #aec7d7;
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.notify-chat > .notify-muted {
+  margin: 1.25rem 0;
+  font-size: 0.8125rem;
+  text-align: center;
+}
+
+.is-discord .notify-chat-head {
+  border-color: #454851;
+}
+
+.is-discord .notify-chat > .notify-muted {
+  color: #b6bfcc;
+}
+
+.notify-message {
+  margin-top: 1rem;
+  padding: 1rem;
+  border: 1px solid #c1d5e2;
+  border-radius: 0.25rem 0.8rem 0.8rem;
+  background: #fff;
+  color: #18364b;
+  font-size: 0.875rem;
+  line-height: 1.7;
+}
+
+.notify-message p {
+  margin: 0.6rem 0;
+  white-space: pre-wrap;
+}
+
+.notify-message small {
+  display: block;
+  padding-top: 0.6rem;
+  border-top: 1px solid #d9e5ed;
+  color: #536c7f;
+  font-size: 0.75rem;
+}
+
+.is-discord .notify-message {
+  border-color: #454851;
+  background: #313338;
+  color: #f2f3f5;
+}
+
+.is-discord .notify-message small {
+  border-color: #4b4e57;
+  color: #bcc6d3;
+}
+
+.notify-log {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.notify-log li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: 0.7rem;
+  padding: 1.1rem 0;
+  border-bottom: 1px solid var(--notify-line);
+  line-height: 1.6;
+}
+
+.notify-log li:first-child {
+  padding-top: 0.25rem;
+}
+
+.notify-log strong {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.notify-log .notify-muted {
+  margin-top: 0.3rem;
+  font-size: 0.75rem;
+}
+
+.notify-log .notify-btn {
+  margin-top: 0.8rem;
+  border-color: #648da5;
+  background: #163a50;
+  color: #e4f3fa;
+}
+
+.notify-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.3rem 0.45rem;
+  border: 1px solid #356858;
+  border-radius: 0.35rem;
+  background: #12382f;
+  color: var(--notify-green);
+  font-family: "IBM Plex Mono", "Noto Sans TC", monospace;
+  font-size: 0.6875rem;
+  line-height: 1.5;
+}
+
+.notify-status::before {
+  flex: 0 0 4px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: currentColor;
+  content: "";
+}
+
+.notify-status.is-fail {
+  border-color: #8c5059;
+  background: #422932;
+  color: var(--notify-red);
+}
+
+.notify-guide {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem 2rem;
+  padding: 0.25rem 0 2rem;
+  color: #a6bdce;
+  font-size: 0.8125rem;
+}
+
+.notify-guide p {
+  flex: 1 1 32rem;
+  margin: 0;
+}
+
+.notify-guide span {
+  color: var(--notify-cyan);
+}
+
+.notify-noscript {
+  padding-bottom: 2rem;
+}
+
+.dk-finish {
+  width: min(100% - 2rem, 80rem);
+  margin: 0 auto 1.5rem;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid #9ad5d9;
+  background: #edf8f8;
+  color: #173b48;
+  font-family: "IBM Plex Sans", "Noto Sans TC", sans-serif;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.dk-finish p {
+  margin: 0.5rem 0 0;
+}
+
+.dk-finish a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: #176f85;
+  text-underline-offset: 0.2em;
+}
+
+.dk-finish a:focus-visible {
+  outline: 3px solid #0f7c96;
+  outline-offset: 3px;
+}
+
+.notify-footer {
+  padding: 1.25rem max(1rem, calc((100% - 80rem) / 2));
+  border-top: 1px solid #294154;
+  background: #061522;
+  color: #a6bdce;
+  font-family: "IBM Plex Sans", "Noto Sans TC", sans-serif;
+  font-size: 0.8125rem;
+  line-height: 1.8;
+  text-align: center;
+}
+
+@media (max-width: 1100px) {
+  .notify-flow {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .notify-steps {
+    max-width: 42rem;
+  }
+
+  .notify-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .notify-grid:not(.is-phone) > .notify-panel:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .notify-grid:not(.is-phone) .notify-log {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 1.5rem;
+  }
+
+  .notify-log li:first-child {
+    padding-top: 1.1rem;
+  }
+}
+
+@media (max-width: 700px) {
+  .notify-flow,
+  .notify-wrap,
+  .notify-guide,
+  .notify-noscript {
+    width: calc(100% - 2rem);
+  }
+
+  .notify-flow {
+    padding-top: 1.5rem;
+    gap: 1.1rem;
+  }
+
+  .notify-steps {
+    gap: 0.6rem;
+  }
+
+  .notify-steps li {
+    display: block;
+    padding-left: 0.6rem;
+    border-left: 1px solid #355468;
+  }
+
+  .notify-step-number {
+    display: block;
+    margin-bottom: 0.45rem;
+  }
+
+  .notify-steps small {
+    font-size: 0.6875rem;
+  }
+
+  .notify-wrap {
+    padding-top: 1.5rem;
+  }
+
+  .notify-head {
+    grid-template-columns: 1fr;
+    gap: 1.1rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .notify-head h1 {
+    font-size: clamp(1.65rem, 6.6vw, 2.1rem);
+  }
+
+  .notify-channel {
+    width: 100%;
+  }
+
+  .notify-grid,
+  .notify-grid.is-phone,
+  .notify-grid:not(.is-phone) .notify-log {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .notify-grid {
+    gap: 1rem;
+  }
+
+  .notify-panel {
+    padding: 1.25rem;
+  }
+
+  .notify-phone {
+    min-height: 31rem;
+  }
+
+  .notify-log .notify-muted {
+    font-size: 0.8125rem;
+  }
+
+  .notify-guide {
+    padding-bottom: 1.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .notify-btn {
+    transition: none;
+  }
+}

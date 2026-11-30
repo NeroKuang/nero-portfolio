@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>午刻便當即時推播示意 — Nero</title>
+  <meta name="description" content="虛構品牌午刻便當的訂單與聯絡表單即時推播流程示意。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/demo-kit.css">
+  <link rel="stylesheet" href="../css/demo-order-notify.css">
+</head>
+<body>
+  <header class="dk-bar" data-demo-bar></header>
+  <main class="notify-main">
+    <section class="notify-flow" aria-label="推播體驗流程">
+      <div class="notify-flow-brand">
+        <svg class="notify-flow-mark" width="44" height="44" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="42" height="42" rx="12" stroke="currentColor"/>
+          <path d="M11 22h7l4-9 4 18 4-9h3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div>
+          <p class="notify-flow-label">INSTANTPUSH / SANDBOX</p>
+          <strong>一份需求，一個即時通道。</strong>
+        </div>
+      </div>
+      <ol class="notify-steps">
+        <li><span class="notify-step-number" aria-hidden="true">01</span><div><strong>填寫表單</strong><small>訂便當／聯絡我們</small></div></li>
+        <li><span class="notify-step-number" aria-hidden="true">02</span><div><strong>手機預覽</strong><small>比較摘要與欄位</small></div></li>
+        <li><span class="notify-step-number" aria-hidden="true">03</span><div><strong>配送紀錄</strong><small>查看狀態與重試</small></div></li>
+      </ol>
+    </section>
+    <div data-demo-root></div>
+    <aside class="notify-guide" aria-label="操作提醒">
+      <p>試試頂列的不同情境：比較有無電話欄位，或模擬通道失敗後，在配送紀錄重試。</p>
+      <span>本機合成資料 · 無真實訊息／金流</span>
+    </aside>
+    <noscript><p class="notify-noscript">這個互動示意需要 JavaScript。啟用後即可試填表單、查看手機通知與重試配送；不會真的發送訊息。</p></noscript>
+  </main>
+  <div class="dk-finish" data-demo-finish hidden>
+    <strong>試玩完成</strong>
+    <p>你已送出兩種來源、比較欄位，並完成失敗重試。</p>
+    <p><a href="../work/order-notify.html">回案例說明</a></p>
+  </div>
+  <footer class="notify-footer" data-demo-disclaimer>
+    虛構品牌「午刻便當」・不會真的發訊息。Telegram／Discord 為擇一通道；LINE Notify 已停止服務。
+  </footer>
+  <script src="../js/demo-kit.js"></script>
+  <script src="../js/demo-order-notify.js"></script>
+</body>
+</html>
