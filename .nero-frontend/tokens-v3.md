@@ -1,3 +1,5 @@
+> **SoT（2026-11-30 已上線）**：實作色值以 `css/tokens.css` 為準（`--bg-2 #1c1f26`、`--line #2a2e36`、`--text/#ink #e8e6e1`、`--muted #9a9d96`、`--warn #e0b35a`、`--motion-fast/base/slow`）。下方表格若與 `tokens.css` 衝突，以 CSS 檔為準。Accent `#ef6450` 兩版一致。Opus SPEC 表保留作對比參考。
+
 # Tokens v3 — CSS 變數表
 
 - 實作檔：`css/tokens.css`（新檔；權威目錄＝既有 `css/`，與 `styles.css`／`demo-kit.css` 同層）
