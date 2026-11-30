@@ -1,0 +1,13 @@
+.DS_Store
+.env*
+.nero-frontend/preview-local/
+.nero-frontend/design-check-result.txt
+.nero-frontend/gate-result.txt
+
+# Nero / GitNexus local index (do not commit)
+.gitnexus/
+.claude/
+
+# Local-only design backups and browser tool output
+.nero-frontend/before-design/
+.manus/
