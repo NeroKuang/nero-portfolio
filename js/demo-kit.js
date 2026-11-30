@@ -203,7 +203,37 @@
     }, 6000);
   }
 
+
+  function icon(name, opts) {
+    opts = opts || {};
+    var ns = "http://www.w3.org/2000/svg";
+    var svg = document.createElementNS(ns, "svg");
+    svg.setAttribute("class", opts.className || "icon");
+    svg.setAttribute("aria-hidden", "true");
+    svg.setAttribute("focusable", "false");
+    svg.setAttribute("width", String(opts.size || 16));
+    svg.setAttribute("height", String(opts.size || 16));
+    var use = document.createElementNS(ns, "use");
+    var href = (opts.hrefBase || "../assets/icons/nero-icons.svg") + "#i-" + name;
+    use.setAttributeNS("http://www.w3.org/1999/xlink", "href", href);
+    use.setAttribute("href", href);
+    svg.appendChild(use);
+    return svg;
+  }
+
+  function ensureIconSprite(href) {
+    if (document.getElementById("nero-icon-sprite-link")) return;
+    var link = document.createElement("link");
+    link.id = "nero-icon-sprite-link";
+    link.rel = "preload";
+    link.as = "image";
+    link.href = href || "../assets/icons/nero-icons.svg";
+    link.type = "image/svg+xml";
+    document.head.appendChild(link);
+  }
+
   function boot(opts) {
+    ensureIconSprite(opts && opts.iconSprite);
     var root = document.querySelector("[data-demo-root]");
     if (!root) return null;
     document.body.classList.add("dk-body");
@@ -406,6 +436,8 @@
 
   global.NeroDemoKit = {
     el: el,
+    icon: icon,
+    ensureIconSprite: ensureIconSprite,
     storage: storage,
     dates: dates,
     router: router,

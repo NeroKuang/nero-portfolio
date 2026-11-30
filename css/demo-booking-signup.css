@@ -1,12 +1,16 @@
 :root {
-  --book-ink: #183f3b;
-  --book-muted: #5b716c;
-  --book-paper: #fffef9;
-  --book-sand: #f0eee3;
-  --book-coral: #a85b37;
-  --book-sea: #246e63;
-  --book-line: #d6dfd6;
-  --book-soft: #edf4ee;
+  --flavor-accent: #3fc9b4;
+  --flavor-accent-ink: #0c0d0f;
+  --flavor-glow: #3fc9b433;
+  --flavor-surface: #3fc9b40d;
+  --book-ink: #d7f3ec;
+  --book-muted: #8aa8a0;
+  --book-paper: #0e1413;
+  --book-sand: #15201d;
+  --book-coral: #e8935c;
+  --book-sea: #3fc9b4;
+  --book-line: #2a3c38;
+  --book-soft: #1a2824;
   --book-radius: 1.25rem;
 }
 
@@ -582,7 +586,7 @@
 }
 
 .booking-host :is(.booking-title, h2, h3) {
-  color: #fffef9;
+  color: var(--book-ink);
 }
 
 .booking-host .booking-kicker {

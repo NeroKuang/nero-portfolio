@@ -18,10 +18,10 @@
   var CATEGORIES = ["全部", "清潔", "廚用", "居家", "禮盒", "飲品"];
   var SHIP = 80;
   var THEMES = [
-    { id: "salt-warm", label: "鹽線暖色" },
+    { id: "salt-warm", label: "鹽線琥珀" },
     { id: "ink-night", label: "墨夜" },
     { id: "coastal", label: "海岸青" },
-    { id: "paper-minimal", label: "紙本極簡" },
+    { id: "paper-minimal", label: "石墨極簡" },
   ];
   var LAYOUTS = [
     { id: "grid", label: "網格" },

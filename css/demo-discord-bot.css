@@ -1,13 +1,17 @@
 .discord-demo {
-  --bot-bg: #18191d;
-  --bot-side: #222328;
-  --bot-panel: #2b2c33;
-  --bot-ink: #f0f0f5;
-  --bot-muted: #b3b4c1;
-  --bot-line: #3c3d47;
-  --bot-purple: #a8a1ff;
-  --bot-blue: #635bd9;
-  --bot-green: #69c59b;
+  --flavor-accent: #b3a6f0;
+  --flavor-accent-ink: #0c0d0f;
+  --flavor-glow: #b3a6f033;
+  --flavor-surface: #b3a6f00d;
+  --bot-bg: #121218;
+  --bot-side: #18181f;
+  --bot-panel: #1e1e28;
+  --bot-ink: #ebe8ff;
+  --bot-muted: #a8a6b8;
+  --bot-line: #2e2e3a;
+  --bot-purple: #b3a6f0;
+  --bot-blue: #8b83d9;
+  --bot-green: #7ee08a;
   background: var(--bot-bg);
   color: var(--bot-ink);
   font-family: "IBM Plex Sans", "Noto Sans TC", "PingFang TC", sans-serif;

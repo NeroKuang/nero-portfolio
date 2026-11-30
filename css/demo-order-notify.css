@@ -1,13 +1,17 @@
 :root {
-  --notify-ink: #142c3e;
-  --notify-muted: #526b7e;
-  --notify-paper: #f8fbfd;
-  --notify-line: #ccdae4;
-  --notify-accent: #176f85;
-  --notify-green: #14725f;
-  --notify-red: #b73741;
-  --notify-navy: #081a29;
-  --notify-cyan: #79d9ed;
+  --flavor-accent: #7ee08a;
+  --flavor-accent-ink: #0c0d0f;
+  --flavor-glow: #7ee08a33;
+  --flavor-surface: #7ee08a0d;
+  --notify-ink: #daf5de;
+  --notify-muted: #8aab94;
+  --notify-paper: #101816;
+  --notify-line: #2a3c34;
+  --notify-accent: #7ee08a;
+  --notify-green: #7ee08a;
+  --notify-red: #ff8a7a;
+  --notify-navy: #0a1210;
+  --notify-cyan: #7ee08a;
 }
 
 body {

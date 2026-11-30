@@ -1,16 +1,21 @@
 :root {
-  --studio-ink: #262823;
-  --studio-muted: #62645b;
-  --studio-paper: #f8f4eb;
-  --studio-card: #fffdf7;
-  --studio-line: #cec9bb;
-  --studio-moss: #3c5146;
-  --studio-clay: #9d412e;
+  --flavor-accent: #e8935c;
+  --flavor-accent-ink: #0c0d0f;
+  --flavor-glow: #e8935c33;
+  --flavor-surface: #e8935c0d;
+  --studio-ink: #f0e6d8;
+  --studio-muted: #a39a8c;
+  --studio-paper: #12100e;
+  --studio-card: #1a1714;
+  --studio-line: #3a342c;
+  --studio-moss: #7a9a84;
+  --studio-clay: #e8935c;
 }
 
 html { scroll-behavior: smooth; }
 
 .studio-site {
+  /* flavor: studio / warm-ember */
   background: var(--studio-paper);
   color: var(--studio-ink);
   font-family: "IBM Plex Sans", "Noto Sans TC", "PingFang TC", sans-serif;

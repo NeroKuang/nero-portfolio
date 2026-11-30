@@ -1,28 +1,34 @@
 /* 鹽線：生活選物示意。只作用於此 Demo；保留四種風格與三種商品版型。 */
 
 .shop-demo-page {
-  background: #f6f3ed;
-  color: #24221f;
-  font-family: "IBM Plex Sans", "Noto Sans TC", "PingFang TC", sans-serif;
+  --flavor-accent: #e2a54e;
+  --flavor-accent-ink: #0c0d0f;
+  --flavor-glow: #e2a54e33;
+  --flavor-surface: #e2a54e0d;
+  background: var(--bg-0, #0c0d0f);
+  color: var(--text, #e8e6e1);
+  font-family: var(--font, "IBM Plex Sans", "Noto Sans TC", sans-serif);
   line-height: 1.65;
 }
 
+/* salt-warm default = dark salt-amber */
 .shop-app,
-.pay-skin {
-  --shop-bg: #f6f3ed;
-  --shop-ink: #24221f;
-  --shop-muted: #72695f;
-  --shop-card: #fffdf8;
-  --shop-line: #ded8ce;
-  --shop-accent: #ad4b28;
-  --shop-accent-ink: #fffdf8;
-  --shop-ok: #38634b;
-  --shop-danger: #a5362e;
-  --shop-pending: #8a5a12;
-  --shop-thumb-a: #e9e1d4;
-  --shop-thumb-b: #cab69c;
-  --shop-object: #f9f4e8;
-  --shop-shadow: 0 12px 32px rgb(50 35 19 / 6%);
+.pay-skin,
+.shop-app[data-theme="salt-warm"] {
+  --shop-bg: #12100e;
+  --shop-ink: #f0e6d8;
+  --shop-muted: #a89a88;
+  --shop-card: #1a1714;
+  --shop-line: #3a342c;
+  --shop-accent: #e2a54e;
+  --shop-accent-ink: #0c0d0f;
+  --shop-ok: #7ee08a;
+  --shop-danger: #ff8a7a;
+  --shop-pending: #e0b35a;
+  --shop-thumb-a: #3a3228;
+  --shop-thumb-b: #2a241c;
+  --shop-object: #c4b49a;
+  --shop-shadow: 0 12px 32px rgb(0 0 0 / 35%);
   background: var(--shop-bg);
   color: var(--shop-ink);
   min-height: 70vh;
@@ -31,50 +37,54 @@
 
 .shop-app[data-theme="ink-night"],
 .pay-skin {
-  --shop-bg: #181c1d;
-  --shop-ink: #f3eee5;
-  --shop-muted: #b5b1a7;
-  --shop-card: #232929;
-  --shop-line: #404747;
+  --shop-bg: #101416;
+  --shop-ink: #e8eee9;
+  --shop-muted: #9aa6a1;
+  --shop-card: #181e20;
+  --shop-line: #2e383a;
   --shop-accent: #edaa78;
-  --shop-accent-ink: #211810;
+  --shop-accent-ink: #0c0d0f;
   --shop-ok: #a3d6b4;
   --shop-danger: #ffaaa0;
   --shop-pending: #f1c280;
-  --shop-thumb-a: #47504c;
-  --shop-thumb-b: #242c2b;
-  --shop-object: #c7c5b4;
-  --shop-shadow: 0 12px 32px rgb(0 0 0 / 12%);
+  --shop-thumb-a: #2a3432;
+  --shop-thumb-b: #1a2221;
+  --shop-object: #b8c0b4;
+  --shop-shadow: 0 12px 32px rgb(0 0 0 / 35%);
 }
 
 .shop-app[data-theme="coastal"] {
-  --shop-bg: #edf3f0;
-  --shop-ink: #193c3b;
-  --shop-muted: #5a706a;
-  --shop-card: #fcfefa;
-  --shop-line: #cbd9d2;
-  --shop-accent: #256967;
-  --shop-accent-ink: #fff;
-  --shop-ok: #286348;
-  --shop-danger: #9b332d;
-  --shop-pending: #855518;
-  --shop-thumb-a: #d3e2d9;
-  --shop-thumb-b: #90aba0;
-  --shop-object: #f1f5e8;
+  --shop-bg: #0e1413;
+  --shop-ink: #d7f0ea;
+  --shop-muted: #8aa8a0;
+  --shop-card: #15201d;
+  --shop-line: #2a3c38;
+  --shop-accent: #3fc9b4;
+  --shop-accent-ink: #0c0d0f;
+  --shop-ok: #7ee08a;
+  --shop-danger: #ff8a7a;
+  --shop-pending: #e0b35a;
+  --shop-thumb-a: #243832;
+  --shop-thumb-b: #1a2824;
+  --shop-object: #9ec4b8;
+  --shop-shadow: 0 12px 32px rgb(0 0 0 / 35%);
 }
 
 .shop-app[data-theme="paper-minimal"] {
-  --shop-bg: #f5f5f3;
-  --shop-ink: #222;
-  --shop-muted: #64645e;
-  --shop-card: #fff;
-  --shop-line: #d8d8d2;
-  --shop-accent: #222;
-  --shop-accent-ink: #fff;
-  --shop-ok: #38634b;
-  --shop-thumb-a: #e7e7e2;
-  --shop-thumb-b: #bfbfb5;
-  --shop-object: #fcfcf8;
+  --shop-bg: #121212;
+  --shop-ink: #e6e6e2;
+  --shop-muted: #9a9a94;
+  --shop-card: #1a1a1a;
+  --shop-line: #2e2e2c;
+  --shop-accent: #d4d4ce;
+  --shop-accent-ink: #0c0d0f;
+  --shop-ok: #7ee08a;
+  --shop-danger: #ff8a7a;
+  --shop-pending: #e0b35a;
+  --shop-thumb-a: #2c2c2a;
+  --shop-thumb-b: #222220;
+  --shop-object: #b8b8b0;
+  --shop-shadow: 0 12px 32px rgb(0 0 0 / 35%);
 }
 
 .shop-app :where(div, section, article, aside, form, input, select),
@@ -186,7 +196,7 @@
   left: 51%;
   border-radius: 42% 42% 18% 18% / 18% 18% 8% 8%;
   background: linear-gradient(90deg, #ded4bf, #faf6e9 30%, #e9e0ce 78%, #ccc0a9);
-  box-shadow: 15px 22px 20px rgb(85 64 37 / 20%), inset 0 1px 2px #fffdf8;
+  box-shadow: 15px 22px 20px rgb(85 64 37 / 20%), inset 0 1px 2px rgba(255,255,255,.12);
 }
 
 .shop-art-vessel::after {
@@ -362,10 +372,10 @@
   outline: 1px solid rgb(128 128 128 / 35%);
 }
 
-.shop-seg-btn[data-theme-swatch="salt-warm"] { --swatch-color: #c56d44; }
-.shop-seg-btn[data-theme-swatch="ink-night"] { --swatch-color: #687870; }
-.shop-seg-btn[data-theme-swatch="coastal"] { --swatch-color: #528e82; }
-.shop-seg-btn[data-theme-swatch="paper-minimal"] { --swatch-color: #bcbcb2; }
+.shop-seg-btn[data-theme-swatch="salt-warm"] { --swatch-color: #e2a54e; }
+.shop-seg-btn[data-theme-swatch="ink-night"] { --swatch-color: #edaa78; }
+.shop-seg-btn[data-theme-swatch="coastal"] { --swatch-color: #3fc9b4; }
+.shop-seg-btn[data-theme-swatch="paper-minimal"] { --swatch-color: #d4d4ce; }
 
 .shop-shell {
   display: grid;

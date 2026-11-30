@@ -1,15 +1,19 @@
 :root {
-  --sheet-ink: #192f49;
-  --sheet-muted: #586b80;
-  --sheet-line: #d9e3ee;
-  --sheet-paper: #fff;
-  --sheet-bg: #f0f4f9;
-  --sheet-blue: #245eab;
-  --sheet-navy: #183653;
-  --sheet-soft: #e9f1fb;
-  --sheet-success: #176445;
-  --phone-cream: #faf9f6;
-  --phone-clay: #705140;
+  --flavor-accent: #7ea7e0;
+  --flavor-accent-ink: #0c0d0f;
+  --flavor-glow: #7ea7e033;
+  --flavor-surface: #7ea7e00d;
+  --sheet-ink: #dce7f7;
+  --sheet-muted: #8fa3bc;
+  --sheet-line: #2a3648;
+  --sheet-paper: #141a24;
+  --sheet-bg: #0e1218;
+  --sheet-blue: #7ea7e0;
+  --sheet-navy: #1a2434;
+  --sheet-soft: #1a2434;
+  --sheet-success: #7ee08a;
+  --phone-cream: #1c1f26;
+  --phone-clay: #e8935c;
 }
 
 body.sheets-demo {
