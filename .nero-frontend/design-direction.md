@@ -1,3 +1,5 @@
+> **SUPERSEDED** by `design-direction-v3.md`（2026-11-30）。本檔保留作歷史；實作請依 v3。
+
 # Nero 全站設計強化
 
 保留原生 HTML／CSS／JavaScript 與既有 Vultr 部署，不新增後端、不上傳、不發布。本次包含首頁、公開價目、合作說明、六個案例介紹及六個獨立 Demo，共 15 頁。
