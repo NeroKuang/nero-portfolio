@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <!-- Abstract: open vertical void + light wedge -->
+  <path d="M24 20 H48 V80 H24" stroke="#111" stroke-width="3.5"/>
+  <path d="M52 20 L76 36 L52 52 Z" fill="#111"/>
+  <path d="M52 52 V80" stroke="#111" stroke-width="3.5"/>
+</svg>

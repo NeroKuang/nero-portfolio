@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Payment Ops Lab 示意 — Nero</title>
+  <meta name="description" content="多渠道金流權重路由、failover 與告警的合成示意。非正式客戶系統、無真實金流。">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://nero.nerooodevvv-workshoppp.com/work/payment-ops.html">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../assets/brand/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <meta name="theme-color" content="#06080d">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:site_name" content="Nero">
+  <meta property="og:title" content="Payment Ops Lab 示意 — Nero">
+  <meta property="og:description" content="多渠道金流權重路由、failover 與告警的合成示意。">
+  <meta property="og:url" content="https://nero.nerooodevvv-workshoppp.com/work/payment-ops.html">
+  <meta property="og:image" content="https://nero.nerooodevvv-workshoppp.com/assets/brand/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600;700&family=Noto+Sans+TC:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css?v=about-eng-1">
+  <link rel="stylesheet" href="../css/case-bridge.css">
+</head>
+<body class="page-case">
+  <a class="skip" href="#main">跳到主要內容</a>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" aria-label="Nero 首頁" href="../index.html">Nero</a>
+      <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-nav">選單</button>
+      <ul class="nav-links" id="site-nav" data-nav-links>
+        <li><a href="../index.html#catalog">服務目錄</a></li>
+        <li><a href="../index.html#cases">案例</a></li>
+        <li><a href="../about.html">關於</a></li>
+        <li><a href="../pricing.html">價目</a></li>
+        <li><a href="../process/">如何合作</a></li>
+      </ul>
+      <div class="nav-cta"><a class="btn btn-primary" href="../process/#contact">聊聊需求</a></div>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <a class="case-breadcrumb" href="../index.html#cases">← 回到所有案例</a>
+    <header class="page-hero">
+      <p class="eyebrow">CASE 07 / ENGINEERING LAB</p>
+      <p class="badge">工程履歷 · 金流營運</p>
+      <h1>Payment Ops Lab 示意</h1>
+      <p class="notice">非正式示意。權重路由、failover、告警日誌皆為瀏覽器合成資料，無真實金流。</p>
+    </header>
+
+    <div class="case-layout">
+      <div class="case-cover cover-payment">
+        <div class="cover-meta"><span>07 / PAYMENT OPS</span><span>合成示意</span></div>
+        <div class="cover-title">Payment Ops<small>多渠道路由與告警</small></div>
+        <div class="cover-bottom"><span>權重 · failover · mock alert</span><span aria-hidden="true">↗</span></div>
+      </div>
+      <section class="case-launch">
+        <h2>親手打掉一條渠道，看備援怎麼接。</h2>
+        <p class="muted">約 3–5 分鐘・3 個試玩點・桌機／手機皆可。進度存在瀏覽器。</p>
+        <p><a class="btn btn-primary" href="../demo/payment-ops.html">開啟完整示意</a></p>
+        <p class="hero-note">僅限示意操作，不會向收單機構或 Telegram 送出任何請求。</p>
+      </section>
+    </div>
+
+    <div class="case-details">
+      <section data-case-tour class="case-tour stack-lg">
+        <h2>試玩路線</h2>
+        <article data-tour-step class="card">
+          <button type="button" class="btn btn-ghost" data-tour-toggle>1. 依權重模擬請款</button>
+          <div data-tour-panel>
+            <p><strong>你會看到什麼：</strong>請款落到權重較高的合成渠道，並寫入 ops log。</p>
+            <p><strong>真案怎麼做：</strong>對應多渠道／第四方路由與成功率權重（類型化敘事）。</p>
+            <p><a href="../demo/payment-ops.html">打開示意</a></p>
+          </div>
+        </article>
+        <article data-tour-step class="card">
+          <button type="button" class="btn btn-ghost" data-tour-toggle>2. 打掉主渠道看 failover</button>
+          <div data-tour-panel hidden>
+            <p><strong>你會看到什麼：</strong>主渠道 DOWN 後，請求改走備援渠道。</p>
+            <p><strong>真案怎麼做：</strong>容錯與高可用維運的可說版本；細節不公開內部系統名。</p>
+            <p><a href="../demo/payment-ops.html">打開示意</a></p>
+          </div>
+        </article>
+        <article data-tour-step class="card">
+          <button type="button" class="btn btn-ghost" data-tour-toggle>3. 寫一筆 mock 告警</button>
+          <div data-tour-panel hidden>
+            <p><strong>你會看到什麼：</strong>告警出現在日誌，不會真的發 Telegram。</p>
+            <p><strong>真案怎麼做：</strong>營運監控與即時通道告警的示意邊界。</p>
+            <p><a href="../demo/payment-ops.html">打開示意</a></p>
+          </div>
+        </article>
+      </section>
+
+      <div class="prose case-story">
+        <section>
+          <h2>問題</h2>
+          <p>履歷上的金流深度，接案站原本只有「單一金流結帳」商城 demo，求職訪客看不出路由與營運面。</p>
+        </section>
+        <section>
+          <h2>做法</h2>
+          <p>用 Lab 把權重、failover、告警拆成可點的合成流程，並明確標示 MOCK。</p>
+        </section>
+        <section>
+          <h2>範圍邊界</h2>
+          <p>無真實金額、收單機構、客戶資料。成功率與計數為示意。</p>
+        </section>
+        <section>
+          <h2>相關</h2>
+          <p><a href="../about.html">關於／履歷錨點</a> · <a href="../index.html#cases">其他案例</a></p>
+        </section>
+      </div>
+    </div>
+    <div class="case-next">
+      <a href="../index.html#cases"><span>EXPLORE MORE</span>所有合成案例 ←</a>
+      <a href="erp-inventory.html"><span>NEXT DEMO</span>ERP 庫存對帳 →</a>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <strong class="footer-brand">Nero</strong>
+        <p class="footer-meta"><a href="../process/#contact">怎麼開始聊聊 →</a></p>
+        <p class="footer-channels"><span>Email</span> nero.kuang@gmail.com <span>·</span> <span>Discord</span> nero.kuang</p>
+        <p class="footer-profiles">
+          <a href="https://www.linkedin.com/in/nerokuang" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://www.cake.me/me/nero-kuang" rel="noopener noreferrer">Cake</a>
+          <a href="../about.html">關於</a>
+        </p>
+      </div>
+      <p class="muted"><a href="../pricing.html">價目</a> · <a href="../index.html">首頁</a></p>
+    </div>
+  </footer>
+  <script src="../js/main.js?v=about-eng-1"></script>
+  <script src="../js/case-tour.js"></script>
+</body>
+</html>

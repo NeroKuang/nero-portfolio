@@ -1,0 +1,186 @@
+/* Case intro bridge — between Orbit main site and full DemoBrandPage palettes.
+   Keeps dark chrome (like main), borrows brand accent／warmth (like Demo). */
+
+body.page-case[data-case-bridge] {
+  color-scheme: dark;
+}
+
+body.page-case[data-case-bridge]::before {
+  background-image:
+    linear-gradient(color-mix(in srgb, var(--accent) 5%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--accent) 5%, transparent) 1px, transparent 1px);
+}
+
+body.page-case[data-case-bridge] .btn-primary {
+  background: var(--gradient-cta);
+  color: var(--accent-ink);
+  box-shadow: 0 0 28px var(--glow);
+}
+
+body.page-case[data-case-bridge] .hero-orb,
+body.page-case[data-case-bridge] .poster-line {
+  /* case intros rarely use these; keep accent-driven if present */
+  border-color: color-mix(in srgb, var(--accent) 35%, transparent);
+}
+
+/* 北窗 — warm clay on dark */
+body.page-case[data-case-bridge="bei-chuang"] {
+  --bg-0: #0b0908;
+  --bg-1: #15110e;
+  --bg-2: #221a14;
+  --bg: var(--bg-0);
+  --bg-elev: var(--bg-1);
+  --bg-soft: var(--bg-2);
+  --line: #3a2e24;
+  --line-strong: #534336;
+  --text: #f0e6dc;
+  --ink: var(--text);
+  --muted: #a8907c;
+  --accent: #c4784a;
+  --accent-hover: #d48a5c;
+  --accent-ink: #1a120c;
+  --accent-soft: rgb(196 120 74 / 14%);
+  --silver: #d2c0b0;
+  --glow: rgb(196 120 74 / 28%);
+  --gradient-cta: linear-gradient(120deg, #d48a5c 0%, #c4784a 100%);
+  --flavor-accent: #c4784a;
+  --flavor-accent-ink: #1a120c;
+  --flavor-glow: rgb(196 120 74 / 22%);
+  --flavor-surface: rgb(196 120 74 / 8%);
+  --shadow: 0 18px 48px rgb(0 0 0 / 45%);
+}
+
+/* 沿岸 — far-sea on dark */
+body.page-case[data-case-bridge="coast-gathering"] {
+  --bg-0: #070b10;
+  --bg-1: #0c141c;
+  --bg-2: #152028;
+  --bg: var(--bg-0);
+  --bg-elev: var(--bg-1);
+  --bg-soft: var(--bg-2);
+  --line: #243848;
+  --line-strong: #355064;
+  --text: #e9f1f6;
+  --ink: var(--text);
+  --muted: #8aa3b5;
+  --accent: #5a8fad;
+  --accent-hover: #6ea3c0;
+  --accent-ink: #061018;
+  --accent-soft: rgb(90 143 173 / 14%);
+  --silver: #b7c9d6;
+  --glow: rgb(90 143 173 / 28%);
+  --gradient-cta: linear-gradient(120deg, #6ea3c0 0%, #3d6f8f 100%);
+  --flavor-accent: #5a8fad;
+  --flavor-accent-ink: #061018;
+  --flavor-glow: rgb(61 111 143 / 22%);
+  --flavor-surface: rgb(61 111 143 / 8%);
+  --shadow: 0 18px 48px rgb(0 0 0 / 45%);
+}
+
+/* 鹽線 — beach gray-blue on dark */
+body.page-case[data-case-bridge="salt-line"] {
+  --bg-0: #0a0a09;
+  --bg-1: #121411;
+  --bg-2: #1a1c18;
+  --bg: var(--bg-0);
+  --bg-elev: var(--bg-1);
+  --bg-soft: var(--bg-2);
+  --line: #2e322c;
+  --line-strong: #454a42;
+  --text: #ece8df;
+  --ink: var(--text);
+  --muted: #9aa094;
+  --accent: #6d7f8c;
+  --accent-hover: #8496a3;
+  --accent-ink: #0c1014;
+  --accent-soft: rgb(109 127 140 / 14%);
+  --silver: #c5cbc4;
+  --glow: rgb(109 127 140 / 26%);
+  --gradient-cta: linear-gradient(120deg, #8496a3 0%, #455560 100%);
+  --flavor-accent: #6d7f8c;
+  --flavor-accent-ink: #0c1014;
+  --flavor-glow: rgb(109 127 140 / 22%);
+  --flavor-surface: rgb(109 127 140 / 8%);
+  --shadow: 0 18px 48px rgb(0 0 0 / 45%);
+}
+
+/* 日安小窯 — kiln warmth on dark */
+body.page-case[data-case-bridge="ri-an-kiln"] {
+  --bg-0: #0c0a08;
+  --bg-1: #16120e;
+  --bg-2: #221c16;
+  --bg: var(--bg-0);
+  --bg-elev: var(--bg-1);
+  --bg-soft: var(--bg-2);
+  --line: #3a2f24;
+  --line-strong: #534336;
+  --text: #fff4e8;
+  --ink: var(--text);
+  --muted: #b39a82;
+  --accent: #d9783a;
+  --accent-hover: #e89258;
+  --accent-ink: #1a120c;
+  --accent-soft: rgb(217 120 58 / 14%);
+  --silver: #d9c4ae;
+  --glow: rgb(217 120 58 / 28%);
+  --gradient-cta: linear-gradient(120deg, #e89258 0%, #9a4a18 100%);
+  --flavor-accent: #d9783a;
+  --flavor-accent-ink: #1a120c;
+  --flavor-glow: rgb(217 120 58 / 22%);
+  --flavor-surface: rgb(217 120 58 / 8%);
+  --shadow: 0 18px 48px rgb(0 0 0 / 45%);
+}
+
+/* 午刻便當 — noon gold on dark */
+body.page-case[data-case-bridge="noon-bento"] {
+  --bg-0: #0c0b09;
+  --bg-1: #15130f;
+  --bg-2: #201c16;
+  --bg: var(--bg-0);
+  --bg-elev: var(--bg-1);
+  --bg-soft: var(--bg-2);
+  --line: #3a3428;
+  --line-strong: #524836;
+  --text: #f7f3e8;
+  --ink: var(--text);
+  --muted: #aea48e;
+  --accent: #c4a35a;
+  --accent-hover: #d4b56e;
+  --accent-ink: #1a160e;
+  --accent-soft: rgb(196 163 90 / 14%);
+  --silver: #d6ceb8;
+  --glow: rgb(196 163 90 / 26%);
+  --gradient-cta: linear-gradient(120deg, #d4b56e 0%, #6a5424 100%);
+  --flavor-accent: #c4a35a;
+  --flavor-accent-ink: #1a160e;
+  --flavor-glow: rgb(196 163 90 / 22%);
+  --flavor-surface: rgb(196 163 90 / 8%);
+  --shadow: 0 18px 48px rgb(0 0 0 / 45%);
+}
+
+/* 北窗 Bot — same family as 北窗, slightly deeper clay chrome */
+body.page-case[data-case-bridge="bei-chuang-bot"] {
+  --bg-0: #0a0807;
+  --bg-1: #14100d;
+  --bg-2: #1f1812;
+  --bg: var(--bg-0);
+  --bg-elev: var(--bg-1);
+  --bg-soft: var(--bg-2);
+  --line: #3a2e24;
+  --line-strong: #534336;
+  --text: #f3ebe1;
+  --ink: var(--text);
+  --muted: #a8907c;
+  --accent: #c4784a;
+  --accent-hover: #d48a5c;
+  --accent-ink: #1a120c;
+  --accent-soft: rgb(196 120 74 / 14%);
+  --silver: #d2c0b0;
+  --glow: rgb(196 120 74 / 28%);
+  --gradient-cta: linear-gradient(120deg, #d48a5c 0%, #8f4524 100%);
+  --flavor-accent: #c4784a;
+  --flavor-accent-ink: #1a120c;
+  --flavor-glow: rgb(196 120 74 / 22%);
+  --flavor-surface: rgb(196 120 74 / 8%);
+  --shadow: 0 18px 48px rgb(0 0 0 / 50%);
+}

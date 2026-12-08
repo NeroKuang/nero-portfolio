@@ -1,0 +1,19 @@
+/* 北窗工作室 — locked mix: A logo × B clay palette (2026-12-01) */
+:root, [data-brand="bei-chuang"] {
+  --bc-bg-0: #f3ebe1;
+  --bc-bg-1: #e8d5c4;
+  --bc-bg-2: #e0c4a8;
+  --bc-ink: #2a2118;
+  --bc-muted: #6b4a34;
+  --bc-accent: #c4784a;
+  --bc-accent-ink: #fff6ee;
+  --bc-line: #d7c0a8;
+  --bc-glow: rgb(196 120 74 / 22%);
+  --bc-font-display-zh: "Noto Serif TC", "Source Han Serif TC", serif;
+  --bc-font-display-en: "Cormorant Garamond", "Times New Roman", serif;
+  --bc-font-text: "Noto Sans TC", "PingFang TC", sans-serif;
+  /* dark application (optional surfaces / bot chrome) */
+  --bc-dark-0: #1a120c;
+  --bc-dark-1: #2a2118;
+  --bc-dark-ink: #f3ebe1;
+}

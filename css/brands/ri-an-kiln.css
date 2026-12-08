@@ -1,0 +1,64 @@
+/* RiAnKilnBrand → sheets-backend */
+:root, [data-brand="ri-an-kiln"] {
+  --rak-bg-0: #fff8ef;
+  --rak-bg-1: #f3d9b8;
+  --rak-bg-2: #e8a46a;
+  --rak-ink: #2a241c;
+  --rak-muted: #6a4e34;
+  --rak-accent: #d9783a;
+  /* links/labels on rice paper */
+  --rak-accent-text: #9a4a18;
+  --rak-line: #edd8bc;
+  --rak-font-display: Literata, "Noto Serif TC", serif;
+  --rak-font-text: "Noto Sans TC", "PingFang TC", sans-serif;
+}
+
+body[data-brand="ri-an-kiln"] {
+  --flavor-accent: var(--rak-accent);
+  --flavor-accent-ink: #fff8ef;
+  --flavor-glow: rgb(217 120 58 / 28%);
+  --flavor-surface: rgb(217 120 58 / 10%);
+  --sheet-ink: var(--rak-ink);
+  --sheet-muted: var(--rak-muted);
+  --sheet-line: var(--rak-line);
+  --sheet-paper: #fffaf3;
+  --sheet-bg: var(--rak-bg-0);
+  --sheet-blue: var(--rak-accent-text);
+  --sheet-navy: #3a2e24;
+  --sheet-soft: #f6e6d2;
+  --sheet-success: #5f8f6e;
+  --phone-cream: #fff3e4;
+  --phone-clay: var(--rak-accent);
+}
+body[data-brand="ri-an-kiln"] .dk-bar {
+  --dk-bar: #0c121c;
+  --dk-bar-text: #e8eef7;
+  --dk-bar-muted: #8b9bb0;
+  --dk-line: #243044;
+  --dk-accent: var(--rak-accent-text);
+  --bg-0: #06080d;
+  --bg-2: #141c2a;
+  --accent-ink: #fff8ef;
+}
+
+body.sheets-demo[data-brand="ri-an-kiln"] {
+  color: var(--sheet-ink);
+  background: linear-gradient(160deg, var(--rak-bg-0), var(--rak-bg-1) 70%, #f0d2b0);
+  font-family: var(--rak-font-text);
+}
+
+body[data-brand="ri-an-kiln"] .sheets-intro h1,
+body[data-brand="ri-an-kiln"] [data-view-title] {
+  font-family: var(--rak-font-display);
+}
+
+body[data-brand="ri-an-kiln"] .sheets-stage {
+  position: relative;
+}
+
+body[data-brand="ri-an-kiln"] .sheets-stage .rak-glow {
+  top: 30%;
+  width: 40%;
+  height: 40%;
+  opacity: 0.85;
+}

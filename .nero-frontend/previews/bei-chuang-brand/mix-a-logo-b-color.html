@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>北窗定稿混搭 — A Logo × B 色票</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Noto+Sans+TC:wght@400;500&family=Noto+Serif+TC:wght@600&display=swap" rel="stylesheet" />
+<style>
+ body{margin:0;background:#e8d5c4;color:#2a2118;font-family:"Noto Sans TC",sans-serif;line-height:1.55}
+ header{max-width:52rem;margin:0 auto;padding:1.4rem 1.2rem .4rem}
+ h1{font-family:"Noto Serif TC",serif;font-size:1.4rem;margin:0 0 .35rem}
+ p{margin:0;color:#6b4a34;max-width:40em}
+ .row{max-width:52rem;margin:1rem auto;padding:0 1.2rem;display:grid;gap:1rem}
+ @media(min-width:800px){.row{grid-template-columns:1.2fr .8fr}}
+ .card{background:#f3ebe1;border-radius:16px;padding:1.25rem;border:1px solid #d7c0a8}
+ .dark{background:#2a2118;color:#f3ebe1;border-color:#4a3426}
+ .lock{display:flex;gap:.9rem;align-items:center;margin:1rem 0}
+ .lock img{width:84px;height:84px}
+ .nm{font-family:"Noto Serif TC",serif;font-size:1.9rem}
+ .nm small{display:block;font-family:"Cormorant Garamond",serif;letter-spacing:.16em;font-size:.8rem;color:#c4784a;margin-top:.2rem}
+ .sw{display:flex;gap:.4rem}
+ .sw i{width:1.8rem;height:1.8rem;border-radius:6px;border:1px solid rgb(0 0 0 / 12%)}
+ .meta{max-width:52rem;margin:0 auto 2rem;padding:0 1.2rem;font-size:.9rem;color:#6b4a34}
+ .opts{max-width:52rem;margin:0 auto 2.5rem;padding:0 1.2rem;display:grid;gap:.5rem}
+ .opt{background:#f3ebe1;border:1px solid #d7c0a8;border-radius:10px;padding:.7rem .85rem}
+ .opt b{color:#c4784a}
+ .rec{outline:2px solid #2f6f5e;outline-offset:2px}
+</style>
+</head>
+<body>
+<header>
+  <h1>更正後：A Logo × B 色票</h1>
+  <p>符號用 A「墨縫」；地面／強調色用 B 暖陶土。左淺底應用、右深底反白應用。</p>
+</header>
+<div class="row">
+  <section class="card">
+    <div style="font-size:.72rem;letter-spacing:.12em;opacity:.7">LIGHT · BRAND PAGE</div>
+    <div class="lock">
+      <img src="sets/mix-a-logo-b-color.svg" alt="A logo on B clay" />
+      <div class="nm">北窗<small>NORTH WINDOW</small></div>
+    </div>
+    <div class="sw" aria-label="B色票">
+      <i style="background:#f3ebe1"></i><i style="background:#e0c4a8"></i><i style="background:#c4784a"></i><i style="background:#2a2118"></i>
+    </div>
+  </section>
+  <section class="card dark">
+    <div style="font-size:.72rem;letter-spacing:.12em;opacity:.7">DARK · OPTIONAL</div>
+    <div class="lock">
+      <img src="sets/mix-a-logo-b-color-on-dark.svg" alt="A logo reverse on dark" />
+      <div class="nm">北窗<small>NORTH WINDOW</small></div>
+    </div>
+  </section>
+</div>
+<p class="meta">若這版正確，回 1 鎖定並做 kit；不對再改。</p>
+<div class="opts">
+  <div class="opt rec"><b>1</b> 鎖定這版（A logo＋B 色）— 建議</div>
+  <div class="opt"><b>2</b> 還要再調（說明要改什麼）</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>午刻便當 — Q66 動效示意</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@500;700&family=Noto+Sans+TC:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#f7f3e8;color:#1f1c18;font-family:"Noto Sans TC",sans-serif;line-height:1.55}
+  header{max-width:72rem;margin:0 auto;padding:1.3rem 1.2rem .4rem}
+  h1{font-family:"IBM Plex Sans",sans-serif;font-size:1.35rem;margin:0 0 .35rem}
+  .lead{margin:0;color:#6e6558;max-width:48em}
+  .grid{max-width:72rem;margin:0 auto;padding:1rem 1.2rem 2rem;display:grid;gap:1rem}
+  @media(min-width:900px){.grid{grid-template-columns:repeat(3,1fr)}}
+  .card{border:1px solid #e0d6c0;border-radius:16px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+  .card.rec{outline:2px solid #2f6f5e;outline-offset:3px}
+  .hero{position:relative;min-height:220px;padding:1.15rem;background:linear-gradient(160deg,#f7f3e8,#ebe2cc 55%,#d8c49a);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+  .topline{font-size:.72rem;letter-spacing:.12em;opacity:.75;display:flex;justify-content:space-between;position:relative;z-index:1}
+  .badge{background:#2f6f5e;color:#fff;border-radius:999px;padding:.1rem .4rem;letter-spacing:0;font-weight:700}
+  .mark{position:relative;z-index:1;width:88px;height:88px}
+  .nm{position:relative;z-index:1;font-family:"IBM Plex Sans",sans-serif;font-weight:700;font-size:1.25rem}
+  .body{padding:1rem 1.1rem;background:#faf7f1;border-top:1px solid #e0d6c0;flex:1}
+  .body h2{margin:0 0 .3rem;font-size:1rem;font-family:"IBM Plex Sans",sans-serif}
+  .body p{margin:0;color:#6e6558;font-size:.9rem}
+  footer{max-width:72rem;margin:0 auto;padding:0 1.2rem 2rem;color:#6e6558;font-size:.9rem}
+  .sun{fill:#c4a35a}
+  @media (prefers-reduced-motion: no-preference){
+    .pulse .sun{animation:pulse 2.4s ease-in-out infinite}
+    .ping-ring{animation:ping 2.2s ease-out infinite}
+    .slide-bar{animation:slide 2.8s ease-in-out infinite}
+  }
+  @keyframes pulse{0%,100%{opacity:.55;transform:scale(.92)}50%{opacity:1;transform:scale(1.08)}}
+  @keyframes ping{0%{opacity:.55;transform:scale(.6)}70%,100%{opacity:0;transform:scale(1.6)}}
+  @keyframes slide{0%,100%{transform:translateX(-6px)}50%{transform:translateX(6px)}}
+  .ping-wrap{position:absolute;left:50%;top:28%;width:28px;height:28px;margin-left:-14px}
+  .ping-ring{position:absolute;inset:0;border:2px solid #c4a35a;border-radius:50%}
+</style>
+</head>
+<body>
+<header>
+  <h1>午刻便當 — Q66 動效／互動</h1>
+  <p class="lead">隱喻已鎖：格盤＋午點。減動時動畫關閉。請回 <strong>1／2／3</strong>。</p>
+</header>
+<section class="grid">
+  <article class="card rec">
+    <div class="hero pulse">
+      <div class="topline"><span>OPTION 1</span><span class="badge">建議</span></div>
+      <svg class="mark" viewBox="0 0 100 100" aria-hidden="true">
+        <rect x="20" y="36" width="60" height="40" rx="8" stroke="#1f1c18" fill="none" stroke-width="3.2"/>
+        <path d="M20 50 H80 M50 50 V76" stroke="#1f1c18" fill="none" stroke-width="2.4"/>
+        <circle class="sun" cx="50" cy="28" r="7"/>
+      </svg>
+      <div class="nm">午點輕脈衝</div>
+    </div>
+    <div class="body"><h2>1 — 午點輕脈衝</h2><p>小圓點呼吸；不搶通知內容，貼「午光」。</p></div>
+  </article>
+  <article class="card">
+    <div class="hero">
+      <div class="topline"><span>OPTION 2</span><span></span></div>
+      <div class="ping-wrap" aria-hidden="true"><div class="ping-ring"></div></div>
+      <svg class="mark" viewBox="0 0 100 100" aria-hidden="true">
+        <rect x="20" y="36" width="60" height="40" rx="8" stroke="#1f1c18" fill="none" stroke-width="3.2"/>
+        <path d="M20 50 H80 M50 50 V76" stroke="#1f1c18" fill="none" stroke-width="2.4"/>
+        <circle cx="50" cy="28" r="7" fill="#c4a35a"/>
+      </svg>
+      <div class="nm">推播涟漪</div>
+    </div>
+    <div class="body"><h2>2 — 推播涟漪</h2><p>貼 order-notify；易偏產品／科技感，須極克制。</p></div>
+  </article>
+  <article class="card">
+    <div class="hero">
+      <div class="topline"><span>OPTION 3</span><span></span></div>
+      <svg class="mark" viewBox="0 0 100 100" aria-hidden="true">
+        <rect x="20" y="36" width="60" height="40" rx="8" stroke="#1f1c18" fill="none" stroke-width="3.2"/>
+        <path class="slide-bar" d="M28 50 H72" stroke="#c4a35a" fill="none" stroke-width="3" stroke-linecap="round"/>
+        <path d="M50 50 V76" stroke="#1f1c18" fill="none" stroke-width="2.4"/>
+        <circle cx="50" cy="28" r="7" fill="#c4a35a"/>
+      </svg>
+      <div class="nm">格線微移</div>
+    </div>
+    <div class="body"><h2>3 — 格線微移</h2><p>格盤分隔線輕晃；家常趣味，稍易吵。</p></div>
+  </article>
+</section>
+<footer>可混搭，例如「1，推播成功時才用 2」。</footer>
+</body>
+</html>

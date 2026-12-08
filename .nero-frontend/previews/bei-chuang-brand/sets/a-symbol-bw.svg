@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <!-- Abstract: vertical volume + light slit entering from top-left -->
+  <rect x="22" y="18" width="56" height="64" stroke="#111" stroke-width="3.5"/>
+  <path d="M22 18 L50 42 L78 18" stroke="#111" stroke-width="3.5" stroke-linejoin="miter"/>
+  <path d="M36 18 V82" stroke="#111" stroke-width="3.5"/>
+  <circle cx="36" cy="30" r="3.2" fill="#111"/>
+</svg>

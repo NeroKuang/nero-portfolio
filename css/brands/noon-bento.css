@@ -1,0 +1,66 @@
+/* NoonBentoBrand → order-notify */
+:root, [data-brand="noon-bento"] {
+  --nb-bg-0: #f7f3e8;
+  --nb-bg-1: #ebe2cc;
+  --nb-bg-2: #d8c49a;
+  --nb-ink: #1f1c18;
+  --nb-muted: #5c5448;
+  --nb-accent: #c4a35a;
+  /* links/labels on noon light grounds */
+  --nb-accent-text: #6a5424;
+  --nb-line: #e0d6c0;
+  --nb-font-display: "IBM Plex Sans", "Noto Sans TC", sans-serif;
+  --nb-font-text: "Noto Sans TC", "PingFang TC", sans-serif;
+}
+
+body[data-brand="noon-bento"] {
+  --flavor-accent: var(--nb-accent);
+  --flavor-accent-ink: #1f1c18;
+  --flavor-glow: rgb(196 163 90 / 28%);
+  --flavor-surface: rgb(196 163 90 / 10%);
+  --notify-ink: var(--nb-ink);
+  --notify-muted: var(--nb-muted);
+  --notify-paper: #fffaf0;
+  --notify-line: var(--nb-line);
+  --notify-accent: var(--nb-accent-text);
+  --notify-green: #5f8f6e;
+  --notify-red: #b45a4a;
+  --notify-navy: var(--nb-bg-0);
+  --notify-cyan: var(--nb-accent-text);
+  background: var(--nb-bg-0);
+}
+body[data-brand="noon-bento"] .dk-bar {
+  --dk-bar: #0c121c;
+  --dk-bar-text: #e8eef7;
+  --dk-bar-muted: #8b9bb0;
+  --dk-line: #243044;
+  --dk-accent: var(--nb-accent-text);
+  --bg-0: #06080d;
+  --bg-2: #141c2a;
+  --accent-ink: #f7f3e8;
+}
+
+body[data-brand="noon-bento"] .notify-main {
+  background: linear-gradient(160deg, var(--nb-bg-0), var(--nb-bg-1) 60%, #e5d7b4);
+  color: var(--nb-ink);
+  font-family: var(--nb-font-text);
+}
+
+body[data-brand="noon-bento"] .notify-chat-head,
+body[data-brand="noon-bento"] h1,
+body[data-brand="noon-bento"] .notify-flow strong {
+  font-family: var(--nb-font-display);
+}
+
+body[data-brand="noon-bento"] .notify-banner.nb-stage {
+  position: relative;
+  overflow: hidden;
+}
+body[data-brand="noon-bento"] .notify-banner .nb-ripple {
+  top: 50%;
+  left: 1.2rem;
+  width: 28px;
+  height: 28px;
+  margin-left: 0;
+  transform: translateY(-50%);
+}

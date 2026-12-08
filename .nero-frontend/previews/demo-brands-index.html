@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Demo 五品牌識別總表</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@500;700&family=Noto+Sans+TC:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#111;color:#eee;font-family:"Noto Sans TC",sans-serif;line-height:1.55}
+  header{max-width:78rem;margin:0 auto;padding:1.4rem 1.2rem .5rem}
+  h1{font-family:"IBM Plex Sans",sans-serif;font-size:1.45rem;margin:0 0 .4rem}
+  .lead{margin:0;color:#9a948a;max-width:50em}
+  .grid{max-width:78rem;margin:0 auto;padding:1rem 1.2rem 2.5rem;display:grid;gap:1rem}
+  @media(min-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+  @media(min-width:1200px){.grid{grid-template-columns:repeat(3,1fr)}}
+  a.card{display:flex;flex-direction:column;text-decoration:none;color:inherit;border-radius:16px;overflow:hidden;border:1px solid #333;background:#1a1a1a;min-height:220px;transition:transform .2s,border-color .2s}
+  a.card:hover,a.card:focus-visible{border-color:#888;transform:translateY(-2px);outline:none}
+  .swatch{flex:1;min-height:120px;padding:1rem;display:flex;flex-direction:column;justify-content:space-between}
+  .name{font-family:"IBM Plex Sans",sans-serif;font-weight:700;font-size:1.15rem}
+  .name small{display:block;font-size:.72rem;letter-spacing:.08em;opacity:.75;margin-top:.25rem;font-weight:500;font-family:"Noto Sans TC",sans-serif}
+  .meta{padding:.9rem 1rem 1.05rem;background:#141414;border-top:1px solid #2a2a2a;font-size:.86rem;color:#a39b90}
+  .meta strong{color:#eee;font-weight:600}
+  footer{max-width:78rem;margin:0 auto;padding:0 1.2rem 2rem;color:#7a7368;font-size:.88rem}
+</style>
+</head>
+<body>
+<header>
+  <h1>Demo 五品牌識別總表</h1>
+  <p class="lead">全部 LOCKED（2026-12-01）。點卡片開對應 kit（埠 9876）。</p>
+</header>
+<section class="grid">
+  <a class="card" href="bei-chuang-brand/kit/index.html">
+    <div class="swatch" style="background:linear-gradient(160deg,#f3ebe1,#e0c4a8 55%,#c4784a)">
+      <div class="name" style="color:#2a2118">北窗工作室<small>A logo × B 暖陶土</small></div>
+    </div>
+    <div class="meta"><strong>onepager / bot</strong> · Noto Serif／Cormorant</div>
+  </a>
+  <a class="card" href="coast-gathering-brand/kit/index.html">
+    <div class="swatch" style="background:linear-gradient(160deg,#e8f4f1,#9ad4c8 50%,#2a9b8a)">
+      <div class="name" style="color:#0f2e2a">沿岸小聚<small>C 水痕小聚＋波浪</small></div>
+    </div>
+    <div class="meta"><strong>event-landing</strong> · 波浪動畫</div>
+  </a>
+  <a class="card" href="salt-line-brand/kit/index.html">
+    <div class="swatch" style="background:linear-gradient(160deg,#ece8df,#d9d0c0 55%,#6d7f8c)">
+      <div class="name" style="color:#1c1914">鹽線<small>A 岸線細鹽＋沙痕</small></div>
+    </div>
+    <div class="meta"><strong>shop-checkout</strong> · DM Sans · 顆粒／長沙痕</div>
+  </a>
+  <a class="card" href="ri-an-kiln-brand/kit/index.html">
+    <div class="swatch" style="background:linear-gradient(160deg,#fff8ef,#f3d9b8 55%,#e8a46a)">
+      <div class="name" style="color:#2a241c">日安小窯<small>B 窯章＋窯口微光</small></div>
+    </div>
+    <div class="meta"><strong>sheets-backend</strong> · Literata</div>
+  </a>
+  <a class="card" href="noon-bento-brand/kit/index.html">
+    <div class="swatch" style="background:linear-gradient(160deg,#f7f3e8,#ebe2cc 55%,#d8c49a)">
+      <div class="name" style="color:#1f1c18">午刻便當<small>B+C 圓章三分格＋涟漪</small></div>
+    </div>
+    <div class="meta"><strong>order-notify</strong> · IBM Plex</div>
+  </a>
+</section>
+<footer>下一步：套進 Demo／CaseHoverBleed／鹽線四主題 — 待你選。</footer>
+</body>
+</html>

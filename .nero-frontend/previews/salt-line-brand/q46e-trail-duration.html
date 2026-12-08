@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Q46e 沙痕殘留時間</title>
+<style>
+  :root{--ink:#1c1914;--muted:#6b5e4a;--line:#d0cbc0}
+  body{margin:0;font-family:"Noto Sans TC",sans-serif;background:#e5e1d8;color:var(--ink);line-height:1.55}
+  header{max-width:52rem;margin:0 auto;padding:1.25rem 1.2rem .4rem}
+  h1{font-size:1.25rem;margin:0 0 .35rem}
+  p{margin:0;color:var(--muted)}
+  .controls{max-width:52rem;margin:0 auto;padding:0 1.2rem .8rem;display:flex;flex-wrap:wrap;gap:.5rem}
+  .controls button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .75rem;font:inherit;cursor:pointer}
+  .controls button[aria-pressed="true"]{outline:2px solid #2f6f5e;outline-offset:1px;background:#f3f7f4}
+  .stage-wrap{max-width:52rem;margin:0 auto;padding:0 1.2rem 1rem}
+  .stage{position:relative;height:280px;border-radius:16px;overflow:hidden;border:1px solid var(--line);
+    background:linear-gradient(160deg,#ece8df,#d5d0c6 55%,#c8d0d6)}
+  .stage::before{content:"";position:absolute;inset:0;opacity:.32;mix-blend-mode:multiply;pointer-events:none;
+    background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-size:160px 160px}
+  canvas{position:absolute;inset:0;width:100%;height:100%}
+  .label{position:absolute;z-index:2;left:1rem;bottom:1rem;font-size:.85rem;color:var(--muted);background:rgb(255 255 255 / 55%);padding:.35rem .55rem;border-radius:8px}
+  .opts{max-width:52rem;margin:0 auto 2.4rem;padding:0 1.2rem;display:grid;gap:.55rem}
+  .opt{background:#fff;border:1px solid #e0d6c4;border-radius:10px;padding:.75rem .9rem}
+  .opt b{color:#6d7f8c}
+  .rec{outline:2px solid #2f6f5e;outline-offset:2px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Q46e｜沙痕要留多久？</h1>
+  <p>已定要做。上一版消太快。先用按鈕切時長試玩，再回數字鎖定。</p>
+</header>
+<div class="controls" role="group" aria-label="試玩時長">
+  <button type="button" data-decay="0.955" data-cap="180">短（舊）</button>
+  <button type="button" data-decay="0.978" data-cap="320" aria-pressed="true">中長（建議）</button>
+  <button type="button" data-decay="0.988" data-cap="480">長</button>
+  <button type="button" data-decay="0.994" data-cap="700">很長</button>
+</div>
+<div class="stage-wrap">
+  <div class="stage" id="stage">
+    <canvas id="c"></canvas>
+    <div class="label" id="label">目前：中長 · 約數秒才淡掉</div>
+  </div>
+</div>
+<div class="opts">
+  <div class="opt"><b>1</b> 短（接近舊實驗）</div>
+  <div class="opt rec"><b>2</b> 中長（建議）</div>
+  <div class="opt"><b>3</b> 長</div>
+  <div class="opt"><b>4</b> 很長（幾乎像刮痕暫留）</div>
+</div>
+<script>
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const stage = document.getElementById('stage');
+  const canvas = document.getElementById('c');
+  const ctx = canvas.getContext('2d');
+  const label = document.getElementById('label');
+  const dpr = Math.min(devicePixelRatio || 1, 2);
+  let decay = 0.978, cap = 320, pts = [], last = null;
+  const names = {'0.955':'短（舊）','0.978':'中長（建議）','0.988':'長','0.994':'很長'};
+  function resize(){
+    const r = stage.getBoundingClientRect();
+    canvas.width = Math.floor(r.width * dpr);
+    canvas.height = Math.floor(r.height * dpr);
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+  }
+  resize(); addEventListener('resize', resize);
+  document.querySelectorAll('.controls button').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.controls button').forEach(b => b.setAttribute('aria-pressed','false'));
+      btn.setAttribute('aria-pressed','true');
+      decay = parseFloat(btn.dataset.decay);
+      cap = parseInt(btn.dataset.cap,10);
+      label.textContent = '目前：' + names[btn.dataset.decay];
+      pts = []; last = null;
+    });
+  });
+  if (reduce) { label.textContent = '減動開啟：不畫沙痕'; return; }
+  function add(x,y){
+    pts.push({x,y,a:0.62,r:1.1+Math.random()*2.4});
+    if (pts.length > cap) pts.shift();
+  }
+  function onMove(cx,cy){
+    const r = stage.getBoundingClientRect();
+    const x = cx-r.left, y = cy-r.top;
+    if (last){
+      const dx=x-last.x, dy=y-last.y, dist=Math.hypot(dx,dy);
+      const steps=Math.min(10, Math.floor(dist/2.5));
+      for(let i=1;i<=steps;i++){
+        const t=i/steps;
+        add(last.x+dx*t+(Math.random()-.5)*1.8, last.y+dy*t+(Math.random()-.5)*1.8);
+      }
+    }
+    add(x,y); last={x,y};
+  }
+  stage.addEventListener('pointermove', e => onMove(e.clientX,e.clientY));
+  stage.addEventListener('pointerleave', () => { last=null; });
+  stage.addEventListener('pointerdown', e => stage.setPointerCapture(e.pointerId));
+  function tick(){
+    const w=canvas.width/dpr, h=canvas.height/dpr;
+    ctx.clearRect(0,0,w,h);
+    for (const p of pts){
+      ctx.fillStyle=`rgba(109,127,140,${p.a*0.5})`;
+      ctx.beginPath(); ctx.arc(p.x,p.y,p.r,0,Math.PI*2); ctx.fill();
+      if (Math.random()<0.07){
+        ctx.fillStyle=`rgba(255,255,255,${p.a*0.4})`;
+        ctx.fillRect(p.x+1,p.y-1,1,1);
+      }
+      p.a *= decay;
+    }
+    pts = pts.filter(p => p.a > 0.025);
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>

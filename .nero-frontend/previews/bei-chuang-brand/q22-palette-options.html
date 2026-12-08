@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Q22 北窗色票示意 — 四選一</title>
+<style>
+  :root { --ink:#1a1a18; --muted:#5c5a54; --line:#e6e2d9; --bg:#f4f1ea; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:"Noto Sans TC","PingFang TC",sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; }
+  header { padding:1.5rem 1.25rem 0.5rem; max-width:72rem; margin:0 auto; }
+  header h1 { font-size:1.35rem; font-weight:650; margin:0 0 .35rem; letter-spacing:.02em; }
+  header p { margin:0; color:var(--muted); font-size:.95rem; max-width:40em; }
+  .note { font-size:.85rem; color:var(--muted); margin-top:.75rem; }
+  .grid { display:grid; gap:1rem; padding:1rem 1.25rem 2.5rem; max-width:72rem; margin:0 auto;
+    grid-template-columns:1fr; }
+  @media (min-width:900px) { .grid { grid-template-columns:1fr 1fr; } }
+  .card { border:1px solid var(--line); border-radius:14px; overflow:hidden; background:#fff; display:flex; flex-direction:column; }
+  .card.rec { outline:2px solid #2f6f5e; outline-offset:2px; }
+  .badge { display:inline-block; font-size:.72rem; font-weight:700; letter-spacing:.06em; padding:.2rem .45rem; border-radius:999px; background:#2f6f5e; color:#fff; margin-left:.4rem; vertical-align:middle; }
+  .preview { min-height:210px; padding:1.25rem; display:grid; gap:.85rem; align-content:space-between; }
+  .swatches { display:flex; gap:.45rem; flex-wrap:wrap; }
+  .swatch { width:2.4rem; height:2.4rem; border-radius:8px; border:1px solid rgb(0 0 0 / 12%); }
+  .lockup { display:flex; align-items:center; gap:.7rem; }
+  .mark { width:2.6rem; height:2.6rem; border-radius:8px; flex:none; }
+  .name { font-size:1.35rem; font-weight:650; letter-spacing:.08em; }
+  .name small { display:block; font-size:.68rem; font-weight:500; letter-spacing:.14em; opacity:.7; margin-top:.15rem; }
+  .chiprow { display:flex; gap:.4rem; flex-wrap:wrap; }
+  .chip { font-size:.75rem; padding:.25rem .55rem; border-radius:999px; border:1px solid rgb(0 0 0 / 10%); }
+  .meta { padding:1rem 1.15rem 1.2rem; border-top:1px solid var(--line); background:#fafaf7; }
+  .meta h2 { margin:0 0 .35rem; font-size:1.05rem; }
+  .meta p { margin:0; font-size:.9rem; color:var(--muted); }
+  /* Option 1 warm */
+  .o1 .preview { background:linear-gradient(160deg,#f3ebe1,#e8d5c4); color:#2a2118; }
+  .o1 .mark { background:#c4784a; }
+  .o1 .chip { background:#fff6ee; }
+  /* Option 2 mist green */
+  .o2 .preview { background:linear-gradient(160deg,#eef3ee,#d5e4d8); color:#1e2a22; }
+  .o2 .mark { background:#6f8f78; }
+  .o2 .chip { background:#f4faf5; }
+  /* Option 3 ink editorial */
+  .o3 .preview { background:linear-gradient(160deg,#1c1c1a,#2c2b28); color:#f2eee6; }
+  .o3 .mark { background:#d8895c; }
+  .o3 .chip { background:#2a2926; border-color:#444; color:#e8e2d8; }
+  .o3 .name small { opacity:.55; }
+  /* Option 4 trio */
+  .o4 .preview { background:#f7f5f0; color:#1a1a18; padding:.9rem; }
+  .trio { display:grid; grid-template-columns:repeat(3,1fr); gap:.45rem; }
+  .mini { border-radius:10px; padding:.7rem .55rem; min-height:7.5rem; }
+  .mini.a { background:#1c1c1a; color:#f2eee6; }
+  .mini.b { background:#e8d5c4; color:#2a2118; }
+  .mini.c { background:#d5e4d8; color:#1e2a22; }
+  .mini .t { font-size:.72rem; opacity:.75; margin-bottom:.35rem; }
+  .mini .n { font-weight:650; letter-spacing:.06em; }
+  .dot { width:1.1rem; height:1.1rem; border-radius:4px; margin-top:.55rem; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>Q22｜北窗色票氣溫示意</h1>
+    <p>四個方向的並排示意（非定稿 logo）。看完回數字 1–4。建議先看第 4 面：與「三套不同 mark 結構」最搭。</p>
+    <p class="note">虛構品牌示意 · 僅供 Grill 選向 · 不是上線頁</p>
+  </header>
+  <div class="grid">
+    <article class="card o1">
+      <div class="preview" aria-label="選項1暖系預覽">
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="background:#f3ebe1"></span>
+          <span class="swatch" style="background:#e0c4a8"></span>
+          <span class="swatch" style="background:#c4784a"></span>
+          <span class="swatch" style="background:#6b4a34"></span>
+          <span class="swatch" style="background:#2a2118"></span>
+        </div>
+        <div class="lockup">
+          <div class="mark" aria-hidden="true"></div>
+          <div class="name">北窗<small>NORTH WINDOW</small></div>
+        </div>
+        <div class="chiprow">
+          <span class="chip">陶土</span><span class="chip">紙</span><span class="chip">木</span>
+        </div>
+      </div>
+      <div class="meta">
+        <h2>1 · 三套都走暖系</h2>
+        <p>統一、好懂；風險是三個方向色感過於相近。</p>
+      </div>
+    </article>
+
+    <article class="card o2">
+      <div class="preview" aria-label="選項2霧綠預覽">
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="background:#eef3ee"></span>
+          <span class="swatch" style="background:#c9d9cc"></span>
+          <span class="swatch" style="background:#6f8f78"></span>
+          <span class="swatch" style="background:#4d6556"></span>
+          <span class="swatch" style="background:#1e2a22"></span>
+        </div>
+        <div class="lockup">
+          <div class="mark" aria-hidden="true"></div>
+          <div class="name">北窗<small>NORTH WINDOW</small></div>
+        </div>
+        <div class="chiprow">
+          <span class="chip">石灰</span><span class="chip">植感</span><span class="chip">採光</span>
+        </div>
+      </div>
+      <div class="meta">
+        <h2>2 · 三套都走霧綠自然光</h2>
+        <p>偏景觀／挑高；暖意靠灰階材質，不是橘色大面積。</p>
+      </div>
+    </article>
+
+    <article class="card o3">
+      <div class="preview" aria-label="選項3墨紙編輯預覽">
+        <div class="swatches" aria-hidden="true">
+          <span class="swatch" style="background:#1c1c1a"></span>
+          <span class="swatch" style="background:#2c2b28"></span>
+          <span class="swatch" style="background:#8a8680"></span>
+          <span class="swatch" style="background:#f2eee6"></span>
+          <span class="swatch" style="background:#d8895c"></span>
+        </div>
+        <div class="lockup">
+          <div class="mark" aria-hidden="true"></div>
+          <div class="name">北窗<small>NORTH WINDOW</small></div>
+        </div>
+        <div class="chiprow">
+          <span class="chip">墨紙</span><span class="chip">編輯</span><span class="chip">暖點綴</span>
+        </div>
+      </div>
+      <div class="meta">
+        <h2>3 · 墨紙編輯底＋單一暖點綴</h2>
+        <p>最編輯感；三套只換點綴，結構差會比色差更重要。</p>
+      </div>
+    </article>
+
+    <article class="card o4 rec">
+      <div class="preview" aria-label="選項4三氣溫預覽">
+        <div class="trio">
+          <div class="mini a"><div class="t">A · wordmark</div><div class="n">北窗</div><div class="dot" style="background:#d8895c"></div></div>
+          <div class="mini b"><div class="t">B · 組合</div><div class="n">北窗</div><div class="dot" style="background:#c4784a"></div></div>
+          <div class="mini c"><div class="t">C · 抽象</div><div class="n">北窗</div><div class="dot" style="background:#6f8f78"></div></div>
+        </div>
+      </div>
+      <div class="meta">
+        <h2>4 · 三套各走一氣溫<span class="badge">建議</span></h2>
+        <p>A 墨紙編輯 · B 暖陶土 · C 霧綠自然光。與 Q21「三種 mark 結構」分岔最清楚。</p>
+      </div>
+    </article>
+  </div>
+</body>
+</html>

@@ -1,0 +1,95 @@
+/* BeiChuangBrand → onepager + discord-bot */
+:root, [data-brand="bei-chuang"] {
+  --bc-bg-0: #f3ebe1;
+  --bc-bg-1: #e8d5c4;
+  --bc-bg-2: #e0c4a8;
+  --bc-ink: #2a2118;
+  --bc-muted: #6b4a34;
+  --bc-accent: #c4784a;
+  /* text/links on light grounds — WCAG body ≥4.5 (bright clay alone fails) */
+  --bc-accent-text: #8f4524;
+  --bc-accent-ink: #fff6ee;
+  --bc-line: #d7c0a8;
+  --bc-glow: rgb(196 120 74 / 22%);
+  --bc-font-display-zh: "Noto Serif TC", "Source Han Serif TC", serif;
+  --bc-font-display-en: "Cormorant Garamond", "Times New Roman", serif;
+  --bc-font-text: "Noto Sans TC", "PingFang TC", sans-serif;
+  --bc-dark-0: #1a120c;
+  --bc-dark-1: #2a2118;
+  --bc-dark-ink: #f3ebe1;
+}
+
+body[data-brand="bei-chuang"] {
+  --flavor-accent: var(--bc-accent);
+  --flavor-accent-ink: var(--bc-accent-ink);
+  --flavor-glow: var(--bc-glow);
+  --flavor-surface: rgb(196 120 74 / 8%);
+}
+body[data-brand="bei-chuang"] .dk-bar {
+  --dk-bar: #0c121c;
+  --dk-bar-text: #e8eef7;
+  --dk-bar-muted: #8b9bb0;
+  --dk-line: #243044;
+  --dk-accent: var(--bc-accent-text);
+  --bg-0: #06080d;
+  --bg-2: #141c2a;
+  --accent-ink: #fff6ee;
+}
+
+body[data-brand="bei-chuang"] .studio-site {
+  --studio-ink: var(--bc-ink);
+  --studio-muted: var(--bc-muted);
+  --studio-paper: var(--bc-bg-0);
+  --studio-card: #fff8f2;
+  --studio-line: var(--bc-line);
+  --studio-moss: #7a6a58;
+  --studio-clay: var(--bc-accent-text);
+  background: var(--studio-paper);
+  color: var(--studio-ink);
+  font-family: var(--bc-font-text);
+}
+body[data-brand="bei-chuang"] .studio-site h1,
+body[data-brand="bei-chuang"] .studio-site h2,
+body[data-brand="bei-chuang"] .studio-logo {
+  font-family: var(--bc-font-display-zh);
+}
+body[data-brand="bei-chuang"] .studio-logo-mark {
+  width: 1.6rem;
+  height: 1.6rem;
+  border: 0;
+  background: url("../../assets/brands/bei-chuang/symbol.svg") center / contain no-repeat;
+  border-radius: 0;
+}
+body[data-brand="bei-chuang"] .studio-btn-primary {
+  background: var(--bc-ink);
+  color: var(--bc-accent-ink);
+}
+body[data-brand="bei-chuang"] .studio-btn-primary:hover {
+  background: var(--bc-accent);
+  color: var(--bc-accent-ink);
+}
+
+/* Discord chrome stays dark clay (class is on body) */
+body.discord-demo[data-brand="bei-chuang"] {
+  --bot-bg: var(--bc-dark-0);
+  --bot-side: #22180f;
+  --bot-panel: #2c2118;
+  --bot-ink: var(--bc-dark-ink);
+  --bot-muted: #c4a890;
+  --bot-line: #4a3a2c;
+  --bot-purple: var(--bc-accent);
+  --bot-blue: #a67c52;
+  --bot-green: #8faf7a;
+  background: var(--bot-bg);
+  color: var(--bot-ink);
+  font-family: var(--bc-font-text);
+}
+body.discord-demo[data-brand="bei-chuang"] .bot-brand {
+  font-family: var(--bc-font-display-zh);
+}
+body.discord-demo[data-brand="bei-chuang"] .bot-brand::before {
+  border: 0;
+  border-radius: 0.45rem;
+  box-shadow: none;
+  background: url("../../assets/brands/bei-chuang/symbol-on-dark.svg") center / contain no-repeat;
+}

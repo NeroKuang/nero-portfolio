@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <rect x="18" y="18" width="64" height="64" rx="12" stroke="#14202a" stroke-width="4"/>
+  <text x="50" y="58" text-anchor="middle" font-family="Fraunces, serif" font-size="34" font-weight="700" fill="#2f5f7a">聚</text>
+  <path d="M32 70 H68" stroke="#5a8fad" stroke-width="3"/>
+</svg>

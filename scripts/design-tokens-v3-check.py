@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Machine check for Nero Portfolio visual language v3 (dark base)."""
+"""Machine check for Nero Portfolio visual language (dark base; v4 cold accent)."""
 from __future__ import annotations
 import pathlib
 import re
@@ -19,7 +19,8 @@ BANNED_MAIN = [
     "#f0f4f9",
 ]
 REQUIRED_TOKENS = ["--bg-0", "--bg-1", "--bg-2", "--accent", "--ink", "--line", "--muted"]
-ACCENT = "#ef6450"
+# Q12=3 cold precise · Q13=A Orbit Hero
+ACCENT = "#5ee7ff"
 
 
 def fail(msg: str, errors: list[str]) -> None:

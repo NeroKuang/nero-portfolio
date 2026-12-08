@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Q47 鹽線字體</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700&family=IBM+Plex+Sans:wght@400;500&family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif+TC:wght@600&family=Source+Serif+4:opsz,wght@8..60,600&family=Syne:wght@600;700&family=Work+Sans:wght@500;600&display=swap" rel="stylesheet" />
+<style>
+ body{margin:0;background:#e8e4dc;color:#1c1914;font-family:"Noto Sans TC",sans-serif;line-height:1.55}
+ header{max-width:72rem;margin:0 auto;padding:1.25rem 1.2rem}
+ h1{font-size:1.25rem;margin:0 0 .35rem}
+ p{margin:0;color:#6b5e4a;max-width:44em}
+ .grid{max-width:72rem;margin:0 auto;padding:1rem 1.2rem 2.4rem;display:grid;gap:1rem}
+ @media(min-width:900px){.grid{grid-template-columns:1fr 1fr}}
+ .card{background:#fff;border:1px solid #d0cbc0;border-radius:14px;overflow:hidden}
+ .card.rec{outline:2px solid #2f6f5e;outline-offset:2px}
+ .prev{position:relative;padding:1.2rem;min-height:180px;overflow:hidden;
+   background:linear-gradient(160deg,#ece8df,#d5d0c6 55%,#c8d0d6)}
+ .prev::after{content:"";position:absolute;inset:0;opacity:.32;mix-blend-mode:multiply;pointer-events:none;
+   background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-size:160px 160px}
+ .display,.text,.en{position:relative;z-index:1}
+ .display{font-size:1.85rem;margin:0 0 .4rem;font-weight:650;letter-spacing:.04em}
+ .text{margin:0;font-size:.95rem;opacity:.9;max-width:24em}
+ .en{margin-top:.55rem;font-size:.78rem;letter-spacing:.16em;opacity:.75}
+ .meta{padding:1rem 1.1rem;border-top:1px solid #ebe3d4;background:#faf7f1}
+ .meta h2{margin:0 0 .3rem;font-size:1rem}
+ .meta p{font-size:.88rem;margin:0;color:#6b5e4a}
+ .badge{display:inline-block;font-size:.68rem;font-weight:700;background:#2f6f5e;color:#fff;border-radius:999px;padding:.12rem .4rem;margin-left:.3rem}
+ .o1 .display,.o1 .en{font-family:"Work Sans",sans-serif;font-weight:600}
+ .o1 .text{font-family:"Noto Sans TC",sans-serif}
+ .o2 .display{font-family:"Noto Serif TC",serif}
+ .o2 .en{font-family:"Source Serif 4",serif}
+ .o2 .text{font-family:"Noto Sans TC",sans-serif}
+ .o3 .display,.o3 .en{font-family:"DM Sans",sans-serif;font-weight:700}
+ .o3 .text{font-family:"Noto Sans TC",sans-serif}
+ .o4 .display,.o4 .en{font-family:"Syne",sans-serif;font-weight:700}
+ .o4 .text{font-family:"IBM Plex Sans","Noto Sans TC",sans-serif}
+</style>
+</head>
+<body>
+<header>
+  <h1>Q47｜鹽線字體系統（沙灘灰藍＋中等顆粒已定）</h1>
+  <p>要乾淨、日常、有質感；不要奢華襯線大秀、不要促銷粗黑。</p>
+</header>
+<div class="grid">
+  <article class="card o1 rec">
+    <div class="prev">
+      <p class="display">鹽線</p>
+      <p class="text">日常的選擇，剛剛好的喜歡。</p>
+      <p class="en">SALT LINE</p>
+    </div>
+    <div class="meta"><h2>1 · Work Sans＋Noto Sans<span class="badge">建議</span></h2><p>乾淨有質感；商城 UI 也好排。</p></div>
+  </article>
+  <article class="card o2">
+    <div class="prev">
+      <p class="display">鹽線</p>
+      <p class="text">日常的選擇，剛剛好的喜歡。</p>
+      <p class="en">SALT LINE</p>
+    </div>
+    <div class="meta"><h2>2 · Noto Serif TC＋Source Serif</h2><p>質感強；易靠近北窗編輯感。</p></div>
+  </article>
+  <article class="card o3">
+    <div class="prev">
+      <p class="display">鹽線</p>
+      <p class="text">日常的選擇，剛剛好的喜歡。</p>
+      <p class="en">SALT LINE</p>
+    </div>
+    <div class="meta"><h2>3 · DM Sans 圓潤無襯線</h2><p>親近日常；「小農／曬鹽」略弱。</p></div>
+  </article>
+  <article class="card o4">
+    <div class="prev">
+      <p class="display">鹽線</p>
+      <p class="text">日常的選擇，剛剛好的喜歡。</p>
+      <p class="en">SALT LINE</p>
+    </div>
+    <div class="meta"><h2>4 · Syne 幾何無襯線</h2><p>現代；較易偏設計品牌／炫。</p></div>
+  </article>
+</div>
+</body>
+</html>

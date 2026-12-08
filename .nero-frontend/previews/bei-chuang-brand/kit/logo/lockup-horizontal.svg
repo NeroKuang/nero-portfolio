@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 100" fill="none">
+  <g transform="translate(0,0)">
+    <rect x="22" y="18" width="56" height="64" stroke="#2a2118" stroke-width="3.5"/>
+    <path d="M22 18 L50 42 L78 18" stroke="#2a2118" stroke-width="3.5" stroke-linejoin="miter"/>
+    <path d="M36 18 V82" stroke="#c4784a" stroke-width="3.5"/>
+    <circle cx="36" cy="30" r="3.2" fill="#c4784a"/>
+  </g>
+  <text x="110" y="58" fill="#2a2118" font-family="Noto Serif TC, serif" font-size="42" font-weight="600">北窗</text>
+  <text x="110" y="82" fill="#c4784a" font-family="Cormorant Garamond, serif" font-size="14" letter-spacing="4">NORTH WINDOW</text>
+</svg>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Q35 沿岸色票氣溫</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@500;600&display=swap" rel="stylesheet" />
+<style>
+ body{margin:0;background:#eef2f0;color:#102018;font-family:"Noto Sans TC",sans-serif;line-height:1.55}
+ header{max-width:72rem;margin:0 auto;padding:1.3rem 1.2rem .4rem}
+ h1{font-size:1.25rem;margin:0 0 .35rem}
+ p{margin:0;color:#4a635c;max-width:44em}
+ .grid{max-width:72rem;margin:0 auto;padding:1rem 1.2rem 2.4rem;display:grid;gap:1rem}
+ @media(min-width:900px){.grid{grid-template-columns:1fr 1fr}}
+ .card{border-radius:14px;overflow:hidden;border:1px solid #d5e0db;background:#fff}
+ .card.rec{outline:2px solid #2f6f5e;outline-offset:2px}
+ .prev{min-height:170px;padding:1.15rem;display:grid;gap:.8rem;align-content:space-between}
+ .name{font-size:1.45rem;font-weight:650;letter-spacing:.06em}
+ .name small{display:block;font-size:.72rem;letter-spacing:.14em;opacity:.7;margin-top:.2rem;font-weight:500}
+ .sw{display:flex;gap:.4rem;flex-wrap:wrap}
+ .sw i{width:1.7rem;height:1.7rem;border-radius:6px;border:1px solid rgb(0 0 0 / 12%)}
+ .meta{padding:1rem 1.1rem;border-top:1px solid #e3ebe7;background:#f7faf8}
+ .meta h2{margin:0 0 .3rem;font-size:1rem}
+ .meta p{font-size:.88rem}
+ .badge{display:inline-block;font-size:.68rem;font-weight:700;background:#2f6f5e;color:#fff;border-radius:999px;padding:.12rem .4rem;margin-left:.3rem}
+ .o1 .prev{background:linear-gradient(160deg,#eef8f5,#cfe8e1);color:#0e1613}
+ .o2 .prev{background:linear-gradient(160deg,#f3f1ea,#e7e0d2);color:#1c1914}
+ .o3 .prev{background:linear-gradient(160deg,#e9f1f6,#c9dbe8);color:#14202a}
+ .o4 .prev{background:#f5f7f6;color:#102018;padding:.85rem}
+ .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:.4rem}
+ .mini{border-radius:10px;padding:.65rem .5rem;min-height:7rem}
+ .mini .t{font-size:.7rem;opacity:.75;margin-bottom:.3rem}
+ .mini .n{font-weight:650;letter-spacing:.05em}
+</style>
+</head>
+<body>
+<header>
+  <h1>Q35｜沿岸色票氣溫（三套 wordmark 底下怎麼分色）</h1>
+  <p>絕不要夜店螢光；可從現況潮綠記憶出發，但色票已定 new。</p>
+</header>
+<div class="grid">
+  <article class="card o1">
+    <div class="prev">
+      <div class="sw"><i style="background:#eef8f5"></i><i style="background:#9fd4c8"></i><i style="background:#1a7a6a"></i><i style="background:#0e1613"></i></div>
+      <div class="name">沿岸小聚<small>COAST GATHERING</small></div>
+    </div>
+    <div class="meta"><h2>1 · 三套都走海水潮綠系</h2><p>統一海岸感；風險是三套長太像。</p></div>
+  </article>
+  <article class="card o2">
+    <div class="prev">
+      <div class="sw"><i style="background:#f3f1ea"></i><i style="background:#e2d3b8"></i><i style="background:#d2a36a"></i><i style="background:#1c1914"></i></div>
+      <div class="name">沿岸小聚<small>COAST GATHERING</small></div>
+    </div>
+    <div class="meta"><h2>2 · 三套都走沙岸暖色</h2><p>親近／小聚；海水感較弱。</p></div>
+  </article>
+  <article class="card o3">
+    <div class="prev">
+      <div class="sw"><i style="background:#e9f1f6"></i><i style="background:#a9c4d8"></i><i style="background:#3d6f8f"></i><i style="background:#14202a"></i></div>
+      <div class="name">沿岸小聚<small>COAST GATHERING</small></div>
+    </div>
+    <div class="meta"><h2>3 · 三套都走晴空／遠海藍</h2><p>開闊；易偏企業若不壓彩度。</p></div>
+  </article>
+  <article class="card o4 rec">
+    <div class="prev">
+      <div class="trio">
+        <div class="mini" style="background:#eef8f5;color:#0e1613"><div class="t">A</div><div class="n">潮綠</div></div>
+        <div class="mini" style="background:#f3f1ea;color:#1c1914"><div class="t">B</div><div class="n">沙岸</div></div>
+        <div class="mini" style="background:#e9f1f6;color:#14202a"><div class="t">C</div><div class="n">遠海</div></div>
+      </div>
+    </div>
+    <div class="meta"><h2>4 · 三套各走一氣溫<span class="badge">建議</span></h2><p>A 潮綠 · B 沙岸暖 · C 遠海藍——wordmark 同結構、色分岔。</p></div>
+  </article>
+</div>
+</body>
+</html>

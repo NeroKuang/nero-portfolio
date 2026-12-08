@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Q26 主站 hover → Demo 配色</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Serif+TC:wght@600&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#06080d; --bg2:#0c121c; --ink:#e8eef7; --muted:#8b9bb0; --accent:#5ee7ff; --line:#243044;
+    --demo-a:#c4784a; --demo-b:#6f8f78; --demo-c:#d8895c;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"IBM Plex Sans","Noto Sans TC",sans-serif;background:var(--bg);color:var(--ink);min-height:100vh;
+    transition:background .45s ease, color .45s ease}
+  body[data-hot="bei"]{--bg:#1a120c; --bg2:#2a1c14; --accent:var(--demo-a); --ink:#f3ebe1; --muted:#c4a990; --line:#4a3426}
+  body[data-hot="coast"]{--bg:#0e1613; --bg2:#15201c; --accent:#3fc9b4; --ink:#e4f1ee; --muted:#9fbab4; --line:#2a3c38}
+  body[data-hot="salt"]{--bg:#14110d; --bg2:#1d1913; --accent:#e2a54e; --ink:#f1e9dc; --muted:#b8ab98; --line:#3a3227}
+  header{padding:1.2rem 1.25rem;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;background:rgb(0 0 0 / 25%);backdrop-filter:blur(10px)}
+  .brand{font-family:ui-monospace,monospace;color:var(--accent)}
+  main{max-width:52rem;margin:0 auto;padding:1.5rem 1.25rem 3rem}
+  h1{font-size:1.2rem;font-weight:600;margin:0 0 .4rem}
+  .lead{color:var(--muted);margin:0 0 1.2rem;max-width:40em;font-size:.95rem}
+  .cases{display:grid;gap:.75rem}
+  .case{display:grid;grid-template-columns:1.1fr 1fr;gap:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg2);text-decoration:none;color:inherit;
+    transition:border-color .35s ease, transform .35s ease, box-shadow .35s ease}
+  .case:hover{border-color:var(--accent);box-shadow:0 0 0 1px color-mix(in oklab, var(--accent) 35%, transparent)}
+  .cover{min-height:110px;display:grid;place-items:end start;padding:.8rem;font-family:"Noto Serif TC",serif}
+  .c1 .cover{background:linear-gradient(145deg,#2a1c14,#c4784a55)}
+  .c2 .cover{background:linear-gradient(145deg,#0e1613,#3fc9b455)}
+  .c3 .cover{background:linear-gradient(145deg,#14110d,#e2a54e55)}
+  .copy{padding:.85rem .9rem}
+  .copy strong{display:block;margin-bottom:.25rem}
+  .copy span{color:var(--muted);font-size:.85rem}
+  .opts{margin-top:1.5rem;display:grid;gap:.65rem}
+  .opt{border:1px solid var(--line);border-radius:10px;padding:.8rem .9rem;background:rgb(255 255 255 / 3%)}
+  .opt b{color:var(--accent)}
+  .hint{font-size:.82rem;color:var(--muted);margin-top:1rem}
+  @media (prefers-reduced-motion: reduce){
+    body,.case{transition:none}
+  }
+  @media(max-width:700px){.case{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">&lt;/Nero/&gt;</div>
+  <div style="font-size:.8rem;color:var(--muted)">把滑鼠移到案例上試漸變</div>
+</header>
+<main>
+  <h1>Q26｜主站 hover 是否漸變成 Demo 配色？</h1>
+  <p class="lead">下方可互動示意（減動開啟時不變色）。這是主站案例列行為，不是 Demo 內頁。</p>
+  <div class="cases">
+    <a class="case c1" href="#" data-hot="bei" onmouseenter="document.body.dataset.hot=this.dataset.hot" onmouseleave="document.body.dataset.hot=''" onclick="return false">
+      <div class="cover">北窗</div>
+      <div class="copy"><strong>北窗工作室</strong><span>品牌與形象網站</span></div>
+    </a>
+    <a class="case c2" href="#" data-hot="coast" onmouseenter="document.body.dataset.hot=this.dataset.hot" onmouseleave="document.body.dataset.hot=''" onclick="return false">
+      <div class="cover">沿岸</div>
+      <div class="copy"><strong>沿岸小聚</strong><span>預約與活動報名</span></div>
+    </a>
+    <a class="case c3" href="#" data-hot="salt" onmouseenter="document.body.dataset.hot=this.dataset.hot" onmouseleave="document.body.dataset.hot=''" onclick="return false">
+      <div class="cover">鹽線</div>
+      <div class="copy"><strong>鹽線</strong><span>商城與結帳</span></div>
+    </a>
+  </div>
+  <div class="opts">
+    <div class="opt"><b>1</b> 要 — 整頁主站（bg／accent／邊線）隨 hover 案例漸變（建議試玩後若喜歡再鎖）</div>
+    <div class="opt"><b>2</b> 要 — 只讓「該案例卡＋附近一區」變色，整頁主站仍青銀</div>
+    <div class="opt"><b>3</b> 先不做 — 只保留 Q25：進 Demo 才全品牌化</div>
+    <div class="opt"><b>4</b> 要做，但僅桌面 hover；觸控改為 focus／點按預覽</div>
+  </div>
+  <p class="hint">prefers-reduced-motion：示意會關掉漸變。正式實作也必須有減動後備。</p>
+</main>
+</body>
+</html>

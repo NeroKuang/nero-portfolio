@@ -1,0 +1,14 @@
+/* 午刻便當 — B+C 圓章三分格 (2026-12-01) */
+:root, [data-brand="noon-bento"] {
+  --nb-bg-0: #f7f3e8;
+  --nb-bg-1: #ebe2cc;
+  --nb-bg-2: #d8c49a;
+  --nb-ink: #1f1c18;
+  --nb-muted: #6e6558;
+  --nb-accent: #c4a35a;
+  --nb-line: #e0d6c0;
+  --nb-font-display: "IBM Plex Sans", "Noto Sans TC", sans-serif;
+  --nb-font-text: "Noto Sans TC", "PingFang TC", sans-serif;
+  --nb-dark-0: #1f1c18;
+  --nb-dark-ink: #f7f3e8;
+}

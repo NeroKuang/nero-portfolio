@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>日安小窯 Brand Kit — B</title>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,700&family=Noto+Sans+TC:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="tokens.css" />
+<link rel="stylesheet" href="css/kiln-glow.css" />
+<style>
+ body{margin:0;font-family:var(--rak-font-text);color:var(--rak-ink);background:var(--rak-bg-0);line-height:1.6}
+ header,main{max-width:52rem;margin:0 auto;padding:1.25rem}
+ h1{font-family:var(--rak-font-display);font-size:1.5rem;margin:0 0 .35rem}
+ .muted{color:var(--rak-muted);margin:0}
+ .rak-stage{margin:1.2rem 0;min-height:220px;border-radius:16px;border:1px solid var(--rak-line);
+   background:linear-gradient(160deg,var(--rak-bg-0),var(--rak-bg-1) 55%,var(--rak-bg-2))}
+ .inner{position:relative;z-index:1;padding:1.4rem;display:flex;gap:1rem;align-items:center}
+ .inner img{width:72px;height:72px}
+ .nm{font-family:var(--rak-font-display);font-weight:700;font-size:2rem}
+ .nm small{display:block;font-size:.75rem;letter-spacing:.14em;color:var(--rak-accent);margin-top:.2rem;font-weight:500;font-family:var(--rak-font-text)}
+ .row{display:flex;flex-wrap:wrap;gap:.7rem;margin:1rem 0}
+ .tile{width:5.5rem;text-align:center;background:#fff;border:1px solid var(--rak-line);border-radius:10px;padding:.65rem}
+ .tile img{width:40px;height:40px}
+ .sw{display:flex;gap:.35rem}
+ .sw i{width:2rem;height:2rem;border-radius:6px;border:1px solid rgb(0 0 0 / 10%)}
+ a{color:var(--rak-accent)}
+ .note{font-size:.88rem;color:var(--rak-muted)}
+</style>
+</head>
+<body>
+<header>
+  <h1>日安小窯 Kit · B</h1>
+  <p class="muted">窯章組合 · <a href="guidelines.md">guidelines</a> · <a href="tokens.css">tokens</a></p>
+</header>
+<main>
+  <div class="rak-stage">
+    <div class="rak-glow" aria-hidden="true"></div>
+    <div class="inner">
+      <img src="logo/symbol-color.svg" alt="" />
+      <div class="nm">日安小窯<small>RI-AN KILN</small></div>
+    </div>
+  </div>
+  <div class="row">
+    <div class="tile"><img src="logo/symbol-small.svg" alt=""/><div>small</div></div>
+    <div class="tile"><img src="logo/symbol-black.svg" alt=""/><div>black</div></div>
+    <div class="tile" style="background:#2a241c;color:#fff8ef;border:0"><img src="logo/symbol-on-dark.svg" alt=""/><div>dark</div></div>
+  </div>
+  <div class="sw" aria-label="色票">
+    <i style="background:#fff8ef"></i><i style="background:#f3d9b8"></i><i style="background:#d9783a"></i><i style="background:#2a241c"></i>
+  </div>
+  <p class="note">窯口微光已套在上方舞台；系統減動時不呼吸。</p>
+</main>
+</body>
+</html>

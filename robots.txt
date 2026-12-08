@@ -1,0 +1,31 @@
+# Nero portfolio — crawl policy (SEO + generative search indexing)
+# Allow search/answer bots; public freelance site facts.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://nero.nerooodevvv-workshoppp.com/sitemap.xml
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /

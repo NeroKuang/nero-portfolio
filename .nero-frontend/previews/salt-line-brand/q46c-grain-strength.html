@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Q46c 鹽／沙顆粒強度</title>
+<style>
+  body{margin:0;font-family:"Noto Sans TC",sans-serif;background:#e5e1d8;color:#1c1914;line-height:1.55}
+  header{max-width:72rem;margin:0 auto;padding:1.25rem 1.2rem .4rem}
+  h1{font-size:1.25rem;margin:0 0 .35rem}
+  p{margin:0;color:#6b5e4a;max-width:44em}
+  .grid{max-width:72rem;margin:0 auto;padding:1rem 1.2rem 2.4rem;display:grid;gap:1rem}
+  @media(min-width:900px){.grid{grid-template-columns:1fr 1fr}}
+  .card{border-radius:14px;overflow:hidden;border:1px solid #d0cbc0;background:#fff}
+  .card.rec{outline:2px solid #2f6f5e;outline-offset:2px}
+  .panel{position:relative;min-height:170px;padding:1.2rem;overflow:hidden;
+    background:linear-gradient(160deg,#ece8df,#d5d0c6 50%,#c8d0d6);color:#1c1914}
+  .panel::after{content:"";position:absolute;inset:0;pointer-events:none;mix-blend-mode:multiply;
+    background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    background-size:160px 160px}
+  .s1::after{opacity:.18}
+  .s2::after{opacity:.32}
+  .s3::after{opacity:.48}
+  .s4::after{opacity:.62;mix-blend-mode:soft-light}
+  .name{position:relative;z-index:1;font-size:1.5rem;font-weight:650;letter-spacing:.05em}
+  .name small{display:block;font-size:.72rem;letter-spacing:.14em;opacity:.7;margin-top:.2rem;font-weight:500}
+  .meta{padding:1rem 1.1rem;background:#faf7f1;border-top:1px solid #ebe3d4}
+  .meta h2{margin:0 0 .3rem;font-size:1rem}
+  .meta p{font-size:.88rem;margin:0;color:#6b5e4a}
+  .badge{display:inline-block;font-size:.68rem;font-weight:700;background:#2f6f5e;color:#fff;border-radius:999px;padding:.12rem .4rem;margin-left:.3rem}
+</style>
+</head>
+<body>
+<header>
+  <h1>Q46c｜顆粒要多「有砂／鹽」？</h1>
+  <p>大面積鋪點已定。上一版偏弱；請看強度階梯後選。</p>
+</header>
+<div class="grid">
+  <article class="card">
+    <div class="panel s1"><div class="name">鹽線<small>SALT LINE</small></div></div>
+    <div class="meta"><h2>1 · 更淡（接近舊版）</h2><p>質地弱，偏乾淨平面。</p></div>
+  </article>
+  <article class="card">
+    <div class="panel s2"><div class="name">鹽線<small>SALT LINE</small></div></div>
+    <div class="meta"><h2>2 · 中等</h2><p>看得見砂感，仍不搶字。</p></div>
+  </article>
+  <article class="card rec">
+    <div class="panel s3"><div class="name">鹽線<small>SALT LINE</small></div></div>
+    <div class="meta"><h2>3 · 明顯鹽／沙<span class="badge">建議</span></h2><p>質地清楚；長文閱讀區實作時可略降 opacity。</p></div>
+  </article>
+  <article class="card">
+    <div class="panel s4"><div class="name">鹽線<small>SALT LINE</small></div></div>
+    <div class="meta"><h2>4 · 很重</h2><p>材質很強；易髒、易影響對比，需更嚴的文字底。</p></div>
+  </article>
+</div>
+</body>
+</html>

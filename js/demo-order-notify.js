@@ -242,7 +242,12 @@
       var latest = latestDelivered(ctx.state);
       var lock = ctx.el("div", { className: "notify-lock" });
       lock.appendChild(ctx.el("span", { className: "notify-time" }, ["12:08"]));
-      var banner = ctx.el("div", { className: "notify-banner" });
+      var banner = ctx.el("div", {
+        className: "notify-banner" + (latest ? " nb-stage" : ""),
+      });
+      if (latest && document.body && document.body.getAttribute("data-brand") === "noon-bento") {
+        banner.appendChild(ctx.el("div", { className: "nb-ripple", "aria-hidden": "true" }));
+      }
       banner.appendChild(ctx.el("small", {}, [channelLabel(ctx.state.channel) + "・午刻即時通知"]));
       banner.appendChild(ctx.el("strong", {}, [latest ? sourceLabel(latest.source) + "有新需求" : "等待新的表單"]));
       banner.appendChild(ctx.el("span", {}, [latest ? latest.name + "・" + latest.detail : "送出左側表單後，這裡會出現摘要。"]));

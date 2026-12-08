@@ -1,0 +1,139 @@
+/* SaltLineBrand → shop-checkout */
+:root, [data-brand="salt-line"] {
+  --sl-bg-0: #ece8df;
+  --sl-bg-1: #d9d0c0;
+  --sl-bg-2: #c8d0d6;
+  --sl-ink: #1c1914;
+  --sl-muted: #6b5e4a;
+  --sl-accent: #455560;
+  --sl-line: #d0cbc0;
+  --sl-font-display: "DM Sans", "Noto Sans TC", sans-serif;
+  --sl-font-text: "Noto Sans TC", "PingFang TC", sans-serif;
+  --sl-grain-opacity: 0.32;
+  /* accents used as link/UI text on light themes — inked for ≥4.5 */
+  --sl-theme-salt-warm-accent: #5c4e38;
+  --sl-theme-ink-night-accent: #9aabb6;
+  --sl-theme-coastal-accent: #455560;
+  --sl-theme-paper-minimal-accent: #4f4c45;
+}
+
+body[data-brand="salt-line"].shop-demo-page {
+  --flavor-accent: var(--sl-accent);
+  --flavor-accent-ink: #f7f4ee;
+  --flavor-glow: rgb(109 127 140 / 28%);
+  --flavor-surface: rgb(109 127 140 / 10%);
+  --font: var(--sl-font-text);
+  /* do not remap global --bg-0/--text — shared dk-bar needs dark chrome */
+  background: var(--sl-bg-0);
+  color: var(--sl-ink);
+  font-family: var(--sl-font-text);
+  position: relative;
+}
+body[data-brand="salt-line"] .dk-bar {
+  --dk-bar: #0c121c;
+  --dk-bar-text: #e8eef7;
+  --dk-bar-muted: #8b9bb0;
+  --dk-line: #243044;
+  --dk-accent: var(--sl-accent);
+  --bg-0: #06080d;
+  --bg-2: #141c2a;
+  --accent-ink: #f7f4ee;
+}
+body[data-brand="salt-line"].shop-demo-page::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: var(--sl-grain-opacity);
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 160px 160px;
+}
+body[data-brand="salt-line"] .shop-intro,
+body[data-brand="salt-line"] .shop-app,
+body[data-brand="salt-line"] .dk-bar,
+body[data-brand="salt-line"] .shop-disclaimer,
+body[data-brand="salt-line"] .dk-finish {
+  position: relative;
+  z-index: 1;
+}
+
+body[data-brand="salt-line"] .shop-app,
+body[data-brand="salt-line"] .pay-skin,
+body[data-brand="salt-line"] .shop-app[data-theme="salt-warm"] {
+  --shop-bg: #f3efe6;
+  --shop-ink: var(--sl-ink);
+  --shop-muted: var(--sl-muted);
+  --shop-card: #faf7f1;
+  --shop-line: var(--sl-line);
+  --shop-accent: var(--sl-theme-salt-warm-accent);
+  --shop-accent-ink: #fffaf2;
+  --shop-ok: #5f8f6e;
+  --shop-danger: #b45a4a;
+  --shop-pending: #b08948;
+  --shop-thumb-a: #ddd4c4;
+  --shop-thumb-b: #cfc5b4;
+  --shop-object: #a89880;
+  --shop-shadow: 0 12px 28px rgb(28 25 20 / 12%);
+}
+body[data-brand="salt-line"] .shop-app[data-theme="ink-night"],
+body[data-brand="salt-line"] .pay-skin {
+  --shop-bg: #1c1914;
+  --shop-ink: #ece8df;
+  --shop-muted: #a89f90;
+  --shop-card: #2a2620;
+  --shop-line: #3f3a32;
+  --shop-accent: var(--sl-theme-ink-night-accent);
+  --shop-accent-ink: #1c1914;
+  --shop-ok: #8fbf9a;
+  --shop-danger: #e08a7a;
+  --shop-pending: #d4b06a;
+  --shop-thumb-a: #3a342c;
+  --shop-thumb-b: #2a241c;
+  --shop-object: #b8b0a4;
+  --shop-shadow: 0 12px 32px rgb(0 0 0 / 35%);
+}
+body[data-brand="salt-line"] .shop-app[data-theme="coastal"] {
+  --shop-bg: #e4e8ec;
+  --shop-ink: #1c1914;
+  --shop-muted: #5c6670;
+  --shop-card: #f2f4f6;
+  --shop-line: #c5ccd4;
+  --shop-accent: var(--sl-theme-coastal-accent);
+  --shop-accent-ink: #f4f7f9;
+  --shop-ok: #5f8f6e;
+  --shop-danger: #b45a4a;
+  --shop-pending: #b08948;
+  --shop-thumb-a: #cfd6dc;
+  --shop-thumb-b: #b8c2cc;
+  --shop-object: #8a9aa8;
+  --shop-shadow: 0 12px 28px rgb(28 25 20 / 10%);
+}
+body[data-brand="salt-line"] .shop-app[data-theme="paper-minimal"] {
+  --shop-bg: #f6f4ef;
+  --shop-ink: #1c1914;
+  --shop-muted: #7a7368;
+  --shop-card: #fffcf7;
+  --shop-line: #e2ddd3;
+  --shop-accent: var(--sl-theme-paper-minimal-accent);
+  --shop-accent-ink: #fffcf7;
+  --shop-ok: #5f8f6e;
+  --shop-danger: #b45a4a;
+  --shop-pending: #b08948;
+  --shop-thumb-a: #e8e4dc;
+  --shop-thumb-b: #ddd8ce;
+  --shop-object: #a8a59c;
+  --shop-shadow: 0 10px 24px rgb(28 25 20 / 8%);
+}
+body[data-brand="salt-line"] .shop-intro h1,
+body[data-brand="salt-line"] .shop-app h1 {
+  font-family: var(--sl-font-display);
+}
+body[data-brand="salt-line"] .shop-intro-note,
+body[data-brand="salt-line"] .shop-intro-disclaimer {
+  color: #5a5248; /* was #72695f — lift body contrast on beige hero */
+}
+body[data-brand="salt-line"] .shop-eyebrow {
+  color: var(--sl-accent);
+}

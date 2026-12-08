@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nero 視覺樣板選單 — 冷精密</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600;700&family=Noto+Sans+TC:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #06080d; --panel: #0c121c; --line: #243044;
+      --text: #e8eef7; --muted: #8b9bb0; --cyan: #5ee7ff;
+      --font: "IBM Plex Sans", "Noto Sans TC", sans-serif;
+      --mono: "IBM Plex Mono", ui-monospace, monospace;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; background: var(--bg); color: var(--text);
+      font-family: var(--font); line-height: 1.7;
+      background-image:
+        linear-gradient(rgba(94,231,255,.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(94,231,255,.04) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+    .wrap { max-width: 56rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+    .mono { font-family: var(--mono); color: var(--cyan); font-size: .85rem; letter-spacing: .04em; }
+    h1 { font-size: clamp(1.6rem, 3vw, 2.2rem); line-height: 1.25; margin: .4rem 0 0.75rem; }
+    p { color: var(--muted); max-width: 40em; }
+    .grid { display: grid; gap: 1rem; margin-top: 2rem; }
+    @media (min-width: 720px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+    a.card {
+      display: flex; flex-direction: column; gap: .6rem; text-decoration: none;
+      color: inherit; background: var(--panel); border: 1px solid var(--line);
+      border-radius: 12px; padding: 1.1rem 1.15rem; min-height: 11rem;
+      transition: border-color .2s, box-shadow .2s, transform .2s;
+    }
+    a.card:hover, a.card:focus-visible {
+      border-color: var(--cyan); box-shadow: 0 0 0 1px rgba(94,231,255,.35), 0 12px 40px rgba(0,0,0,.45);
+      transform: translateY(-2px); outline: none;
+    }
+    a.card strong { font-size: 1.05rem; }
+    a.card span.tag { font-family: var(--mono); font-size: .72rem; color: var(--cyan); }
+    a.card em { font-style: normal; color: var(--muted); font-size: .9rem; }
+    .note { margin-top: 2rem; font-size: .9rem; border-top: 1px solid var(--line); padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <p class="mono">// nero visual direction menu · cold precise</p>
+    <h1>選一個主站視覺方向</h1>
+    <p>三套皆為電青／銀灰；互動語感對齊參考筆。點進去可試按鈕、篩選與動效。選定後回覆 A／B／C 即可。</p>
+    <div class="grid">
+      <a class="card" href="a-orbit.html">
+        <span class="tag">A · 建議</span>
+        <strong>Orbit Hero</strong>
+        <em>程式標題＋發光圓＋浮動卡，最貼參考筆。</em>
+      </a>
+      <a class="card" href="b-precision.html">
+        <span class="tag">B</span>
+        <strong>Precision Grid</strong>
+        <em>同色更克制，細線工具感，少光暈。</em>
+      </a>
+      <a class="card" href="c-covers.html">
+        <span class="tag">C</span>
+        <strong>Cover Cinema</strong>
+        <em>案例封面主導，掃光與大圖層次。</em>
+      </a>
+    </div>
+    <p class="note">說明文件：<code>.nero-frontend/style-options-v4-cold.md</code>。這頁是選單，不是上線頁。</p>
+  </div>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Q37 沿岸三套 wordmark 怎麼分岔</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans+TC:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+ body{margin:0;background:#e9f1f6;color:#14202a;font-family:"Noto Sans TC",sans-serif;line-height:1.55}
+ header{max-width:70rem;margin:0 auto;padding:1.25rem 1.2rem .4rem}
+ h1{font-size:1.25rem;margin:0 0 .35rem}
+ p{margin:0;color:#4a6070;max-width:46em}
+ .grid{max-width:70rem;margin:0 auto;padding:1rem 1.2rem 2.4rem;display:grid;gap:1rem}
+ @media(min-width:900px){.grid{grid-template-columns:1fr 1fr}}
+ .card{background:#fff;border:1px solid #c9dbe8;border-radius:14px;overflow:hidden}
+ .card.rec{outline:2px solid #2f6f5e;outline-offset:2px}
+ .prev{padding:1.15rem;min-height:160px;background:#f4f8fb;display:grid;gap:.55rem;align-content:center}
+ .wm{font-family:"Fraunces",serif;font-weight:700;font-size:1.7rem;letter-spacing:.04em;margin:0}
+ .en{font-family:"Fraunces",serif;font-size:.78rem;letter-spacing:.16em;opacity:.7}
+ .meta{padding:1rem 1.1rem;border-top:1px solid #dce7ef;background:#f7fafc}
+ .meta h2{margin:0 0 .3rem;font-size:1rem}
+ .meta p{font-size:.88rem}
+ .badge{display:inline-block;font-size:.68rem;font-weight:700;background:#2f6f5e;color:#fff;border-radius:999px;padding:.12rem .4rem;margin-left:.3rem}
+ .a .wm{letter-spacing:.18em}
+ .b .wm{position:relative}
+ .b .wm::after{content:"";display:block;width:3.2rem;height:3px;background:#3d6f8f;margin-top:.35rem;border-radius:2px}
+ .c .wm span{display:inline-block;border-bottom:3px solid #3d6f8f;padding-bottom:.05rem}
+ .d .prev{display:grid;grid-template-columns:1fr 1fr 1fr;gap:.4rem}
+ .mini{background:#e9f1f6;border-radius:10px;padding:.7rem .45rem}
+ .mini .t{font-size:.68rem;opacity:.7}
+ .mini .w{font-family:"Fraunces",serif;font-weight:700;font-size:1rem;margin-top:.25rem}
+</style>
+</head>
+<body>
+<header>
+  <h1>Q37｜三套都是 wordmark＋遠海藍，差別做在哪？</h1>
+  <p>色同族時，分岔靠字距／字腔細節／小記號。示意是草稿，不是定稿。</p>
+</header>
+<div class="grid">
+  <article class="card a">
+    <div class="prev"><p class="wm">沿岸小聚</p><div class="en">COAST GATHERING</div></div>
+    <div class="meta"><h2>1 · 只靠字距／字重分岔</h2><p>最克制；差異可能不夠一眼。</p></div>
+  </article>
+  <article class="card b">
+    <div class="prev"><p class="wm">沿岸小聚</p><div class="en">COAST GATHERING</div></div>
+    <div class="meta"><h2>2 · 共用「水平波線」底劃</h2><p>海平面儀式感；三套只改波線頻率／粗細。</p></div>
+  </article>
+  <article class="card c">
+    <div class="prev"><p class="wm">沿岸<span>小聚</span></p><div class="en">COAST GATHERING</div></div>
+    <div class="meta"><h2>3 · 強調「小聚」二字細節</h2><p>親近感；海岸隱喻較弱。</p></div>
+  </article>
+  <article class="card d rec">
+    <div class="prev">
+      <div class="mini"><div class="t">A 開闊</div><div class="w" style="letter-spacing:.2em">沿岸</div></div>
+      <div class="mini"><div class="t">B 浪線</div><div class="w">沿岸<small style="display:block;width:2rem;height:3px;background:#3d6f8f;margin-top:.3rem"></small></div></div>
+      <div class="mini"><div class="t">C 潮汐點</div><div class="w">沿岸<span style="color:#3d6f8f">·</span>小聚</div></div>
+    </div>
+    <div class="meta"><h2>4 · 三套各一個字腔機制<span class="badge">建議</span></h2><p>A 寬距開闊 · B 字下浪線 · C 潮汐間隔點／小標點——仍全是 wordmark。</p></div>
+  </article>
+</div>
+</body>
+</html>

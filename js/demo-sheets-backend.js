@@ -159,7 +159,10 @@
           className: "sheets-app",
           "data-active-view": ctx.view === "sheet" ? "sheet" : "phone",
         });
-        var stage = ctx.el("div", { className: "sheets-stage" });
+        var stage = ctx.el("div", { className: "sheets-stage rak-stage" });
+        if (document.body && document.body.getAttribute("data-brand") === "ri-an-kiln") {
+          stage.appendChild(ctx.el("div", { className: "rak-glow", "aria-hidden": "true" }));
+        }
         renderPhone(ctx, stage);
         renderSheet(ctx, stage);
         app.appendChild(stage);

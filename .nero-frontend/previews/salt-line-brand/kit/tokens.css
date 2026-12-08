@@ -1,0 +1,21 @@
+/* 鹽線 — Set A 岸線細鹽 (2026-12-01) */
+:root, [data-brand="salt-line"] {
+  --sl-bg-0: #ece8df;
+  --sl-bg-1: #d9d0c0;
+  --sl-bg-2: #c8d0d6;
+  --sl-ink: #1c1914;
+  --sl-muted: #6b5e4a;
+  --sl-accent: #6d7f8c;
+  --sl-line: #d0cbc0;
+  --sl-font-display: "DM Sans", "Noto Sans TC", sans-serif;
+  --sl-font-text: "Noto Sans TC", "PingFang TC", sans-serif;
+  --sl-grain-opacity: 0.32;
+  --sl-trail-decay: 0.994;
+  --sl-dark-0: #1c1914;
+  --sl-dark-ink: #ece8df;
+  /* four theme variant placeholders (ids frozen; values to remap in implement) */
+  --sl-theme-salt-warm-accent: #8a7a64;
+  --sl-theme-ink-night-accent: #9aabb6;
+  --sl-theme-coastal-accent: #6d7f8c;
+  --sl-theme-paper-minimal-accent: #a8a59c;
+}

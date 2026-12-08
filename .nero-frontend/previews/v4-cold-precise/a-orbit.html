@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nero — Orbit Hero 樣板</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600;700&family=Noto+Sans+TC:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-0:#06080d; --bg-1:#0c121c; --bg-2:#141c2a; --line:#243044;
+      --text:#e8eef7; --muted:#8b9bb0; --cyan:#5ee7ff; --cyan-dim:#2bb8d6; --silver:#c5d0de;
+      --glow:rgba(94,231,255,.28); --font:"IBM Plex Sans","Noto Sans TC",sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+      --ease:cubic-bezier(.22,1,.36,1); --r:12px;
+    }
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:var(--font);background:var(--bg-0);color:var(--text);line-height:1.7;overflow-x:hidden}
+    a{color:inherit} .wrap{width:min(1120px,100% - 2rem);margin-inline:auto}
+    .skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;z-index:99;background:#000;padding:.5rem}
+    .bg-grid{position:fixed;inset:0;pointer-events:none;z-index:0;
+      background-image:linear-gradient(rgba(94,231,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(94,231,255,.045) 1px,transparent 1px);
+      background-size:56px 56px;mask-image:radial-gradient(ellipse at 50% 20%,#000 20%,transparent 75%)}
+    .particles{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+    .particles span{position:absolute;font-family:var(--mono);color:rgba(94,231,255,.12);font-size:.75rem;animation:drift 18s linear infinite}
+    @keyframes drift{from{transform:translateY(0)}to{transform:translateY(-120vh)}}
+    header{position:sticky;top:0;z-index:20;backdrop-filter:blur(18px);background:rgba(6,8,13,.72);border-bottom:1px solid rgba(36,48,68,.9)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+    .brand{font-family:var(--mono);font-weight:600;text-decoration:none;letter-spacing:.02em}
+    .brand b{background:linear-gradient(120deg,var(--cyan),var(--silver));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .nav-links{display:flex;gap:1rem;list-style:none;margin:0;padding:0;font-size:.92rem}
+    .nav-links a{text-decoration:none;color:var(--muted)}.nav-links a:hover,.nav-links a[aria-current="page"]{color:var(--cyan)}
+    .btn{display:inline-flex;align-items:center;gap:.4rem;border-radius:10px;padding:.7rem 1.05rem;font-weight:600;text-decoration:none;border:1px solid transparent;transition:transform .2s var(--ease),box-shadow .2s,border-color .2s,background .2s}
+    .btn:hover{transform:translateY(-1px)}.btn:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+    .btn-primary{background:linear-gradient(120deg,#7af0ff,var(--cyan-dim));color:#041018;box-shadow:0 0 28px var(--glow)}
+    .btn-secondary{background:transparent;border-color:var(--cyan);color:var(--cyan)}
+    .btn-ghost{background:transparent;border-color:var(--line);color:var(--silver)}
+    .hero{position:relative;z-index:1;padding:3.5rem 0 2.5rem}
+    .hero-grid{display:grid;gap:2.5rem;align-items:center}
+    @media(min-width:900px){.hero-grid{grid-template-columns:1.1fr .9fr}}
+    .code-line{font-family:var(--mono);font-size:clamp(1.5rem,3.4vw,2.4rem);font-weight:600;line-height:1.25}
+    .code-line .kw{color:#9fb4cc}.code-line .nm{background:linear-gradient(100deg,var(--cyan),#9ae8ff 40%,var(--silver));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .comment{font-family:var(--mono);color:var(--cyan);margin:.7rem 0 1rem;font-size:.95rem}
+    .lead{color:var(--muted);max-width:36em;margin:0 0 1.25rem}
+    .actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1rem}
+    .social{display:flex;gap:.5rem}.social a{width:2.4rem;height:2.4rem;border:1px solid var(--line);border-radius:10px;display:grid;place-items:center;color:var(--silver);background:var(--bg-1);transition:border-color .2s,box-shadow .2s}
+    .social a:hover{border-color:var(--cyan);box-shadow:0 0 16px var(--glow)}
+    .orbit{position:relative;min-height:320px;display:grid;place-items:center}
+    .orb{width:min(280px,70vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 35%,rgba(94,231,255,.22),transparent 55%),radial-gradient(circle at 60% 70%,rgba(197,208,222,.12),transparent 50%),var(--bg-1);border:1px solid rgba(94,231,255,.35);box-shadow:0 0 60px var(--glow),inset 0 0 40px rgba(94,231,255,.08);display:grid;place-items:center}
+    .orb span{font-family:var(--mono);font-size:3rem;color:rgba(232,238,247,.18);font-weight:700}
+    .badge{position:absolute;background:rgba(20,28,42,.92);border:1px solid var(--line);border-radius:12px;padding:.7rem .85rem;min-width:9.5rem;box-shadow:0 12px 30px rgba(0,0,0,.45);backdrop-filter:blur(8px);animation:float 5.5s ease-in-out infinite}
+    .badge strong{display:block;font-size:.92rem}.badge small{color:var(--muted);font-size:.75rem}
+    .badge.b1{top:8%;left:0;animation-delay:0s}.badge.b2{top:42%;right:0;animation-delay:.8s}.badge.b3{bottom:6%;left:12%;animation-delay:1.4s}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+    section.block{position:relative;z-index:1;padding:2.5rem 0 3.5rem}
+    .section-head{display:flex;justify-content:space-between;gap:1rem;align-items:end;margin-bottom:1.25rem;flex-wrap:wrap}
+    .section-head h2{margin:0;font-size:clamp(1.3rem,2.4vw,1.7rem)}.eyebrow{font-family:var(--mono);color:var(--cyan);font-size:.78rem;letter-spacing:.06em}
+    .filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+    .filter-btn{font:inherit;cursor:pointer;border-radius:999px;padding:.45rem .9rem;border:1px solid var(--line);background:var(--bg-1);color:var(--muted);transition:all .2s}
+    .filter-btn[aria-pressed="true"],.filter-btn:hover{border-color:var(--cyan);color:var(--cyan);box-shadow:0 0 14px var(--glow)}
+    .grid-3{display:grid;gap:1rem}@media(min-width:720px){.grid-3{grid-template-columns:repeat(3,1fr)}}
+    .card{background:var(--bg-2);border:1px solid var(--line);border-radius:var(--r);padding:1rem 1.05rem;transition:border-color .2s,transform .2s,box-shadow .2s}
+    .card:hover{border-color:rgba(94,231,255,.55);transform:translateY(-2px);box-shadow:0 10px 28px rgba(0,0,0,.35)}
+    .card h3{margin:.35rem 0 .4rem;font-size:1.02rem}.card p{margin:0;color:var(--muted);font-size:.92rem}
+    .label{font-family:var(--mono);font-size:.7rem;color:var(--cyan)}
+    .kit{border-top:1px solid var(--line);padding-top:1.5rem;margin-top:2rem}
+    .kit h3{margin:0 0 .75rem;font-size:1rem}
+    .kit-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:.8rem}
+    .back{position:relative;z-index:2;display:inline-block;margin:1rem 0 0;font-family:var(--mono);font-size:.8rem;color:var(--muted);text-decoration:none}
+    .back:hover{color:var(--cyan)}
+    @media (prefers-reduced-motion:reduce){
+      .badge,.particles span{animation:none!important}
+      .btn,.card,.filter-btn{transition:none!important}
+      .btn:hover,.card:hover{transform:none!important}
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要內容</a>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="particles" aria-hidden="true" id="particles"></div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="index.html">&lt; <b>Nero</b> /&gt;</a>
+      <ul class="nav-links">
+        <li><a href="#catalog" aria-current="page">服務</a></li>
+        <li><a href="#cases">案例</a></li>
+        <li><a href="#kit">配套</a></li>
+      </ul>
+      <a class="btn btn-primary" href="mailto:nero.kuang@gmail.com">聊聊需求</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="code-line"><span class="kw">const</span> name = <span class="nm">Nero</span>;</p>
+          <p class="comment">// Independent developer · Taiwan</p>
+          <p class="lead">把想法做成真正好用的網站。形象站、商城與自動化——同一套冷精密語感，按鈕與篩選都可點。</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#catalog">找到適合的服務 →</a>
+            <a class="btn btn-secondary" href="#cases">看看案例 &lt;/&gt;</a>
+          </div>
+          <div class="social" aria-label="社群示意">
+            <a href="#" aria-label="GitHub">GH</a>
+            <a href="mailto:nero.kuang@gmail.com" aria-label="Email">@</a>
+          </div>
+        </div>
+        <div class="orbit" aria-hidden="true">
+          <div class="orb"><span>&lt;/&gt;</span></div>
+          <div class="badge b1"><strong>Web</strong><small>形象／一頁式</small></div>
+          <div class="badge b2"><strong>Commerce</strong><small>商城／金流</small></div>
+          <div class="badge b3"><strong>Automation</strong><small>Bot／流程</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="catalog">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">&lt;Services /&gt;</p>
+            <h2>你的需求，從這裡開始。</h2>
+          </div>
+        </div>
+        <div class="filters" role="group" aria-label="服務篩選">
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+          <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">網站與形象</button>
+          <button type="button" class="filter-btn" data-filter="commerce" aria-pressed="false">商城與後台</button>
+          <button type="button" class="filter-btn" data-filter="auto" aria-pressed="false">自動化</button>
+        </div>
+        <p class="eyebrow" data-summary role="status" aria-live="polite">全部 · 6 項</p>
+        <div class="grid-3" id="service-grid">
+          <article class="card" data-col="web"><span class="label">WEB</span><h3>一頁式／形象官網</h3><p>Lite 到 Brand 價梯，範圍先對齊。</p></article>
+          <article class="card" data-col="web"><span class="label">WEB</span><h3>預約／報名頁</h3><p>時段與名額邏輯，適合工作室。</p></article>
+          <article class="card" data-col="commerce"><span class="label">COMMERCE</span><h3>網路商城</h3><p>列表、購物車、擇一金流串接。</p></article>
+          <article class="card" data-col="commerce"><span class="label">COMMERCE</span><h3>試算表後台</h3><p>輕量前台，資料落在表單工具。</p></article>
+          <article class="card" data-col="auto"><span class="label">AUTO</span><h3>通知 Bot</h3><p>訂單／表單事件推送到通訊軟體。</p></article>
+          <article class="card" data-col="auto"><span class="label">AUTO</span><h3>流程自動化</h3><p>重複作業交給腳本與排程。</p></article>
+        </div>
+
+        <div class="kit" id="kit">
+          <h3>配套：按鈕狀態</h3>
+          <div class="kit-row">
+            <a class="btn btn-primary" href="#">Primary</a>
+            <a class="btn btn-secondary" href="#">Secondary</a>
+            <a class="btn btn-ghost" href="#">Ghost</a>
+          </div>
+        </div>
+        <a class="back" href="index.html">← 回樣板選單</a>
+      </div>
+    </section>
+  </main>
+  <script>
+    (function () {
+      var p = document.getElementById('particles');
+      if (p && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        '<>%;{};//=*'.split('').forEach(function (ch, i) {
+          var s = document.createElement('span');
+          s.textContent = ch;
+          s.style.left = (8 + i * 11) + '%';
+          s.style.top = (40 + (i % 5) * 12) + '%';
+          s.style.animationDuration = (14 + i * 1.2) + 's';
+          p.appendChild(s);
+        });
+      }
+      var buttons = document.querySelectorAll('.filter-btn');
+      var cards = document.querySelectorAll('#service-grid .card');
+      var summary = document.querySelector('[data-summary]');
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var f = btn.getAttribute('data-filter');
+          buttons.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+          var n = 0;
+          cards.forEach(function (c) {
+            var show = f === 'all' || c.getAttribute('data-col') === f;
+            c.hidden = !show;
+            if (show) n++;
+          });
+          if (summary) summary.textContent = (btn.textContent.trim()) + ' · ' + n + ' 項';
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -27,6 +27,12 @@ python3 scripts/design-check.py
 bash scripts/gate-wave2.sh
 ```
 
+## SEO／AIO 備註
+
+- 真實檔：`robots.txt`、`sitemap.xml`、`llms.txt`（勿缺檔，否則 Caddy `try_files` 會回成首頁 HTML）
+- 合作說明權威 URL：`/process/`；`how-it-works.html` 僅轉址＋`canonical`
+- JSON-LD 的 `knowsAbout` 僅列頁面可見服務，不另堆未寫技術名
+
 ## 聯絡
 
 - Email: nero.kuang@gmail.com

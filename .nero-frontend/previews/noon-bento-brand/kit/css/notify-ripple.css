@@ -1,0 +1,26 @@
+/* Push ripple — use on success/notify moments; reduced-motion off */
+.nb-stage { position: relative; overflow: hidden; }
+.nb-ripple {
+  position: absolute;
+  left: 50%;
+  top: 22%;
+  width: 36px;
+  height: 36px;
+  margin-left: -18px;
+  pointer-events: none;
+  z-index: 0;
+}
+.nb-ripple::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 2px solid var(--nb-accent, #c4a35a);
+  border-radius: 50%;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .nb-ripple::before { animation: nb-ping 2.2s ease-out infinite; }
+}
+@keyframes nb-ping {
+  0% { opacity: 0.5; transform: scale(0.55); }
+  70%, 100% { opacity: 0; transform: scale(1.65); }
+}

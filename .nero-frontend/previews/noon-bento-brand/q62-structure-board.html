@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>午刻便當 — Q62 Logo 結構</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@500;700&family=Noto+Sans+TC:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#f2f0ea;color:#1f1c18;font-family:"Noto Sans TC",sans-serif;line-height:1.55}
+  header{max-width:72rem;margin:0 auto;padding:1.3rem 1.2rem .4rem}
+  h1{font-family:"IBM Plex Sans",sans-serif;font-size:1.35rem;margin:0 0 .35rem}
+  .lead{margin:0;color:#6e6558;max-width:46em}
+  .grid{max-width:72rem;margin:0 auto;padding:1rem 1.2rem 2rem;display:grid;gap:1rem}
+  @media(min-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+  .card{border:1px solid #d9d3c6;border-radius:16px;overflow:hidden;background:#fff}
+  .card.rec{outline:2px solid #2f6f5e;outline-offset:3px}
+  .hero{min-height:190px;padding:1.1rem;background:linear-gradient(160deg,#f7f3e8,#e8e0cc 60%,#d5c7a6);display:flex;flex-direction:column;justify-content:space-between}
+  .topline{font-size:.72rem;letter-spacing:.12em;opacity:.7;display:flex;justify-content:space-between}
+  .badge{background:#2f6f5e;color:#fff;border-radius:999px;padding:.1rem .4rem;letter-spacing:0;font-weight:700}
+  .lock{display:flex;gap:.8rem;align-items:center}
+  .lock img{width:64px;height:64px}
+  .nm{font-family:"IBM Plex Sans",sans-serif;font-weight:700;font-size:1.45rem}
+  .nm small{display:block;font-size:.72rem;letter-spacing:.14em;margin-top:.2rem;opacity:.7;font-weight:500;font-family:"Noto Sans TC",sans-serif}
+  .body{padding:1rem 1.1rem;background:#faf7f1;border-top:1px solid #e5dfd2}
+  .body h2{margin:0 0 .3rem;font-size:1rem;font-family:"IBM Plex Sans",sans-serif}
+  .body p{margin:0;color:#6e6558;font-size:.9rem}
+  footer{max-width:72rem;margin:0 auto;padding:0 1.2rem 2rem;color:#6e6558;font-size:.9rem}
+</style>
+</head>
+<body>
+<header>
+  <h1>午刻便當 — Q62 Logo 結構</h1>
+  <p class="lead">禁：促銷紅、黑金、診所綠、卡通、科技灰。請回 <strong>1／2／3／4</strong>。</p>
+</header>
+<section class="grid">
+  <article class="card">
+    <div class="hero">
+      <div class="topline"><span>OPTION 1</span><span></span></div>
+      <div class="lock"><img src="q62/word.svg" alt=""/><div class="nm">午刻便當<small>WORDMARK</small></div></div>
+    </div>
+    <div class="body"><h2>1 — Wordmark 為主</h2><p>字為主、小標可有；推播標題清楚。</p></div>
+  </article>
+  <article class="card">
+    <div class="hero">
+      <div class="topline"><span>OPTION 2</span><span></span></div>
+      <div class="lock"><img src="q62/combo.svg" alt=""/><div class="nm">午刻便當<small>COMBINATION</small></div></div>
+    </div>
+    <div class="body"><h2>2 — 組合標</h2><p>便當盒符號＋字；訂單通知頭像好認。</p></div>
+  </article>
+  <article class="card">
+    <div class="hero">
+      <div class="topline"><span>OPTION 3</span><span></span></div>
+      <div class="lock"><img src="q62/abs.svg" alt=""/><div class="nm">午刻便當<small>ABSTRACT</small></div></div>
+    </div>
+    <div class="body"><h2>3 — 抽象符號為主</h2><p>幾何／光角；都市感強，家常弱一點。</p></div>
+  </article>
+  <article class="card rec">
+    <div class="hero" style="background:linear-gradient(160deg,#f7f3e8,#ebe4d4)">
+      <div class="topline"><span>OPTION 4</span><span class="badge">建議</span></div>
+      <div class="lock">
+        <img src="q62/word.svg" alt="" width="40"/>
+        <img src="q62/combo.svg" alt="" width="40"/>
+        <img src="q62/abs.svg" alt="" width="40"/>
+        <div class="nm">三套都做<small>再挑</small></div>
+      </div>
+    </div>
+    <div class="body"><h2>4 — 三套都做給我挑</h2><p>與前四品牌流程一致（建議）。</p></div>
+  </article>
+</section>
+<footer>符號僅結構示意，正式隱喻下一題再定。</footer>
+</body>
+</html>

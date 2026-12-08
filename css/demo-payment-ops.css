@@ -1,0 +1,94 @@
+/* Payment Ops Lab — Orbit dark mock */
+.pay-main {
+  width: min(100% - 2rem, 1100px);
+  margin: 1.2rem auto 2rem;
+  display: grid;
+  gap: 1rem;
+}
+.pay-intro {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .8rem 1.2rem;
+  padding: 1rem 1.15rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--bg-elev);
+}
+.pay-intro strong { display: block; font-size: 1.05rem; letter-spacing: -.02em; }
+.pay-intro p { margin: .35rem 0 0; color: var(--muted); font-size: .88rem; max-width: 42em; }
+.pay-grid {
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  gap: 1rem;
+}
+.pay-panel {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--bg-1);
+  padding: 1rem 1.1rem 1.15rem;
+  min-width: 0;
+}
+.pay-panel h2 {
+  margin: 0 0 .85rem;
+  font: .72rem/1.5 var(--mono);
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.pay-channels { display: grid; gap: .65rem; margin: 0; padding: 0; list-style: none; }
+.pay-channel {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: .35rem .8rem;
+  padding: .85rem .9rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--bg-elev);
+}
+.pay-channel[data-state="down"] { border-color: color-mix(in srgb, var(--danger) 55%, var(--line)); }
+.pay-channel[data-state="degraded"] { border-color: color-mix(in srgb, var(--warn) 55%, var(--line)); }
+.pay-channel strong { font-size: .95rem; }
+.pay-channel .pay-meta { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: .45rem .8rem; color: var(--muted); font: .75rem/1.5 var(--mono); }
+.pay-actions { display: flex; flex-wrap: wrap; gap: .55rem; margin-top: 1rem; }
+.pay-log {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: .55rem;
+  max-height: 22rem;
+  overflow: auto;
+}
+.pay-log li {
+  padding: .7rem .8rem;
+  border-left: 3px solid var(--accent);
+  border-radius: 0 6px 6px 0;
+  background: var(--bg-elev);
+  font-size: .86rem;
+  color: var(--silver);
+}
+.pay-log li[data-kind="alert"] { border-left-color: var(--warn); }
+.pay-log li[data-kind="fail"] { border-left-color: var(--danger); }
+.pay-log li time { display: block; font: .7rem/1.5 var(--mono); color: var(--muted); margin-bottom: .2rem; }
+.pay-route {
+  margin-top: 1rem;
+  padding: .85rem .95rem;
+  border-radius: 8px;
+  border: 1px dashed color-mix(in srgb, var(--accent) 40%, var(--line));
+  font: .85rem/1.65 var(--font);
+  color: var(--muted);
+}
+.pay-route strong { color: var(--text); }
+.pay-footer {
+  width: min(100% - 2rem, 1100px);
+  margin: 0 auto 2rem;
+  color: var(--muted);
+  font-size: .78rem;
+}
+@media (max-width: 860px) {
+  .pay-grid { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pay-channel, .dk-btn { transition: none; }
+}

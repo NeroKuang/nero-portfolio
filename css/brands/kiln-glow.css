@@ -1,0 +1,21 @@
+/* Kiln mouth soft glow — mount on .rak-glow host; respects reduced motion */
+.rak-stage { position: relative; overflow: hidden; }
+.rak-glow {
+  position: absolute;
+  left: 50%;
+  top: 42%;
+  width: 55%;
+  height: 55%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(217, 120, 58, 0.42), transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .rak-glow { animation: rak-shimmer 4s ease-in-out infinite; }
+}
+@keyframes rak-shimmer {
+  0%, 100% { opacity: 0.18; transform: translate(-50%, -50%) scale(0.92); }
+  50% { opacity: 0.48; transform: translate(-50%, -50%) scale(1.05); }
+}

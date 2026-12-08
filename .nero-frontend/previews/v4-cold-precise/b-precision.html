@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nero — Precision Grid 樣板</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600;700&family=Noto+Sans+TC:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#070a10;--panel:#0d1420;--line:#1e2a3c;--text:#e8eef7;--muted:#8b9bb0;
+      --cyan:#5ee7ff;--cyan-dim:#2bb8d6;--silver:#c5d0de;
+      --font:"IBM Plex Sans","Noto Sans TC",sans-serif;--mono:"IBM Plex Mono",monospace;
+      --ease:cubic-bezier(.22,1,.36,1);
+    }
+    *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);line-height:1.7}
+    .wrap{width:min(1080px,100% - 2rem);margin-inline:auto}
+    body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;
+      background-image:linear-gradient(rgba(94,231,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(94,231,255,.05) 1px,transparent 1px);
+      background-size:40px 40px}
+    header{border-bottom:1px solid var(--line);background:rgba(7,10,16,.9);position:sticky;top:0;z-index:10;backdrop-filter:blur(10px)}
+    .nav{display:flex;justify-content:space-between;align-items:center;padding:.75rem 0;gap:1rem}
+    .brand{font-family:var(--mono);font-weight:600;text-decoration:none;color:var(--cyan);letter-spacing:.04em}
+    nav ul{display:flex;gap:1.1rem;list-style:none;margin:0;padding:0}
+    nav a{color:var(--muted);text-decoration:none;font-size:.9rem;padding-bottom:.2rem;border-bottom:2px solid transparent}
+    nav a[aria-current="page"],nav a:hover{color:var(--text);border-bottom-color:var(--cyan)}
+    .btn{display:inline-flex;align-items:center;gap:.35rem;padding:.55rem .95rem;border-radius:4px;font-weight:600;text-decoration:none;border:1px solid transparent;transition:background .15s,border-color .15s,color .15s}
+    .btn:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+    .btn-primary{background:var(--cyan);color:#041018}
+    .btn-primary:hover{background:#8af3ff}
+    .btn-secondary{border-color:var(--line);color:var(--silver)}.btn-secondary:hover{border-color:var(--cyan);color:var(--cyan)}
+    .btn-ghost{color:var(--muted)}.btn-ghost:hover{color:var(--cyan)}
+    .hero{padding:3.25rem 0 2rem;position:relative;z-index:1}
+    .meta{font-family:var(--mono);font-size:.75rem;color:var(--cyan);letter-spacing:.08em}
+    h1{font-size:clamp(1.7rem,3.2vw,2.35rem);line-height:1.25;margin:.5rem 0 .8rem;max-width:16em}
+    h1 em{font-style:normal;color:var(--cyan)}
+    .lead{color:var(--muted);max-width:38em;margin:0 0 1.2rem}
+    .actions{display:flex;flex-wrap:wrap;gap:.6rem}
+    .rail{margin-top:2rem;display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line)}
+    .rail a{padding:.85rem 1rem;text-decoration:none;color:var(--muted);border-right:1px solid var(--line);font-family:var(--mono);font-size:.78rem}
+    .rail a:last-child{border-right:0}.rail a:hover{color:var(--cyan);background:rgba(94,231,255,.04)}
+    @media(max-width:700px){.rail{grid-template-columns:1fr}.rail a{border-right:0;border-bottom:1px solid var(--line)}}
+    section{padding:2rem 0 3rem;position:relative;z-index:1}
+    .tabs{display:flex;gap:0;border-bottom:1px solid var(--line);margin-bottom:1.2rem}
+    .tab{font:inherit;background:none;border:0;border-bottom:2px solid transparent;color:var(--muted);padding:.65rem 1rem;cursor:pointer;margin-bottom:-1px}
+    .tab[aria-selected="true"]{color:var(--cyan);border-bottom-color:var(--cyan)}
+    .tab:hover{color:var(--text)}.tab:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+    .panel[hidden]{display:none}
+    .list{display:grid;gap:.65rem}
+    .row{display:grid;grid-template-columns:7rem 1fr auto;gap:1rem;align-items:center;padding:.85rem 1rem;border:1px solid var(--line);background:var(--panel);transition:border-color .15s}
+    .row:hover{border-color:var(--cyan-dim)}
+    .row .k{font-family:var(--mono);font-size:.72rem;color:var(--cyan)}
+    .row h3{margin:0;font-size:.98rem}.row p{margin:0;color:var(--muted);font-size:.88rem}
+    .row .go{font-family:var(--mono);font-size:.75rem;color:var(--silver);text-decoration:none}
+    @media(max-width:640px){.row{grid-template-columns:1fr;gap:.35rem}}
+    .kit{margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--line)}
+    .kit-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:.6rem 0 1rem}
+    .back{font-family:var(--mono);font-size:.8rem;color:var(--muted);text-decoration:none}
+    .back:hover{color:var(--cyan)}
+    @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="index.html">NERO</a>
+      <nav aria-label="主選單">
+        <ul>
+          <li><a href="#work" aria-current="page">服務</a></li>
+          <li><a href="#kit">配套</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-primary" href="mailto:nero.kuang@gmail.com">聊聊需求</a>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <p class="meta">NR / PRECISION · COLD CYAN</p>
+        <h1>把想法，做成<em>真正好用</em>的網站。</h1>
+        <p class="lead">同一套冷精密色票，但少光暈、多線框——偏工具與接案目錄。篩選用底線 Tab，不是膠囊。</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#work">服務目錄</a>
+          <a class="btn btn-secondary" href="#kit">看配套</a>
+          <a class="btn btn-ghost" href="index.html">回選單</a>
+        </div>
+        <div class="rail" aria-label="快速索引">
+          <a href="#work">01 · SERVICES</a>
+          <a href="#work">02 · FILTER TABS</a>
+          <a href="#kit">03 · BUTTON KIT</a>
+        </div>
+      </div>
+    </section>
+    <section id="work">
+      <div class="wrap">
+        <div class="tabs" role="tablist" aria-label="服務分類">
+          <button class="tab" role="tab" id="t-all" aria-controls="p-all" aria-selected="true">全部</button>
+          <button class="tab" role="tab" id="t-web" aria-controls="p-web" aria-selected="false">網站</button>
+          <button class="tab" role="tab" id="t-com" aria-controls="p-com" aria-selected="false">商城</button>
+          <button class="tab" role="tab" id="t-auto" aria-controls="p-auto" aria-selected="false">自動化</button>
+        </div>
+        <div class="panel" role="tabpanel" id="p-all" aria-labelledby="t-all">
+          <div class="list">
+            <div class="row"><span class="k">WEB</span><div><h3>一頁式／形象官網</h3><p>Lite／Standard／Brand</p></div><a class="go" href="#">OPEN →</a></div>
+            <div class="row"><span class="k">COM</span><div><h3>網路商城</h3><p>含一種金流</p></div><a class="go" href="#">OPEN →</a></div>
+            <div class="row"><span class="k">AUTO</span><div><h3>通知 Bot</h3><p>事件推送</p></div><a class="go" href="#">OPEN →</a></div>
+          </div>
+        </div>
+        <div class="panel" role="tabpanel" id="p-web" aria-labelledby="t-web" hidden>
+          <div class="list">
+            <div class="row"><span class="k">WEB</span><div><h3>一頁式／形象官網</h3><p>公開價目可對齊</p></div><a class="go" href="#">OPEN →</a></div>
+            <div class="row"><span class="k">WEB</span><div><h3>預約／報名頁</h3><p>時段與名額</p></div><a class="go" href="#">OPEN →</a></div>
+          </div>
+        </div>
+        <div class="panel" role="tabpanel" id="p-com" aria-labelledby="t-com" hidden>
+          <div class="list">
+            <div class="row"><span class="k">COM</span><div><h3>網路商城</h3><p>起價見價目頁</p></div><a class="go" href="#">OPEN →</a></div>
+            <div class="row"><span class="k">COM</span><div><h3>試算表後台</h3><p>輕量營運</p></div><a class="go" href="#">OPEN →</a></div>
+          </div>
+        </div>
+        <div class="panel" role="tabpanel" id="p-auto" aria-labelledby="t-auto" hidden>
+          <div class="list">
+            <div class="row"><span class="k">AUTO</span><div><h3>通知 Bot</h3><p>訂單／表單</p></div><a class="go" href="#">OPEN →</a></div>
+          </div>
+        </div>
+        <div class="kit" id="kit">
+          <p class="meta">BUTTON KIT</p>
+          <div class="kit-row">
+            <a class="btn btn-primary" href="#">Primary</a>
+            <a class="btn btn-secondary" href="#">Secondary</a>
+            <a class="btn btn-ghost" href="#">Ghost</a>
+          </div>
+          <a class="back" href="index.html">← 回樣板選單</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script>
+    (function(){
+      var tabs=[].slice.call(document.querySelectorAll('.tab'));
+      var panels={
+        't-all':document.getElementById('p-all'),
+        't-web':document.getElementById('p-web'),
+        't-com':document.getElementById('p-com'),
+        't-auto':document.getElementById('p-auto')
+      };
+      tabs.forEach(function(tab){
+        tab.addEventListener('click',function(){
+          tabs.forEach(function(t){t.setAttribute('aria-selected',t===tab?'true':'false');});
+          Object.keys(panels).forEach(function(id){panels[id].hidden=id!==tab.id;});
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

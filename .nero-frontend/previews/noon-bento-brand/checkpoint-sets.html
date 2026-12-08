@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>午刻便當 — 三套組合標 Checkpoint</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@500;700&family=Noto+Sans+TC:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+ :root{--ink:#1f1c18;--muted:#6e6558;--line:#e0d6c0;--accent:#c4a35a;--bg:#f7f3e8}
+ *{box-sizing:border-box}
+ body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",sans-serif;line-height:1.55}
+ header{max-width:78rem;margin:0 auto;padding:1.3rem 1.2rem .5rem}
+ h1{font-family:"IBM Plex Sans",sans-serif;font-size:1.4rem;margin:0 0 .35rem}
+ .lead{margin:0;color:var(--muted);max-width:48em}
+ .grid{max-width:78rem;margin:0 auto;padding:1rem 1.2rem;display:grid;gap:1rem}
+ @media(min-width:1000px){.grid{grid-template-columns:repeat(3,1fr)}}
+ .set{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+ .set.rec{outline:2px solid #2f6f5e;outline-offset:3px}
+ .hero{position:relative;padding:1.2rem;min-height:250px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;gap:1rem;
+   background:linear-gradient(160deg,#f7f3e8,#ebe2cc 55%,#d8c49a)}
+ .ping{position:absolute;left:50%;top:22%;width:36px;height:36px;margin-left:-18px;pointer-events:none}
+ .ping i{position:absolute;inset:0;border:2px solid var(--accent);border-radius:50%}
+ @media (prefers-reduced-motion: no-preference){.ping i{animation:ping 2.2s ease-out infinite}}
+ @keyframes ping{0%{opacity:.5;transform:scale(.55)}70%,100%{opacity:0;transform:scale(1.65)}}
+ .hero > *:not(.ping){position:relative;z-index:1}
+ .topline{font-size:.72rem;letter-spacing:.1em;opacity:.75;display:flex;justify-content:space-between}
+ .badge{background:#2f6f5e;color:#fff;border-radius:999px;padding:.12rem .4rem;font-weight:700;letter-spacing:0}
+ .lock{display:flex;gap:.8rem;align-items:center}
+ .lock img{width:64px;height:64px}
+ .nm{font-family:"IBM Plex Sans",sans-serif;font-weight:700;font-size:1.55rem}
+ .nm small{display:block;font-size:.72rem;letter-spacing:.14em;opacity:.7;margin-top:.2rem;font-weight:500;font-family:"Noto Sans TC",sans-serif}
+ .sw{display:flex;gap:.35rem}
+ .sw i{width:1.45rem;height:1.45rem;border-radius:5px;border:1px solid rgb(0 0 0 / 12%)}
+ .body{padding:1rem 1.1rem 1.15rem;background:#faf7f1;border-top:1px solid var(--line);flex:1}
+ .body h2{margin:0 0 .35rem;font-size:1.02rem;font-family:"IBM Plex Sans",sans-serif}
+ .body p{margin:0 0 .45rem;color:var(--muted);font-size:.9rem}
+ .meta{font-size:.82rem;color:#8a7d68}
+ footer{max-width:78rem;margin:0 auto;padding:0 1.2rem 2.4rem;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<header>
+  <h1>午刻便當 — 三套組合標 Checkpoint</h1>
+  <p class="lead">格盤＋午點 · 推播涟漪 · IBM Plex。皆為組合標變奏。請回 <strong>A／B／C</strong>。</p>
+</header>
+<section class="grid">
+  <article class="set A rec">
+    <div class="hero">
+      <div class="ping" aria-hidden="true"><i></i></div>
+      <div class="topline"><span>SET A · 經典格盤</span><span class="badge">建議</span></div>
+      <div class="lock">
+        <img src="sets/a-symbol.svg" alt="" />
+        <div class="nm">午刻便當<small>NOON BENTO</small></div>
+      </div>
+      <div class="sw"><i style="background:#f7f3e8"></i><i style="background:#ebe2cc"></i><i style="background:#c4a35a"></i><i style="background:#1f1c18"></i></div>
+    </div>
+    <div class="body">
+      <h2>A — 經典格盤</h2>
+      <p>二分格＋上方午點；最家常、通知頭像也好認。</p>
+      <div class="meta">組合 · 盒外午點</div>
+    </div>
+  </article>
+  <article class="set B">
+    <div class="hero">
+      <div class="ping" aria-hidden="true"><i></i></div>
+      <div class="topline"><span>SET B · 三分格</span><span></span></div>
+      <div class="lock">
+        <img src="sets/b-symbol.svg" alt="" />
+        <div class="nm">午刻便當<small>NOON BENTO</small></div>
+      </div>
+      <div class="sw"><i style="background:#f7f3e8"></i><i style="background:#ebe2cc"></i><i style="background:#c4a35a"></i><i style="background:#1f1c18"></i></div>
+    </div>
+    <div class="body">
+      <h2>B — 三分格內嵌午點</h2>
+      <p>午點落在上格；更「便當盒」、構圖較密。</p>
+      <div class="meta">組合 · 盒內午點</div>
+    </div>
+  </article>
+  <article class="set C">
+    <div class="hero">
+      <div class="ping" aria-hidden="true"><i></i></div>
+      <div class="topline"><span>SET C · 圓章頭像</span><span></span></div>
+      <div class="lock">
+        <img src="sets/c-symbol.svg" alt="" />
+        <div class="nm">午刻便當<small>NOON BENTO</small></div>
+      </div>
+      <div class="sw"><i style="background:#f7f3e8"></i><i style="background:#ebe2cc"></i><i style="background:#c4a35a"></i><i style="background:#1f1c18"></i></div>
+    </div>
+    <div class="body">
+      <h2>C — 圓章頭像</h2>
+      <p>圓框迷你格盤；最貼推播 avatar／App 圖示。</p>
+      <div class="meta">組合 · 圓章容器</div>
+    </div>
+  </article>
+</section>
+<footer>選一套後做 kit。也可混搭。</footer>
+</body>
+</html>

@@ -41,6 +41,9 @@ class Page(HTMLParser):
             self.stack.append(tag)
 
     def handle_endtag(self, tag):
+        # HTMLParser calls endtag after startendtag for <img />; void elements never enter the stack.
+        if tag in VOID:
+            return
         if not self.stack or self.stack[-1] != tag:
             self.errors.append('Unexpected closing ' + tag)
         else:
@@ -48,7 +51,7 @@ class Page(HTMLParser):
 
 
 def main():
-    files = [ROOT / 'index.html', ROOT / 'pricing.html', ROOT / 'how-it-works.html']
+    files = [ROOT / 'index.html', ROOT / 'about.html', ROOT / 'pricing.html', ROOT / 'process' / 'index.html', ROOT / 'how-it-works.html']
     files += sorted((ROOT / 'work').glob('*.html'))
     files += sorted((ROOT / 'demo').glob('*.html'))
     pages = {}
@@ -82,14 +85,18 @@ def main():
             elif url.fragment and not url.fragment.startswith('/') and target in pages:
                 if url.fragment not in pages[target].ids:
                     errors.append((path.relative_to(ROOT), 'Missing anchor: ' + ref))
-    for name in ('pricing.html', 'how-it-works.html'):
-        original = ROOT / '.nero-frontend' / 'before-design' / name
-        if original.exists():
+    price_pairs = (
+        ('pricing.html', ROOT / 'pricing.html'),
+        ('how-it-works.html', ROOT / 'process' / 'index.html'),
+    )
+    for legacy_name, current in price_pairs:
+        original = ROOT / '.nero-frontend' / 'before-design' / legacy_name
+        if original.exists() and current.exists():
             pattern = r'<td[^>]*class="price"[^>]*>(.*?)</td>'
             old = re.findall(pattern, original.read_text(), re.S)
-            new = re.findall(pattern, (ROOT / name).read_text(), re.S)
+            new = re.findall(pattern, current.read_text(), re.S)
             if old != new:
-                errors.append((name, 'Original price values changed'))
+                errors.append((current.relative_to(ROOT), 'Original price values changed'))
     for script in sorted((ROOT / 'js').glob('*.js')):
         subprocess.run(['node', '--check', str(script)], check=True)
         if script.name.startswith('demo-') and re.search(r'innerHTML\s*=', script.read_text()):

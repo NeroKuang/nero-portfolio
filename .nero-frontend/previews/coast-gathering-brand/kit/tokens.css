@@ -1,0 +1,17 @@
+/* 沿岸小聚 — Set C 水痕小聚 + wave wash (2026-12-01) */
+:root, [data-brand="coast-gathering"] {
+  --cg-bg-0: #e9f1f6;
+  --cg-bg-1: #b7cce0;
+  --cg-bg-2: #9bb8d0;
+  --cg-ink: #0f1a24;
+  --cg-muted: #4a6070;
+  --cg-accent: #3d6f8f;
+  --cg-accent-2: #5a8fad;
+  --cg-line: #c9dbe8;
+  --cg-font-display: "Fraunces", "Noto Serif TC", serif;
+  --cg-font-text: "Noto Sans TC", "PingFang TC", sans-serif;
+  --cg-wash-a: rgb(61 111 143 / 18%);
+  --cg-wash-b: rgb(90 143 173 / 32%);
+  --cg-dark-0: #0f1a24;
+  --cg-dark-ink: #e9f1f6;
+}

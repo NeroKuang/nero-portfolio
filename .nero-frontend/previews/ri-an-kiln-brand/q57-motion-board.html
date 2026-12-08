@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>日安小窯 — Q57 動效／材質</title>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,700&family=Noto+Sans+TC:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#fff8ef;color:#2a241c;font-family:"Noto Sans TC",sans-serif;line-height:1.55}
+  header{max-width:72rem;margin:0 auto;padding:1.3rem 1.2rem .4rem}
+  h1{font-family:Literata,serif;font-size:1.4rem;margin:0 0 .35rem}
+  .lead{margin:0;color:#8a6a4a;max-width:48em}
+  .grid{max-width:72rem;margin:0 auto;padding:1rem 1.2rem 2rem;display:grid;gap:1rem}
+  @media(min-width:900px){.grid{grid-template-columns:repeat(3,1fr)}}
+  .card{border:1px solid #edd8bc;border-radius:16px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+  .card.rec{outline:2px solid #2f6f5e;outline-offset:3px}
+  .hero{position:relative;min-height:220px;padding:1.15rem;background:linear-gradient(160deg,#fff8ef,#f3d9b8 55%,#e8a46a);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+  .topline{font-size:.72rem;letter-spacing:.12em;opacity:.75;display:flex;justify-content:space-between;position:relative;z-index:1}
+  .badge{background:#2f6f5e;color:#fff;border-radius:999px;padding:.1rem .4rem;letter-spacing:0;font-weight:700}
+  .mark{position:relative;z-index:1;width:88px;height:88px;margin:.4rem 0}
+  .nm{position:relative;z-index:1;font-family:Literata,serif;font-weight:700;font-size:1.35rem}
+  .body{padding:1rem 1.1rem;background:#fffaf3;border-top:1px solid #edd8bc;flex:1}
+  .body h2{margin:0 0 .3rem;font-size:1rem;font-family:Literata,serif}
+  .body p{margin:0;color:#8a6a4a;font-size:.9rem}
+  footer{max-width:72rem;margin:0 auto;padding:0 1.2rem 2rem;color:#8a6a4a;font-size:.9rem}
+  /* steam */
+  .steam path{stroke:#d9783a;fill:none;stroke-width:3;stroke-linecap:round;opacity:.85}
+  @media (prefers-reduced-motion: no-preference){
+    .steam path{animation:rise 2.8s ease-in-out infinite}
+    .steam path:nth-child(2){animation-delay:.4s}
+    .heat{animation:shimmer 4s ease-in-out infinite}
+  }
+  @keyframes rise{0%,100%{transform:translateY(4px);opacity:.35}50%{transform:translateY(-8px);opacity:.9}}
+  @keyframes shimmer{0%,100%{opacity:.15}50%{opacity:.4}}
+  .heat{position:absolute;inset:20% 30% 40%;background:radial-gradient(circle,rgba(217,120,58,.45),transparent 70%);pointer-events:none}
+  .paper{position:absolute;inset:0;opacity:.22;mix-blend-mode:multiply;pointer-events:none;
+    background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-size:140px}
+</style>
+</head>
+<body>
+<header>
+  <h1>日安小窯 — Q57 動效／材質</h1>
+  <p class="lead">隱喻已鎖：拱窯＋熱氣。減動時動畫關閉。請回 <strong>1／2／3</strong>。</p>
+</header>
+<section class="grid">
+  <article class="card rec">
+    <div class="hero">
+      <div class="topline"><span>OPTION 1</span><span class="badge">建議</span></div>
+      <svg class="mark steam" viewBox="0 0 100 100" aria-hidden="true">
+        <path d="M28 72 C28 40 72 40 72 72"/><path d="M38 72 V78 H62 V72" stroke="#2a241c" fill="none" stroke-width="3.5"/>
+        <path d="M44 50 C47 42 53 42 56 50"/><path d="M48 46 C50 38 52 38 54 44"/>
+      </svg>
+      <div class="nm">緩升熱氣</div>
+    </div>
+    <div class="body"><h2>1 — 緩升熱氣</h2><p>午後慢節奏；logo 熱氣線緩慢起伏。不搶後台操作。</p></div>
+  </article>
+  <article class="card">
+    <div class="hero">
+      <div class="heat" aria-hidden="true"></div>
+      <div class="topline"><span>OPTION 2</span><span></span></div>
+      <svg class="mark" viewBox="0 0 100 100" aria-hidden="true">
+        <path d="M28 72 C28 40 72 40 72 72" stroke="#2a241c" fill="none" stroke-width="3.5"/>
+        <path d="M38 72 V78 H62 V72" stroke="#2a241c" fill="none" stroke-width="3.5"/>
+        <path d="M44 48 C48 40 52 40 56 48" stroke="#d9783a" fill="none" stroke-width="3"/>
+      </svg>
+      <div class="nm">窯口微光</div>
+    </div>
+    <div class="body"><h2>2 — 窯口微光</h2><p>背景呼吸光暈；較氣氛，但易像裝飾過重。</p></div>
+  </article>
+  <article class="card">
+    <div class="hero">
+      <div class="paper" aria-hidden="true"></div>
+      <div class="topline"><span>OPTION 3</span><span></span></div>
+      <svg class="mark" viewBox="0 0 100 100" aria-hidden="true">
+        <path d="M28 72 C28 40 72 40 72 72" stroke="#2a241c" fill="none" stroke-width="3.5"/>
+        <path d="M38 72 V78 H62 V72" stroke="#2a241c" fill="none" stroke-width="3.5"/>
+        <path d="M44 48 C48 40 52 40 56 48" stroke="#d9783a" fill="none" stroke-width="3"/>
+      </svg>
+      <div class="nm">米紙靜紋</div>
+    </div>
+    <div class="body"><h2>3 — 米紙靜紋（無動）</h2><p>只要輕紙感材質、無動效；最安靜，午後「窯」活感弱。</p></div>
+  </article>
+</section>
+<footer>可回「1+3」等混搭。</footer>
+</body>
+</html>

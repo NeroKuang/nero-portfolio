@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <path d="M20 28 H80 V72 H20 Z" stroke="#fff" stroke-width="4"/>
+  <text x="50" y="56" text-anchor="middle" font-family="Fraunces, serif" font-size="32" font-weight="700" fill="#fff">聚</text>
+  <circle cx="72" cy="34" r="4" fill="#fff"/>
+</svg>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nero — Cover Cinema 樣板</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600;700&family=Noto+Sans+TC:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#05070c;--panel:#0c121c;--line:#243044;--text:#e8eef7;--muted:#8b9bb0;
+      --cyan:#5ee7ff;--cyan-dim:#2bb8d6;--silver:#c5d0de;--glow:rgba(94,231,255,.32);
+      --font:"IBM Plex Sans","Noto Sans TC",sans-serif;--mono:"IBM Plex Mono",monospace;
+      --ease:cubic-bezier(.22,1,.36,1);
+    }
+    *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);line-height:1.7}
+    .wrap{width:min(1120px,100% - 2rem);margin-inline:auto}
+    header{position:sticky;top:0;z-index:20;backdrop-filter:blur(16px);background:rgba(5,7,12,.75);border-bottom:1px solid var(--line)}
+    .nav{display:flex;justify-content:space-between;align-items:center;padding:.85rem 0}
+    .brand{font-weight:700;text-decoration:none;letter-spacing:.02em}
+    .brand span{color:var(--cyan)}
+    .btn{display:inline-flex;align-items:center;padding:.65rem 1rem;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid transparent;transition:transform .2s var(--ease),box-shadow .2s}
+    .btn:hover{transform:translateY(-1px)}.btn:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+    .btn-primary{background:linear-gradient(110deg,var(--cyan),#9ad7e8);color:#041018;box-shadow:0 0 24px var(--glow)}
+    .btn-ghost{border-color:var(--line);color:var(--silver)}
+    .hero{padding:2.75rem 0 1.5rem}
+    .eyebrow{font-family:var(--mono);color:var(--cyan);font-size:.78rem}
+    h1{font-size:clamp(1.6rem,3vw,2.2rem);margin:.4rem 0 .7rem;max-width:14em}
+    .lead{color:var(--muted);max-width:36em;margin:0 0 1rem}
+    .filters{display:flex;flex-wrap:wrap;gap:.45rem;margin:1.5rem 0 1rem}
+    .filter-btn{border:1px solid var(--line);background:var(--panel);color:var(--muted);border-radius:999px;padding:.4rem .85rem;font:inherit;cursor:pointer}
+    .filter-btn[aria-pressed="true"],.filter-btn:hover{border-color:var(--cyan);color:var(--cyan);box-shadow:0 0 14px var(--glow)}
+    .covers{display:grid;gap:1rem}
+    @media(min-width:800px){.covers{grid-template-columns:1.4fr 1fr;grid-template-rows:auto auto}
+      .covers .cover:first-child{grid-row:1/3}}
+    .cover{position:relative;min-height:220px;border-radius:16px;overflow:hidden;border:1px solid var(--line);isolation:isolate;text-decoration:none;color:inherit;display:block}
+    .cover .art{position:absolute;inset:0;background:
+      radial-gradient(circle at 30% 20%,rgba(94,231,255,.35),transparent 40%),
+      radial-gradient(circle at 80% 80%,rgba(197,208,222,.18),transparent 45%),
+      linear-gradient(160deg,#0a1524,#132033 45%,#0b1018);
+      transform:scale(1.02);transition:transform .45s var(--ease)}
+    .cover.c2 .art{background:
+      radial-gradient(circle at 70% 30%,rgba(94,231,255,.28),transparent 42%),
+      linear-gradient(200deg,#101820,#0a1018)}
+    .cover.c3 .art{background:
+      linear-gradient(135deg,rgba(94,231,255,.2),transparent 40%),
+      linear-gradient(20deg,#121a28,#0a0e14)}
+    .cover .sweep{position:absolute;inset:-40% -60%;background:linear-gradient(105deg,transparent 40%,rgba(94,231,255,.18) 50%,transparent 60%);transform:translateX(-30%) rotate(8deg);transition:transform .7s var(--ease);pointer-events:none}
+    .cover:hover .art,.cover:focus-visible .art{transform:scale(1.06)}
+    .cover:hover .sweep,.cover:focus-visible .sweep{transform:translateX(35%) rotate(8deg)}
+    .cover:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+    .cover .body{position:relative;z-index:2;padding:1.2rem;min-height:inherit;display:flex;flex-direction:column;justify-content:flex-end;background:linear-gradient(transparent 20%,rgba(5,7,12,.82))}
+    .cover .tag{font-family:var(--mono);font-size:.7rem;color:var(--cyan)}
+    .cover h3{margin:.25rem 0;font-size:1.15rem}
+    .cover p{margin:0;color:var(--silver);font-size:.9rem}
+    .kit{margin:2.5rem 0 1rem;padding-top:1.25rem;border-top:1px solid var(--line)}
+    .kit-row{display:flex;flex-wrap:wrap;gap:.55rem;margin:.7rem 0}
+    .back{font-family:var(--mono);font-size:.8rem;color:var(--muted);text-decoration:none}
+    .back:hover{color:var(--cyan)}
+    @media(prefers-reduced-motion:reduce){
+      .cover .art,.cover .sweep{transition:none!important}
+      .cover:hover .art{transform:none}
+      .cover:hover .sweep{transform:translateX(-30%) rotate(8deg)}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="index.html">Nero <span>Cases</span></a>
+      <a class="btn btn-primary" href="mailto:nero.kuang@gmail.com">聊聊需求</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow">// cover cinema · cold precise</p>
+      <h1>案例先抓住視線，再說服務。</h1>
+      <p class="lead">冷青掃光與大封面層次——專門回應「封面太平」。篩選與按鈕仍可點；選這套後會把封面系統併回主站。</p>
+      <div class="actions" style="display:flex;gap:.6rem;flex-wrap:wrap">
+        <a class="btn btn-primary" href="#cases">看封面</a>
+        <a class="btn btn-ghost" href="index.html">回選單</a>
+      </div>
+    </section>
+
+    <div class="filters" role="group" aria-label="案例篩選">
+      <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+      <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">網站</button>
+      <button type="button" class="filter-btn" data-filter="commerce" aria-pressed="false">商城</button>
+      <button type="button" class="filter-btn" data-filter="auto" aria-pressed="false">自動化</button>
+    </div>
+    <p class="eyebrow" data-summary role="status" aria-live="polite">全部 · 3 件</p>
+
+    <div class="covers" id="cases">
+      <a class="cover c1" href="#" data-col="web">
+        <div class="art" aria-hidden="true"></div>
+        <div class="sweep" aria-hidden="true"></div>
+        <div class="body">
+          <span class="tag">WEB · NR-01</span>
+          <h3>Studio 一頁式形象</h3>
+          <p>大封面＋掃光，進場就有層次。</p>
+        </div>
+      </a>
+      <a class="cover c2" href="#" data-col="commerce">
+        <div class="art" aria-hidden="true"></div>
+        <div class="sweep" aria-hidden="true"></div>
+        <div class="body">
+          <span class="tag">COMMERCE · NR-02</span>
+          <h3>Shop Checkout 示意</h3>
+          <p>商城流程封面，hover 掃過高光。</p>
+        </div>
+      </a>
+      <a class="cover c3" href="#" data-col="auto">
+        <div class="art" aria-hidden="true"></div>
+        <div class="sweep" aria-hidden="true"></div>
+        <div class="body">
+          <span class="tag">AUTO · NR-03</span>
+          <h3>Notify Bot</h3>
+          <p>自動化案例的電影感裁切。</p>
+        </div>
+      </a>
+    </div>
+
+    <div class="kit" id="kit">
+      <p class="eyebrow">BUTTON + FILTER KIT</p>
+      <div class="kit-row">
+        <a class="btn btn-primary" href="#">Primary pill</a>
+        <a class="btn btn-ghost" href="#">Ghost pill</a>
+      </div>
+      <a class="back" href="index.html">← 回樣板選單</a>
+    </div>
+  </main>
+  <script>
+    (function(){
+      var buttons=document.querySelectorAll('.filter-btn');
+      var covers=document.querySelectorAll('.cover');
+      var summary=document.querySelector('[data-summary]');
+      buttons.forEach(function(btn){
+        btn.addEventListener('click',function(){
+          var f=btn.getAttribute('data-filter');
+          buttons.forEach(function(b){b.setAttribute('aria-pressed',b===btn?'true':'false');});
+          var n=0;
+          covers.forEach(function(c){
+            var show=f==='all'||c.getAttribute('data-col')===f;
+            c.hidden=!show; if(show) n++;
+          });
+          if(summary) summary.textContent=btn.textContent.trim()+' · '+n+' 件';
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

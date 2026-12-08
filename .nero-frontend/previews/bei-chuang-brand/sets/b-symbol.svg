@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <!-- Combination seed: tall bay + diagonal light beam (not a window drawing) -->
+  <path d="M28 78 V30 Q28 18 50 18 Q72 18 72 30 V78" stroke="#2a2118" stroke-width="3.5"/>
+  <path d="M20 24 L58 78" stroke="#c4784a" stroke-width="4" stroke-linecap="square"/>
+  <path d="M34 78 H66" stroke="#2a2118" stroke-width="3.5"/>
+</svg>

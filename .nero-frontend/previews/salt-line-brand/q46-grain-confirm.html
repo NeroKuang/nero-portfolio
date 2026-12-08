@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>鹽線沙灘灰藍＋顆粒感</title>
+<style>
+  body{margin:0;font-family:"Noto Sans TC",sans-serif;color:#1c1914;background:#e8e4dc;line-height:1.55}
+  header{max-width:48rem;margin:0 auto;padding:1.3rem 1.2rem .4rem}
+  h1{font-size:1.25rem;margin:0 0 .35rem}
+  p{margin:0;color:#6b5e4a}
+  .stage{max-width:48rem;margin:1rem auto 1.5rem;padding:0 1.2rem}
+  .panel{
+    position:relative;overflow:hidden;border-radius:16px;padding:1.4rem 1.3rem 1.5rem;
+    background:linear-gradient(160deg,#ece8df,#d5d0c6 55%,#c8d0d6);
+    color:#1c1914;border:1px solid #d0cbc0;min-height:200px;
+  }
+  .panel::after{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:.22;mix-blend-mode:multiply;
+    background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");
+    background-size:180px 180px;
+  }
+  .name{position:relative;z-index:1;font-size:1.8rem;font-weight:650;letter-spacing:.06em}
+  .name small{display:block;font-size:.75rem;letter-spacing:.16em;opacity:.7;margin-top:.25rem;font-weight:500}
+  .sw{position:relative;z-index:1;display:flex;gap:.4rem;margin-top:1rem}
+  .sw i{width:1.8rem;height:1.8rem;border-radius:6px;border:1px solid rgb(0 0 0 / 12%)}
+  .opts{max-width:48rem;margin:0 auto 2rem;padding:0 1.2rem;display:grid;gap:.55rem}
+  .opt{background:#fff;border:1px solid #e0d6c4;border-radius:10px;padding:.75rem .9rem}
+  .opt b{color:#6d7f8c}
+  .rec{outline:2px solid #2f6f5e;outline-offset:2px}
+</style>
+</head>
+<body>
+<header>
+  <h1>已採：沙灘灰藍＋細微顆粒</h1>
+  <p>下面是顆粒強度示意。接著問字體前，先確認顆粒怎麼用。</p>
+</header>
+<section class="stage">
+  <div class="panel" aria-label="顆粒質感示意">
+    <div class="name">鹽線<small>SALT LINE</small></div>
+    <div class="sw">
+      <i style="background:#ece8df"></i><i style="background:#d9d0c0"></i>
+      <i style="background:#6d7f8c"></i><i style="background:#1c1914"></i>
+    </div>
+  </div>
+</section>
+<div class="opts">
+  <div class="opt rec"><b>1</b> 頁面大面積輕噪點（建議：鹽／沙質地，不搶 logo）</div>
+  <div class="opt"><b>2</b> 只做在品牌卡／封面／logo 附近，正文區不加</div>
+  <div class="opt"><b>3</b> 1＋2 都要，但正文區更淡</div>
+  <div class="opt"><b>4</b> 顆粒再更淡／更疏（說明程度）</div>
+</div>
+</body>
+</html>

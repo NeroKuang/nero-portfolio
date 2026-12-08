@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>日安小窯 — 三套識別 Checkpoint</title>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,700&family=Noto+Sans+TC:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+ :root{--ink:#2a241c;--muted:#8a6a4a;--line:#edd8bc;--accent:#d9783a;--bg:#fff8ef}
+ *{box-sizing:border-box}
+ body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",sans-serif;line-height:1.55}
+ header{max-width:78rem;margin:0 auto;padding:1.3rem 1.2rem .5rem}
+ h1{font-family:Literata,serif;font-size:1.45rem;margin:0 0 .35rem;font-weight:700}
+ .lead{margin:0;color:var(--muted);max-width:48em}
+ .grid{max-width:78rem;margin:0 auto;padding:1rem 1.2rem;display:grid;gap:1rem}
+ @media(min-width:1000px){.grid{grid-template-columns:repeat(3,1fr)}}
+ .set{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+ .set.rec{outline:2px solid #2f6f5e;outline-offset:3px}
+ .hero{position:relative;padding:1.2rem;min-height:250px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;gap:1rem;
+   background:linear-gradient(160deg,#fff8ef,#f3d9b8 55%,#e8a46a)}
+ .glow{position:absolute;left:50%;top:42%;width:55%;height:55%;transform:translate(-50%,-50%);border-radius:50%;
+   background:radial-gradient(circle,rgba(217,120,58,.42),transparent 70%);pointer-events:none}
+ @media (prefers-reduced-motion: no-preference){.glow{animation:shimmer 4s ease-in-out infinite}}
+ @keyframes shimmer{0%,100%{opacity:.18;transform:translate(-50%,-50%) scale(0.92)}50%{opacity:.48;transform:translate(-50%,-50%) scale(1.05)}}
+ .hero > *:not(.glow){position:relative;z-index:1}
+ .topline{font-size:.72rem;letter-spacing:.1em;opacity:.75;display:flex;justify-content:space-between}
+ .badge{background:#2f6f5e;color:#fff;border-radius:999px;padding:.12rem .4rem;font-weight:700;letter-spacing:0}
+ .lock{display:flex;gap:.8rem;align-items:center}
+ .lock img{width:64px;height:64px}
+ .nm{font-family:Literata,serif;font-weight:700;font-size:1.65rem;letter-spacing:.02em}
+ .nm small{display:block;font-size:.72rem;letter-spacing:.14em;opacity:.7;margin-top:.2rem;font-weight:500;font-family:"Noto Sans TC",sans-serif}
+ .sw{display:flex;gap:.35rem}
+ .sw i{width:1.45rem;height:1.45rem;border-radius:5px;border:1px solid rgb(0 0 0 / 12%)}
+ .body{padding:1rem 1.1rem 1.15rem;background:#fffaf3;border-top:1px solid var(--line);flex:1}
+ .body h2{margin:0 0 .35rem;font-size:1.02rem;font-family:Literata,serif}
+ .body p{margin:0 0 .45rem;color:var(--muted);font-size:.9rem}
+ .meta{font-size:.82rem;color:#9a7a58}
+ footer{max-width:78rem;margin:0 auto;padding:0 1.2rem 2.4rem;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<header>
+  <h1>日安小窯 — 三套識別 Checkpoint</h1>
+  <p class="lead">拱窯＋熱氣 · 窯口微光 · Literata。請回 <strong>A／B／C</strong> 或混搭。</p>
+</header>
+<section class="grid">
+  <article class="set A rec">
+    <div class="hero">
+      <div class="glow" aria-hidden="true"></div>
+      <div class="topline"><span>SET A · WORDMARK</span><span class="badge">建議</span></div>
+      <div class="lock">
+        <img src="sets/a-symbol.svg" alt="" />
+        <div class="nm">日安小窯<small>RI-AN KILN</small></div>
+      </div>
+      <div class="sw"><i style="background:#fff8ef"></i><i style="background:#f3d9b8"></i><i style="background:#d9783a"></i><i style="background:#2a241c"></i></div>
+    </div>
+    <div class="body">
+      <h2>A — 午後字標</h2>
+      <p>字為主、小拱窯標；最貼日常點單與「日安」語氣。</p>
+      <div class="meta">Wordmark 主 · 小標：拱窯熱氣</div>
+    </div>
+  </article>
+  <article class="set B">
+    <div class="hero">
+      <div class="glow" aria-hidden="true"></div>
+      <div class="topline"><span>SET B · COMBINATION</span><span></span></div>
+      <div class="lock">
+        <img src="sets/b-symbol.svg" alt="" />
+        <div class="nm">日安小窯<small>RI-AN KILN</small></div>
+      </div>
+      <div class="sw"><i style="background:#fff8ef"></i><i style="background:#f3d9b8"></i><i style="background:#d9783a"></i><i style="background:#2a241c"></i></div>
+    </div>
+    <div class="body">
+      <h2>B — 窯章組合</h2>
+      <p>圓角框內拱窯；組合標，店章／表頭辨識較強。</p>
+      <div class="meta">符號＋字 · 框內窯形</div>
+    </div>
+  </article>
+  <article class="set C">
+    <div class="hero">
+      <div class="glow" aria-hidden="true"></div>
+      <div class="topline"><span>SET C · ABSTRACT</span><span></span></div>
+      <div class="lock">
+        <img src="sets/c-symbol.svg" alt="" />
+        <div class="nm">日安小窯<small>RI-AN KILN</small></div>
+      </div>
+      <div class="sw"><i style="background:#fff8ef"></i><i style="background:#f3d9b8"></i><i style="background:#d9783a"></i><i style="background:#2a241c"></i></div>
+    </div>
+    <div class="body">
+      <h2>C — 拱線抽象</h2>
+      <p>大拱線＋熱氣；抽象乾淨，字退一層。</p>
+      <div class="meta">抽象主 · 拱線字形</div>
+    </div>
+  </article>
+</section>
+<footer>選一套後做 kit。也可混搭（例：B 色＋A logo）。</footer>
+</body>
+</html>

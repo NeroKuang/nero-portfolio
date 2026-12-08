@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <title>Nero OG cover</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@600&family=IBM+Plex+Sans:wght@600;700&family=Noto+Sans+TC:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    html, body { margin: 0; padding: 0; width: 1200px; height: 630px; overflow: hidden; }
+    body {
+      font-family: "IBM Plex Sans", "Noto Sans TC", sans-serif;
+      color: #e8eef7;
+      background:
+        radial-gradient(ellipse 70% 60% at 72% 42%, rgb(94 231 255 / 22%), transparent 58%),
+        radial-gradient(ellipse 50% 45% at 18% 78%, rgb(43 184 214 / 12%), transparent 55%),
+        linear-gradient(160deg, #0c121c 0%, #06080d 55%, #041018 100%);
+      position: relative;
+    }
+    body::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgb(36 48 68 / 45%) 1px, transparent 1px),
+        linear-gradient(90deg, rgb(36 48 68 / 45%) 1px, transparent 1px);
+      background-size: 48px 48px;
+      mask-image: radial-gradient(ellipse 80% 70% at 50% 45%, #000 20%, transparent 75%);
+      pointer-events: none;
+    }
+    .frame {
+      position: absolute;
+      inset: 28px;
+      border: 1px solid rgb(94 231 255 / 28%);
+      border-radius: 18px;
+      box-shadow: inset 0 0 0 1px rgb(255 255 255 / 3%), 0 0 48px rgb(94 231 255 / 10%);
+    }
+    .inner {
+      position: absolute;
+      inset: 56px 64px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .brand {
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-weight: 600;
+      font-size: 42px;
+      letter-spacing: -0.02em;
+      display: flex;
+      align-items: center;
+      gap: 0;
+    }
+    .brand .a { color: #5ee7ff; }
+    .brand .n { color: #e8eef7; margin: 0 0.12em; }
+    .eyebrow {
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-size: 22px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #5ee7ff;
+      margin: 0 0 22px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .eyebrow::before {
+      content: "";
+      width: 10px;
+      height: 10px;
+      background: #5ee7ff;
+      box-shadow: 0 0 16px rgb(94 231 255 / 70%);
+    }
+    h1 {
+      margin: 0;
+      font-size: 64px;
+      line-height: 1.22;
+      letter-spacing: -0.04em;
+      font-weight: 700;
+      max-width: 14em;
+    }
+    h1 em {
+      color: #5ee7ff;
+      font-style: normal;
+      text-shadow: 0 0 28px rgb(94 231 255 / 45%);
+    }
+    .foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+    }
+    .foot p {
+      margin: 0;
+      font-size: 24px;
+      line-height: 1.5;
+      color: #8b9bb0;
+      max-width: 22em;
+    }
+    .orb {
+      width: 132px;
+      height: 132px;
+      border-radius: 50%;
+      border: 2px solid rgb(94 231 255 / 55%);
+      box-shadow: 0 0 48px rgb(94 231 255 / 28%), inset 0 0 28px rgb(94 231 255 / 10%);
+      display: grid;
+      place-items: center;
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-size: 36px;
+      color: #5ee7ff;
+      flex: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="frame" aria-hidden="true"></div>
+  <div class="inner">
+    <div class="brand"><span class="a">&lt;</span><span class="n">Nero</span><span class="a">/&gt;</span></div>
+    <div>
+      <p class="eyebrow">independent developer · taiwan</p>
+      <h1>把想法，做成<em>真正好用</em>的網站。</h1>
+    </div>
+    <div class="foot">
+      <p>形象站 · 商城金流 · 自動化與 Bot · 公開價目</p>
+      <div class="orb">&lt;/&gt;</div>
+    </div>
+  </div>
+</body>
+</html>

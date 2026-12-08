@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Q46d 游標沙痕可行性示意</title>
+<style>
+  :root{--ink:#1c1914;--muted:#6b5e4a;--bg:#ece8df;--line:#d0cbc0}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Noto Sans TC",sans-serif;color:var(--ink);background:#e5e1d8;line-height:1.55}
+  header{max-width:52rem;margin:0 auto;padding:1.25rem 1.2rem .5rem}
+  h1{font-size:1.25rem;margin:0 0 .35rem}
+  p{margin:0;color:var(--muted);max-width:44em}
+  .stage-wrap{max-width:52rem;margin:0 auto;padding:0 1.2rem 1rem}
+  .stage{
+    position:relative;height:280px;border-radius:16px;overflow:hidden;border:1px solid var(--line);
+    background:linear-gradient(160deg,#ece8df,#d5d0c6 55%,#c8d0d6);touch-action:none;
+  }
+  .stage::before{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:.32;mix-blend-mode:multiply;
+    background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    background-size:160px 160px;
+  }
+  canvas{position:absolute;inset:0;width:100%;height:100%;z-index:1}
+  .label{position:absolute;z-index:2;left:1rem;bottom:1rem;font-size:.85rem;color:var(--muted);background:rgb(255 255 255 / 55%);padding:.35rem .55rem;border-radius:8px}
+  .verdict{max-width:52rem;margin:0 auto;padding:0 1.2rem 1rem}
+  .verdict table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line);font-size:.9rem}
+  th,td{padding:.65rem .75rem;border-bottom:1px solid #efeae2;text-align:left;vertical-align:top}
+  th{width:6.5rem;color:var(--muted);font-weight:500}
+  .ok{color:#2f6f5e;font-weight:650}
+  .warn{color:#8a5a20;font-weight:650}
+  .opts{max-width:52rem;margin:0 auto 2.4rem;padding:0 1.2rem;display:grid;gap:.55rem}
+  .opt{background:#fff;border:1px solid #e0d6c4;border-radius:10px;padding:.75rem .9rem}
+  .opt b{color:#6d7f8c}
+  .rec{outline:2px solid #2f6f5e;outline-offset:2px}
+  @media (prefers-reduced-motion: reduce){
+    .label::after{content:"（系統減動：示意已停筆跡）"}
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Q46d｜游標沙痕殘留 — 評估＋示意</h1>
+  <p>在框內移動游標試玩。觸控裝置可手指拖曳。這是可行性實驗，不是定稿特效。</p>
+</header>
+<div class="stage-wrap">
+  <div class="stage" id="stage">
+    <canvas id="c" width="900" height="280" aria-hidden="true"></canvas>
+    <div class="label">桌面：移動游標留下淡沙痕</div>
+  </div>
+</div>
+<section class="verdict">
+  <table>
+    <tr><th>結論</th><td><span class="ok">可行</span>（Canvas 淡筆跡＋自動消散；成本可控）</td></tr>
+    <tr><th>建議條件</th><td>僅 <code>(hover:hover) and (pointer:fine)</code>；減動全關；不承載必要資訊（避免 hover-only）</td></tr>
+    <tr><th>風險</th><td><span class="warn">中</span>：低階機／長頁全文鋪軌可能耗電；與主站整頁 hover 變色疊加時要節流</td></tr>
+    <tr><th>不建議</th><td>全站每個像素永久刮痕、觸控強制、或當唯一互動回饋</td></tr>
+  </table>
+</section>
+<div class="opts">
+  <div class="opt rec"><b>1</b> 要 — 鹽線 Demo／品牌面可選開，減動關閉（建議）</div>
+  <div class="opt"><b>2</b> 要 — 但只在 Hero／封面小區域，不鋪全文</div>
+  <div class="opt"><b>3</b> 先不做 — 只留中等靜態顆粒</div>
+  <div class="opt"><b>4</b> 要做進主站案例 hover（與整頁變色一起）— 風險較高</div>
+</div>
+<script>
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
+  const stage = document.getElementById('stage');
+  const canvas = document.getElementById('c');
+  const ctx = canvas.getContext('2d');
+  const dpr = Math.min(devicePixelRatio || 1, 2);
+  function resize(){
+    const r = stage.getBoundingClientRect();
+    canvas.width = Math.floor(r.width * dpr);
+    canvas.height = Math.floor(r.height * dpr);
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+  }
+  resize();
+  addEventListener('resize', resize);
+  if (reduce) return; // no trail
+  let pts = [];
+  let last = null;
+  function add(x,y){
+    pts.push({x,y,a:0.55,r: 1.2 + Math.random()*2.2});
+    if (pts.length > 220) pts.shift();
+  }
+  function onMove(clientX, clientY){
+    const r = stage.getBoundingClientRect();
+    const x = clientX - r.left, y = clientY - r.top;
+    if (last){
+      const dx = x-last.x, dy = y-last.y;
+      const dist = Math.hypot(dx,dy);
+      const steps = Math.min(8, Math.floor(dist/3));
+      for (let i=1;i<=steps;i++){
+        const t=i/steps;
+        add(last.x+dx*t + (Math.random()-.5)*1.5, last.y+dy*t + (Math.random()-.5)*1.5);
+      }
+    }
+    add(x,y);
+    last = {x,y};
+  }
+  stage.addEventListener('pointermove', e => { onMove(e.clientX, e.clientY); });
+  stage.addEventListener('pointerleave', () => { last = null; });
+  // allow touch demo even if not fine pointer
+  stage.addEventListener('pointerdown', e => stage.setPointerCapture(e.pointerId));
+  function tick(){
+    const w = canvas.width/dpr, h = canvas.height/dpr;
+    ctx.clearRect(0,0,w,h);
+    for (const p of pts){
+      ctx.fillStyle = `rgba(109,127,140,${p.a * 0.45})`;
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, p.r, 0, Math.PI*2);
+      ctx.fill();
+      // tiny salt sparkle dots
+      if (Math.random() < 0.08){
+        ctx.fillStyle = `rgba(255,255,255,${p.a * 0.35})`;
+        ctx.fillRect(p.x+1, p.y-1, 1, 1);
+      }
+      p.a *= 0.964;
+    }
+    pts = pts.filter(p => p.a > 0.03);
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>

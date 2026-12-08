@@ -1,0 +1,25 @@
+# Nero
+
+> 台灣獨立全端／接案工程師，亦整理後端與資料自動化履歷敘事。協助小品牌與經營者做形象網站、網路商城、自動化與 Bot；工程 Lab 展示金流營運與 ERP 對帳類型能力。公開價目；案例為合成示意，非真實客戶站。
+
+- 名字：Nero
+- 定位：個人接案／獨立開發（Taiwan）· Backend & data-automation
+- 服務：形象／一頁式官網、預約報名頁、商城＋金流（綠界／藍新／PayPal 擇一）、試算表／Notion 後台、表單推播、聊天 Bot、爬蟲排程
+- 工程主題：Laravel、payment routing、CDN／object storage delivery、ERP inventory／RBAC（合成 Lab）
+- 聯絡：Email nero.kuang@gmail.com · Discord nero.kuang
+- 履歷：https://www.linkedin.com/in/nerokuang · https://www.cake.me/me/nero-kuang
+- 網站：https://nero.nerooodevvv-workshoppp.com/
+
+## 主要頁面
+
+- [首頁／服務目錄](https://nero.nerooodevvv-workshoppp.com/): 雙入口、服務欄、合成案例入口
+- [關於／履歷錨點](https://nero.nerooodevvv-workshoppp.com/about.html): 正職敘事、技能、CDN 示意、AI 工作流
+- [如何合作／接案流程](https://nero.nerooodevvv-workshoppp.com/process/): 聯絡、步驟、付款、代管月費含／不含
+- [公開價目](https://nero.nerooodevvv-workshoppp.com/pricing.html): 網站級距、商城起價、自動化起價、代管月費
+- [Payment Ops Lab](https://nero.nerooodevvv-workshoppp.com/work/payment-ops.html): 多渠道路由／failover／告警合成示意
+- [ERP 庫存對帳](https://nero.nerooodevvv-workshoppp.com/work/erp-inventory.html): 進銷存／優惠／RBAC 合成示意
+
+## 注意
+
+- 站上案例與 demo 為合成示意，非正式客戶作品、非真金流環境。
+- LINE Notify 已停止服務；新案即時推播通道為 Telegram 或 Discord 擇一。聊天 Bot 的 LINE 指官方帳／Messaging。

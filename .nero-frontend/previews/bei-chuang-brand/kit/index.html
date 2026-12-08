@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>北窗 Brand Kit</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Noto+Sans+TC:wght@400;500&family=Noto+Serif+TC:wght@600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="tokens.css" />
+<style>
+ body{margin:0;background:var(--bc-bg-0);color:var(--bc-ink);font-family:var(--bc-font-text);line-height:1.6}
+ header,main{max-width:56rem;margin:0 auto;padding:1.25rem}
+ h1{font-family:var(--bc-font-display-zh);font-size:1.6rem;margin:0 0 .4rem}
+ .muted{color:var(--bc-muted)}
+ .row{display:flex;flex-wrap:wrap;gap:1rem;margin:1rem 0}
+ .tile{background:var(--bc-bg-1);border:1px solid var(--bc-line);border-radius:12px;padding:1rem;width:7.5rem;text-align:center}
+ .tile img{width:64px;height:64px}
+ .dark{background:var(--bc-dark-1);color:var(--bc-dark-ink);border-radius:12px;padding:1rem}
+ .sw{display:flex;gap:.4rem;flex-wrap:wrap}
+ .sw i{width:2.2rem;height:2.2rem;border-radius:6px;border:1px solid rgb(0 0 0 / 12%)}
+ a{color:var(--bc-accent)}
+</style>
+</head>
+<body>
+<header>
+  <h1>北窗 Brand Kit</h1>
+  <p class="muted">LOCKED · A Logo × B 陶土色 · <a href="guidelines.md">guidelines.md</a> · <a href="tokens.css">tokens.css</a></p>
+</header>
+<main>
+  <div class="row">
+    <div class="tile"><img src="logo/symbol-color-on-light.svg" alt=""/><div>color</div></div>
+    <div class="tile"><img src="logo/symbol-black.svg" alt=""/><div>black</div></div>
+    <div class="tile"><img src="logo/symbol-small.svg" alt=""/><div>small</div></div>
+    <div class="tile dark"><img src="logo/symbol-color-on-dark.svg" alt=""/><div>on dark</div></div>
+  </div>
+  <div class="sw" aria-label="色票">
+    <i style="background:#f3ebe1"></i><i style="background:#e8d5c4"></i><i style="background:#e0c4a8"></i>
+    <i style="background:#c4784a"></i><i style="background:#6b4a34"></i><i style="background:#2a2118"></i>
+  </div>
+  <p style="margin-top:1.2rem;font-family:var(--bc-font-display-zh);font-size:1.8rem">北窗
+    <span style="display:block;font-family:var(--bc-font-display-en);font-size:.85rem;letter-spacing:.16em;color:var(--bc-accent)">NORTH WINDOW</span>
+  </p>
+</main>
+</body>
+</html>

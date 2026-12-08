@@ -1,0 +1,15 @@
+/* 日安小窯 — Set B 窯章組合 (2026-12-01) */
+:root, [data-brand="ri-an-kiln"] {
+  --rak-bg-0: #fff8ef;
+  --rak-bg-1: #f3d9b8;
+  --rak-bg-2: #e8a46a;
+  --rak-ink: #2a241c;
+  --rak-muted: #8a6a4a;
+  --rak-accent: #d9783a;
+  --rak-line: #edd8bc;
+  --rak-font-display: Literata, "Noto Serif TC", serif;
+  --rak-font-text: "Noto Sans TC", "PingFang TC", sans-serif;
+  --rak-glow-peak: 0.48;
+  --rak-dark-0: #2a241c;
+  --rak-dark-ink: #fff8ef;
+}
