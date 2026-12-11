@@ -1,6 +1,13 @@
 (function (global) {
   "use strict";
 
+  var CAT_IMG = {
+    "清潔": "../assets/visuals/shop-soap.jpg",
+    "廚用": "../assets/visuals/shop-salt-jar.jpg",
+    "禮盒": "../assets/visuals/shop-giftbox.jpg",
+    "居家": "../assets/visuals/shop-candle.jpg",
+    "飲品": "../assets/visuals/shop-tea.jpg",
+  };
   var CATALOG = [
     { id: "soap", name: "海鹽皂", price: 280, cat: "清潔", stock: 12, tags: ["入門", "熱賣"] },
     { id: "scrub", name: "鹽砂磨砂", price: 340, cat: "清潔", stock: 9, tags: ["熱賣"] },
@@ -535,7 +542,14 @@
 
     function productCard(ctx, item) {
       var card = ctx.el("article", { className: "shop-card" });
-      card.appendChild(ctx.el("div", { className: "shop-thumb", "aria-hidden": "true" }));
+      var thumb = ctx.el("div", { className: "shop-thumb" });
+      thumb.appendChild(ctx.el("img", {
+        src: CAT_IMG[item.cat] || "../assets/visuals/demo-salt-line.jpg",
+        alt: item.name,
+        loading: "lazy",
+        decoding: "async",
+      }));
+      card.appendChild(thumb);
       var body = ctx.el("div", { className: "shop-card-body" });
       body.appendChild(ctx.el("div", { className: "shop-card-cat" }, [item.cat]));
       body.appendChild(ctx.el("h2", {}, [item.name]));
@@ -601,7 +615,13 @@
         wrap.appendChild(panel);
         return;
       }
-      panel.appendChild(ctx.el("div", { className: "shop-thumb shop-thumb-lg" }));
+      var lgThumb = ctx.el("div", { className: "shop-thumb shop-thumb-lg" });
+      lgThumb.appendChild(ctx.el("img", {
+        src: CAT_IMG[item.cat] || "../assets/visuals/demo-salt-line.jpg",
+        alt: item.name,
+        decoding: "async",
+      }));
+      panel.appendChild(lgThumb);
       panel.appendChild(ctx.el("p", {}, [item.cat + "・庫存 " + item.stock]));
       panel.appendChild(ctx.el("h2", { "data-view-title": "" }, [item.name]));
       panel.appendChild(ctx.el("div", { className: "shop-price" }, ["NT$" + item.price]));

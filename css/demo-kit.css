@@ -19,7 +19,7 @@ body {
 *, *::before, *::after { box-sizing: border-box; }
 html, body { margin: 0; min-height: 100%; }
 body.dk-body { font-family: var(--dk-font); padding-top: 0; }
-.dk-bar { position: sticky; top: 0; z-index: 1000; display: flex; flex-wrap: wrap; align-items: center; gap: .55rem .75rem; min-height: 62px; padding: .55rem 1.2rem; background: var(--dk-bar); color: var(--dk-bar-text); border-bottom: 1px solid var(--dk-line); font-size: .78rem; line-height: 1.5; }
+.dk-bar { position: sticky; top: 0; z-index: 1000; display: flex; flex-wrap: wrap; align-items: center; gap: .55rem .75rem; min-height: 62px; padding: .55rem 1.2rem; background: rgb(7 9 14 / 86%); backdrop-filter: blur(14px); color: var(--dk-bar-text); border-bottom: 1px solid rgb(232 180 84 / 22%); font-size: .78rem; line-height: 1.5; }
 .dk-bar a { color: var(--dk-bar-text); }
 .dk-bar-brand { font-weight: 500; color: var(--dk-bar-muted); padding-inline: .3rem; }
 .dk-bar-muted { color: var(--dk-bar-muted); font: .72rem/1.5 var(--dk-mono); }

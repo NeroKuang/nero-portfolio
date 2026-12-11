@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" role="img" aria-label="北窗標誌">
-  <rect x="22" y="18" width="56" height="64" stroke="#f3ebe1" stroke-width="3.5"/>
-  <path d="M22 18 L50 42 L78 18" stroke="#f3ebe1" stroke-width="3.5" stroke-linejoin="miter"/>
-  <path d="M36 18 V82" stroke="#c4784a" stroke-width="3.5"/>
-  <circle cx="36" cy="30" r="3.2" fill="#c4784a"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none"><rect x="8" y="8" width="48" height="48" rx="10" stroke="#f3ebe1" stroke-width="2.4"/><line x1="32" y1="8" x2="32" y2="56" stroke="#f3ebe1" stroke-width="2" opacity=".85"/><line x1="8" y1="36" x2="56" y2="36" stroke="#f3ebe1" stroke-width="2" opacity=".85"/><path d="M32 36L52 14" stroke="#e8b454" stroke-width="2.6" stroke-linecap="round"/><circle cx="20" cy="22" r="4.2" fill="#e8b454"/></svg>

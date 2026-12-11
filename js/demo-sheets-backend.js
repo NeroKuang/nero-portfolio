@@ -1,6 +1,12 @@
 (function (global) {
   "use strict";
 
+  var ITEM_IMG = {
+    cup: "../assets/visuals/kiln-cup.jpg",
+    plate: "../assets/visuals/kiln-plate.jpg",
+    vase: "../assets/visuals/kiln-vase.jpg",
+    bowl: "../assets/visuals/kiln-bowl.jpg",
+  };
   var INITIAL_MENU = [
     { id: "cup", name: "晨光手捏杯", price: 680, stock: 5, available: true },
     { id: "plate", name: "白釉小盤", price: 520, stock: 8, available: true },
@@ -223,8 +229,15 @@
     function renderMenu(ctx, content) {
       var list = ctx.el("div", { className: "menu-list" });
       ctx.state.menu.forEach(function (item) {
-        var card = ctx.el("article", { className: "menu-card" });
-        card.appendChild(ctx.el("div", { className: "menu-mark", "aria-hidden": "true" }));
+      var card = ctx.el("article", { className: "menu-card" });
+      var mark = ctx.el("div", { className: "menu-mark" });
+      mark.appendChild(ctx.el("img", {
+        src: ITEM_IMG[item.id] || "../assets/visuals/demo-kiln-pastry.jpg",
+        alt: item.name,
+        loading: "lazy",
+        decoding: "async",
+      }));
+      card.appendChild(mark);
         var copy = ctx.el("div");
         copy.appendChild(ctx.el("h2", {}, [item.name]));
         copy.appendChild(ctx.el("p", {}, [

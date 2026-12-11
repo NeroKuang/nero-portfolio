@@ -29,8 +29,9 @@
   <meta name="twitter:image" content="https://nero.nerooodevvv-workshoppp.com/assets/brand/og-cover.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600;700&family=Noto+Sans+TC:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=about-eng-2">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600;700&family=Noto+Sans+TC:wght@400;600;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=atelier-14">
+  <link rel="stylesheet" href="css/atelier.css?v=atelier-14">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -99,6 +100,7 @@
   </script>
 </head>
 <body class="page-home">
+  <div class="scroll-rail" aria-hidden="true"><div class="scroll-rail-fill" data-scroll-rail></div></div>
   <a class="skip" href="#main">跳到主要內容</a>
   <header class="site-header">
     <div class="wrap nav">
@@ -118,28 +120,63 @@
   </header>
 
   <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
+    <section class="atelier-hero" aria-labelledby="hero-title">
+      <div class="atelier-hero-bg" aria-hidden="true">
+        <img src="assets/visuals/hero-atelier.jpg" alt="" width="1600" height="900" decoding="async" fetchpriority="high">
+      </div>
       <div class="wrap">
-        <div class="hero-layout">
-          <div class="hero-copy">
-            <p class="eyebrow">// independent developer · taiwan</p>
-            <p class="hero-code" aria-hidden="true"><span class="kw">const</span> name = <span class="nm">Nero</span>;</p>
-            <h1 class="hero-brand" id="hero-title">把想法，做成<em>真正好用</em>的網站。</h1>
-            <p class="hero-lead">我是 Nero，協助小品牌與經營者打造形象網站、網路商城與自動化工具。從第一個畫面，到每天用得上的流程，讓需求有清楚的做法。</p>
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="#catalog">找接案服務<svg class="icon icon-trail" aria-hidden="true" width="16" height="16"><use href="assets/icons/nero-icons.svg#i-arrow-up-right"></use></svg></a>
-              <a class="btn btn-ghost" href="about.html#resume-anchor">看工程履歷</a>
+        <div class="atelier-hero-grid">
+          <div>
+            <p class="atelier-eyebrow">Independent Studio · Taiwan</p>
+            <h1 class="atelier-title" id="hero-title">把想法，做成<em>真正好用</em>的網站與系統。</h1>
+            <p class="atelier-lead">我是 Nero，協助小品牌與經營者打造形象網站、網路商城與自動化工具。從第一個畫面到每天用得上的流程，先對齊範圍與公開價目，再交付可維護的成品。</p>
+            <div class="atelier-actions">
+              <a class="btn btn-primary" href="#catalog">探索服務與試算<svg class="icon icon-trail" aria-hidden="true" width="16" height="16"><use href="assets/icons/nero-icons.svg#i-arrow-up-right"></use></svg></a>
+              <a class="btn btn-ghost" href="about.html#resume-anchor">看工程履歷與 Lab</a>
             </div>
-            <p class="hero-note">公開價目 · 合成案例 · 履歷錨點在「關於」</p>
+            <div class="atelier-metrics">
+              <div class="atelier-metric"><strong>約 7 年</strong><span>後端與自動化工程實務</span></div>
+              <div class="atelier-metric"><strong>公開價梯</strong><span>Lite / Standard / Brand</span></div>
+              <div class="atelier-metric"><strong>書面確認</strong><span>規格、時程、驗收透明</span></div>
+            </div>
           </div>
-          <div class="hero-orbit" aria-hidden="true">
-            <div class="hero-orb"><span>&lt;/&gt;</span></div>
-            <div class="hero-badge b1"><strong>Web</strong><small>形象／一頁式</small></div>
-            <div class="hero-badge b2"><strong>Commerce</strong><small>商城／金流</small></div>
-            <div class="hero-badge b3"><strong>Automation</strong><small>Bot／流程</small></div>
-          </div>
+          <aside class="studio-pillar-card" aria-label="Nero 工作室三大核心能力">
+            <div class="studio-pillar-head">
+              <span class="studio-pillar-dot">NERO STUDIO · CAPABILITIES</span>
+              <span>TW / UTC+8</span>
+            </div>
+            <ul class="studio-pillar-list">
+              <li>
+                <a class="studio-pillar-item" href="#catalog">
+                  <span class="studio-pillar-num" aria-hidden="true">01</span>
+                  <div><strong>形象官網與預約系統</strong><small>一頁式、品牌官網、個人 IP 與活動名額報名</small></div>
+                  <span class="studio-pillar-arrow" aria-hidden="true">→</span>
+                </a>
+              </li>
+              <li>
+                <a class="studio-pillar-item" href="#catalog">
+                  <span class="studio-pillar-num" aria-hidden="true">02</span>
+                  <div><strong>網路商城與輕量後台</strong><small>單一金流串接、電子發票、物流與試算表同步</small></div>
+                  <span class="studio-pillar-arrow" aria-hidden="true">→</span>
+                </a>
+              </li>
+              <li>
+                <a class="studio-pillar-item" href="#catalog">
+                  <span class="studio-pillar-num" aria-hidden="true">03</span>
+                  <div><strong>自動化推播與聊天 Bot</strong><small>訂單即時通知、單一用途 Bot 與排程爬蟲</small></div>
+                  <span class="studio-pillar-arrow" aria-hidden="true">→</span>
+                </a>
+              </li>
+              <li>
+                <a class="studio-pillar-item" href="about.html#resume-anchor">
+                  <span class="studio-pillar-num" aria-hidden="true">04</span>
+                  <div><strong>後端與資料工程履歷</strong><small>Laravel、金流路由、影音 CDN 與 ERP 對帳經驗</small></div>
+                  <span class="studio-pillar-arrow" aria-hidden="true">↗</span>
+                </a>
+              </li>
+            </ul>
+          </aside>
         </div>
-        <div class="hero-index"><span>EXPLORE THE POSSIBILITIES</span><a href="#paths">01 兩種入口</a><a href="#catalog">02 服務目錄</a><a href="#cases">03 可操作案例</a><a href="about.html">04 關於 ↗</a></div>
       </div>
     </section>
 
@@ -276,6 +313,38 @@
             <div class="card-meta"><a href="pricing.html#automation">價目</a></div>
           </article>
         </div>
+
+        <div class="estimator-shell reveal-block" aria-labelledby="estimator-heading">
+          <div>
+            <p class="estimator-kicker">Interactive Scope Estimator</p>
+            <h3 class="estimator-title" id="estimator-heading">快速試算你的專案級距</h3>
+            <p class="estimator-desc">先點選主要項目與常見加購，即時預覽公開參考價梯；實際範圍仍以書面報價確認。</p>
+            <span class="estimator-group-label">1. 選擇主項目</span>
+            <div class="estimator-pills" role="group" aria-label="主項目試算">
+              <button type="button" class="est-btn" data-est-base="lite" aria-pressed="false">一頁式 Lite</button>
+              <button type="button" class="est-btn" data-est-base="standard" aria-pressed="true">形象站 Standard</button>
+              <button type="button" class="est-btn" data-est-base="brand" aria-pressed="false">品牌官網 Brand</button>
+              <button type="button" class="est-btn" data-est-base="booking" aria-pressed="false">預約／報名頁</button>
+              <button type="button" class="est-btn" data-est-base="commerce" aria-pressed="false">網路商城＋金流</button>
+              <button type="button" class="est-btn" data-est-base="sheets" aria-pressed="false">試算表／Notion 後台</button>
+              <button type="button" class="est-btn" data-est-base="bot" aria-pressed="false">推播／聊天 Bot</button>
+            </div>
+            <span class="estimator-group-label">2. 選配加購項目（可複選）</span>
+            <div class="estimator-pills" role="group" aria-label="加購項目試算">
+              <button type="button" class="est-btn" data-est-addon="invoice" aria-pressed="false">電子發票串接</button>
+              <button type="button" class="est-btn" data-est-addon="logistics" aria-pressed="false">物流擇一串接</button>
+              <button type="button" class="est-btn" data-est-addon="ichef" aria-pressed="false">i-chef 單一功能</button>
+              <button type="button" class="est-btn" data-est-addon="staticHost" aria-pressed="false">靜態代管（NT$199/月）</button>
+            </div>
+          </div>
+          <div class="estimator-output" role="status" aria-live="polite">
+            <div class="estimator-price-label">參考開發費用</div>
+            <div class="estimator-price" data-est-price>NT$12,000 起</div>
+            <ul class="estimator-breakdown" data-est-list></ul>
+            <p class="estimator-note" data-est-hosting></p>
+            <a class="btn btn-primary" href="process/#contact">帶著這份範圍聊聊 ↗</a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -289,6 +358,7 @@
         <div class="grid-2">
           <article class="card case-card">
             <a class="case-cover cover-studio" href="work/onepager-studio.html" aria-label="查看北窗工作室合成案例">
+              <img class="case-cover-photo" src="assets/visuals/demo-studio-window.jpg" alt="" loading="lazy" decoding="async">
               <img class="cover-mark" src="assets/brands/bei-chuang/symbol-on-dark.svg" alt="" width="104" height="104" decoding="async">
               <div class="cover-meta"><span>01 / WEB PRESENCE</span><span>合成示意</span></div>
               <div class="cover-title">北窗工作室<small>品牌與形象網站</small></div>
@@ -299,6 +369,7 @@
           </article>
           <article class="card case-card">
             <a class="case-cover cover-booking" href="work/booking-signup.html" aria-label="查看沿岸小聚合成案例">
+              <img class="case-cover-photo" src="assets/visuals/demo-coast-gathering.jpg" alt="" loading="lazy" decoding="async">
               <img class="cover-mark" src="assets/brands/coast-gathering/symbol-on-dark.svg" alt="" width="104" height="104" decoding="async">
               <div class="cover-meta"><span>02 / BOOKING</span><span>合成示意</span></div>
               <div class="cover-title">沿岸小聚<small>預約與活動報名</small></div>
@@ -309,6 +380,7 @@
           </article>
           <article class="card case-card">
             <a class="case-cover cover-shop" href="work/shop-checkout.html" aria-label="查看鹽線選物合成案例">
+              <img class="case-cover-photo" src="assets/visuals/demo-salt-line.jpg" alt="" loading="lazy" decoding="async">
               <img class="cover-mark" src="assets/brands/salt-line/symbol-on-dark.svg" alt="" width="104" height="104" decoding="async">
               <div class="cover-meta"><span>03 / COMMERCE</span><span>合成示意</span></div>
               <div class="cover-title">鹽線選物<small>商城與結帳流程</small></div>
@@ -319,6 +391,7 @@
           </article>
           <article class="card case-card">
             <a class="case-cover cover-sheets" href="work/sheets-backend.html" aria-label="查看日安小窯合成案例">
+              <img class="case-cover-photo" src="assets/visuals/demo-kiln-pastry.jpg" alt="" loading="lazy" decoding="async">
               <img class="cover-mark" src="assets/brands/ri-an-kiln/symbol-on-dark.svg" alt="" width="104" height="104" decoding="async">
               <div class="cover-meta"><span>04 / OPERATIONS</span><span>合成示意</span></div>
               <div class="cover-title">日安小窯<small>試算表輕後台</small></div>
@@ -329,6 +402,7 @@
           </article>
           <article class="card case-card">
             <a class="case-cover cover-notify" href="work/order-notify.html" aria-label="查看午刻便當合成案例">
+              <img class="case-cover-photo" src="assets/visuals/demo-noon-bento.jpg" alt="" loading="lazy" decoding="async">
               <img class="cover-mark" src="assets/brands/noon-bento/symbol-on-dark.svg" alt="" width="104" height="104" decoding="async">
               <div class="cover-meta"><span>05 / AUTOMATION</span><span>合成示意</span></div>
               <div class="cover-title">午刻便當<small>訂單即時推播</small></div>
@@ -339,7 +413,8 @@
           </article>
           <article class="card case-card">
             <a class="case-cover cover-bot" href="work/discord-bot.html" aria-label="查看北窗 Bot合成案例">
-              <img class="cover-mark" src="assets/brands/bei-chuang/symbol-on-dark.svg" alt="" width="104" height="104" decoding="async">
+              <img class="case-cover-photo" src="assets/visuals/demo-bot-console.jpg" alt="" loading="lazy" decoding="async">
+              <img class="cover-mark" src="assets/brands/bot-console/symbol-on-dark.svg" alt="" width="104" height="104" decoding="async">
               <div class="cover-meta"><span>06 / CHAT BOT</span><span>合成示意</span></div>
               <div class="cover-title">北窗 Bot<small>單一用途聊天助理</small></div>
               <div class="cover-bottom"><span>斜線指令 · 成員與管理員</span><span aria-hidden="true">↗</span></div>
@@ -349,6 +424,8 @@
           </article>
           <article class="card case-card">
             <a class="case-cover cover-payment" href="work/payment-ops.html" aria-label="查看 Payment Ops Lab 合成案例">
+              <img class="case-cover-photo" src="assets/visuals/demo-payment-ops.jpg" alt="" loading="lazy" decoding="async">
+              <img class="cover-mark" src="assets/brands/payment-ops/symbol-on-dark.svg" alt="" width="104" height="104" decoding="async">
               <div class="cover-meta"><span>07 / PAYMENT OPS</span><span>工程 Lab</span></div>
               <div class="cover-title">Payment Ops<small>多渠道路由與告警</small></div>
               <div class="cover-bottom"><span>權重 · failover · mock alert</span><span aria-hidden="true">↗</span></div>
@@ -358,6 +435,8 @@
           </article>
           <article class="card case-card">
             <a class="case-cover cover-erp" href="work/erp-inventory.html" aria-label="查看 ERP 庫存對帳合成案例">
+              <img class="case-cover-photo" src="assets/visuals/demo-erp-ledger.jpg" alt="" loading="lazy" decoding="async">
+              <img class="cover-mark" src="assets/brands/erp-ledger/symbol-on-dark.svg" alt="" width="104" height="104" decoding="async">
               <div class="cover-meta"><span>08 / ERP</span><span>工程 Lab</span></div>
               <div class="cover-title">Ledger Bay<small>進銷存與權限</small></div>
               <div class="cover-bottom"><span>對照 · 優惠 · RBAC</span><span aria-hidden="true">↗</span></div>
@@ -380,10 +459,22 @@
           </div>
           <a class="section-link" href="process/">完整合作說明 ↗</a>
         </div>
-        <ol class="steps">
-          <li><strong style="color:var(--text)">先講需求</strong> — 類型、期限、參考站、預算級距（Lite／Standard／Brand 等）。</li>
-          <li><strong style="color:var(--text)">確認規格與報價</strong> — 含／不含、驗收方式、時程與付款寫進書面。</li>
-          <li><strong style="color:var(--text)">開發 → 驗收 → 上線</strong> — 依級距修正次數；通過後付尾款再部署。代管月費可選，NT$199 僅適用靜態代管。</li>
+        <ol class="atelier-steps-grid">
+          <li class="atelier-step-card">
+            <span class="atelier-step-num" aria-hidden="true">01</span>
+            <h3>先講需求</h3>
+            <p>說明類型、期限、參考站與預算級距（Lite／Standard／Brand 等），快速對焦方向。</p>
+          </li>
+          <li class="atelier-step-card">
+            <span class="atelier-step-num" aria-hidden="true">02</span>
+            <h3>確認規格與報價</h3>
+            <p>把含／不含項目、驗收方式、時程與付款節點寫進書面，雙方確認後再動工。</p>
+          </li>
+          <li class="atelier-step-card">
+            <span class="atelier-step-num" aria-hidden="true">03</span>
+            <h3>開發 → 驗收 → 上線</h3>
+            <p>依級距提供修正次數；通過驗收後付尾款再部署。代管月費可選，NT$199 僅適用靜態代管。</p>
+          </li>
         </ol>
         <p class="hero-note">不做的事也會寫清：例如不以 LINE Notify 做新案推播；範圍外改版與大功能另報。細節、付款比例與月費含／不含見合作頁。</p>
         <p><a class="btn btn-ghost" href="process/#contact">看提問範例與聯絡方式 ↗</a></p>
@@ -392,8 +483,9 @@
 
     <section>
       <div class="wrap contact-band">
+        <img class="contact-band-bg" src="assets/visuals/page-pricing.jpg" alt="" loading="lazy" decoding="async" aria-hidden="true">
         <div><span class="section-number">04 / LET’S TALK</span><h2>有個想法，還不知道從哪開始？</h2><p>先看看提問範例與合作流程。開發費用採公開價目，持續維運依複雜度選擇；NT$199／月僅適用靜態代管。</p></div>
-        <a class="btn" href="process/#contact">聊聊你的需求 ↗</a>
+        <a class="btn btn-primary" href="process/#contact">聊聊你的需求 ↗</a>
       </div>
     </section>
   </main>
@@ -413,6 +505,7 @@
       <p class="muted">案例與畫面皆為合成示意，非正式客戶站、非真金流環境。</p>
     </div>
   </footer>
-  <script src="js/main.js?v=about-eng-2"></script>
+  <script src="js/main.js?v=atelier-14"></script>
+  <script src="js/atelier.js?v=atelier-14"></script>
 </body>
 </html>

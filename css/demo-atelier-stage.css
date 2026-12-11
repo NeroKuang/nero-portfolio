@@ -1,0 +1,480 @@
+/* ============================================================================
+   Nero Portfolio — Complete Redesign for All 8 Interactive DEMO Live Pages
+   - Sleek Frosted Glass Top Control Bar (.dk-bar)
+   - Bespoke Cinematic Stage Banner with SVG Emblem + Living Ken Burns Motion
+   - 8 Signature Brand Theme Worlds (5 Editorial Light + 3 Deep Engineering Labs)
+   ============================================================================ */
+
+/* 1. Upgraded Floating Control Bar (.dk-bar) */
+.dk-bar {
+  position: sticky !important;
+  top: 0;
+  z-index: 80;
+  background: rgb(15 20 32 / 88%) !important;
+  backdrop-filter: blur(18px) !important;
+  border-bottom: 1px solid rgb(232 180 84 / 22%) !important;
+  color: #f3f1ec !important;
+  box-shadow: 0 10px 30px rgb(4 8 18 / 32%);
+}
+
+.dk-bar a,
+.dk-bar button {
+  border-radius: 999px !important;
+  transition: all 220ms cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+
+.dk-bar [aria-pressed="true"],
+.dk-bar .is-active {
+  background: #e8b454 !important;
+  color: #111622 !important;
+  border-color: #e8b454 !important;
+  font-weight: 700 !important;
+  box-shadow: 0 4px 14px rgb(232 180 84 / 30%);
+}
+
+/* 2. Bespoke Cinematic Stage Banner */
+.demo-stage-banner {
+  position: relative;
+  overflow: hidden;
+  min-height: clamp(14.5rem, 26vw, 21.5rem);
+  display: flex;
+  align-items: flex-end;
+  padding: clamp(1.6rem, 3.6vw, 2.85rem) clamp(1.25rem, 4vw, 3rem);
+  background: #0f1420;
+  border-bottom: 1px solid rgb(232 180 84 / 22%);
+  isolation: isolate;
+}
+
+.demo-stage-media {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  overflow: hidden;
+}
+
+.demo-stage-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transform: scale(1.04);
+  filter: saturate(1.06) contrast(1.04);
+}
+
+.demo-stage-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(44rem 26rem at 82% 20%, rgb(232 180 84 / 16%), transparent 60%),
+    linear-gradient(180deg, rgb(15 20 32 / 18%) 0%, rgb(15 20 32 / 60%) 56%, rgb(15 20 32 / 94%) 100%),
+    linear-gradient(90deg, rgb(15 20 32 / 76%) 0%, rgb(15 20 32 / 24%) 58%, rgb(15 20 32 / 48%) 100%);
+}
+
+.demo-stage-inner {
+  width: 100%;
+  max-width: 76rem;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1.35rem;
+  color: #f3f1ec;
+}
+
+.demo-stage-brand-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.15rem;
+}
+
+.demo-stage-emblem {
+  flex: none;
+  width: 60px;
+  height: 60px;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  background: rgb(19 25 38 / 72%);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgb(232 180 84 / 38%);
+  box-shadow: 0 12px 28px rgb(4 8 18 / 45%);
+}
+
+.demo-stage-emblem img {
+  width: 36px;
+  height: 36px;
+  display: block;
+}
+
+.demo-stage-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--mono, "IBM Plex Mono", monospace);
+  font-size: 0.74rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #f3c874;
+  margin: 0 0 0.4rem;
+}
+
+.demo-stage-kicker::before {
+  content: "";
+  width: 1.4rem;
+  height: 1px;
+  background: #f3c874;
+}
+
+.demo-stage-title {
+  font-family: "Cormorant Garamond", "Noto Serif TC", Georgia, serif;
+  font-size: clamp(1.6rem, 3.1vw, 2.45rem);
+  line-height: 1.2;
+  font-weight: 700;
+  margin: 0 0 0.4rem;
+  color: #ffffff;
+}
+
+.demo-stage-sub {
+  margin: 0;
+  max-width: 40em;
+  font-size: 0.94rem;
+  line-height: 1.7;
+  color: #d6deea;
+}
+
+.demo-stage-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 0.92rem;
+  border-radius: 999px;
+  background: rgb(15 20 32 / 74%);
+  border: 1px solid rgb(232 180 84 / 45%);
+  backdrop-filter: blur(10px);
+  font-family: var(--mono, "IBM Plex Mono", monospace);
+  font-size: 0.74rem;
+  color: #f5cc7d;
+  white-space: nowrap;
+}
+
+.demo-stage-pill::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #e8b454;
+  box-shadow: 0 0 10px rgb(232 180 84 / 80%);
+}
+
+/* 3. Studio & Shop Bespoke Living Hero Frames */
+.studio-hero-photo,
+.shop-hero-photo {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  box-shadow: 0 26px 60px rgb(15 20 32 / 24%);
+  border: 1px solid rgb(255 255 255 / 18%);
+}
+
+.studio-hero-photo img,
+.shop-hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.studio-hero-photo-caption {
+  position: absolute;
+  left: 1rem;
+  right: 1rem;
+  bottom: 1rem;
+  padding: 0.6rem 0.95rem;
+  border-radius: 12px;
+  background: rgb(19 25 38 / 76%);
+  backdrop-filter: blur(10px);
+  color: #f3f1ec;
+  font-size: 0.84rem;
+  border: 1px solid rgb(255 255 255 / 14%);
+}
+
+/* Fix typography & replace crude CSS-drawn work cards in onepager-studio with real photography */
+body[data-flavor="studio"] {
+  font-family: "IBM Plex Sans", "Noto Sans TC", "PingFang TC", sans-serif !important;
+  -webkit-font-smoothing: antialiased;
+}
+
+body[data-flavor="studio"] h1,
+body[data-flavor="studio"] h2,
+body[data-flavor="studio"] h3,
+body[data-flavor="studio"] .studio-logo {
+  font-family: "Noto Serif TC", "Cormorant Garamond", Georgia, serif !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.01em !important;
+}
+
+body[data-flavor="studio"] .studio-work-visual {
+  position: relative !important;
+  display: block !important;
+  width: 100% !important;
+  aspect-ratio: 4 / 3 !important;
+  height: auto !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  border-radius: 12px !important;
+  background: #e8e0d5 !important;
+  border: 1px solid rgb(44 36 29 / 10%) !important;
+}
+
+body[data-flavor="studio"] .studio-work-visual::before,
+body[data-flavor="studio"] .studio-work-visual::after {
+  display: none !important;
+  content: none !important;
+}
+
+body[data-flavor="studio"] .studio-work-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 650ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body[data-flavor="studio"] .studio-work button:hover .studio-work-visual img {
+  transform: scale(1.05);
+}
+
+/* 4. 8 Signature Theme World Elevations (Cards, Buttons, Inputs, Depth) */
+
+/* (A) Editorial Warm Light Demos: Studio, Booking, Shop, Sheets, Notify */
+body[data-flavor="studio"],
+body[data-flavor="booking"],
+body[data-flavor="shop"],
+body[data-flavor="sheets"],
+body[data-flavor="notify"] {
+  --dk-surface: #ffffff;
+  --dk-border: rgb(22 28 38 / 11%);
+  --dk-shadow: 0 14px 36px rgb(22 28 38 / 7%);
+  font-family: "IBM Plex Sans", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+}
+
+body[data-flavor="studio"] h1,
+body[data-flavor="studio"] h2,
+body[data-flavor="booking"] h1,
+body[data-flavor="booking"] h2,
+body[data-flavor="shop"] h1,
+body[data-flavor="shop"] h2,
+body[data-flavor="sheets"] h1,
+body[data-flavor="sheets"] h2,
+body[data-flavor="notify"] h1,
+body[data-flavor="notify"] h2 {
+  font-family: "Cormorant Garamond", "Noto Serif TC", Georgia, serif;
+}
+
+/* Real Photography Frames for Shop Checkout (.shop-thumb) & Sheets Kiln (.menu-mark) */
+.shop-thumb,
+.shop-thumb-lg {
+  position: relative !important;
+  overflow: hidden !important;
+  background: #ebe6de !important;
+  padding: 0 !important;
+  border-radius: 12px 12px 0 0;
+}
+
+.shop-thumb::before,
+.shop-thumb::after,
+.shop-thumb-lg::before,
+.shop-thumb-lg::after,
+.menu-mark::before,
+.menu-mark::after {
+  display: none !important;
+  content: none !important;
+}
+
+.shop-thumb img,
+.shop-thumb-lg img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 520ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.shop-card:hover .shop-thumb img {
+  transform: scale(1.06);
+}
+
+.shop-thumb-lg {
+  height: 220px !important;
+  border-radius: 14px !important;
+  margin-bottom: 1rem;
+}
+
+.menu-mark {
+  position: relative !important;
+  overflow: hidden !important;
+  width: 52px !important;
+  height: 52px !important;
+  min-width: 52px !important;
+  border-radius: 10px !important;
+  background: #e9e3da !important;
+  border: 1px solid rgb(22 28 38 / 10%) !important;
+  flex-shrink: 0;
+}
+
+.menu-card {
+  gap: 0.75rem !important;
+  align-items: center !important;
+}
+
+.menu-mark img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.menu-card:hover .menu-mark img {
+  transform: scale(1.08);
+}
+
+/* Booking & Notify Editorial Refinements */
+body[data-flavor="booking"] .session-card,
+body[data-flavor="notify"] .notify-panel,
+body[data-flavor="sheets"] .menu-card {
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 240ms cubic-bezier(0.22, 1, 0.36, 1), border-color 200ms ease;
+}
+
+body[data-flavor="sheets"] .menu-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgb(22 28 38 / 8%);
+}
+
+body[data-flavor="studio"] .studio-card,
+body[data-flavor="booking"] .booking-card,
+body[data-flavor="booking"] .session-card,
+body[data-flavor="shop"] .shop-card,
+body[data-flavor="sheets"] .sheets-card,
+body[data-flavor="notify"] .notify-card,
+.dk-card {
+  border-radius: 16px !important;
+  box-shadow: var(--dk-shadow, 0 14px 36px rgb(4 8 18 / 18%)) !important;
+  transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 280ms cubic-bezier(0.22, 1, 0.36, 1), border-color 220ms ease !important;
+}
+
+body[data-flavor="studio"] .studio-card:hover,
+body[data-flavor="booking"] .session-card:hover,
+body[data-flavor="shop"] .shop-card:hover,
+.dk-card:hover {
+  transform: translateY(-3px);
+}
+
+/* (B) Deep Engineering Labs & Bot Console (Dark Telemetry Obsidian) */
+body[data-flavor="orbit"],
+body[data-flavor="payment"],
+body[data-flavor="erp"],
+body[data-flavor="bot"] {
+  --bg: #0f1420;
+  --bg-0: #0f1420;
+  --bg-1: #161e30;
+  --bg-2: #1d273e;
+  --bg-elev: #161e30;
+  --line: rgb(255 255 255 / 11%);
+  --text: #f3f1ec;
+  --muted: #a6b4c8;
+  --accent: #e8b454;
+  font-family: "IBM Plex Sans", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  background:
+    radial-gradient(56rem 34rem at 90% 0%, rgb(56 189 248 / 10%), transparent 60%),
+    radial-gradient(48rem 32rem at 10% 40%, rgb(232 180 84 / 8%), transparent 60%),
+    #0f1420 !important;
+  color: #f3f1ec !important;
+}
+
+body[data-flavor="orbit"] h1,
+body[data-flavor="orbit"] h2,
+body[data-flavor="payment"] h1,
+body[data-flavor="payment"] h2,
+body[data-flavor="erp"] h1,
+body[data-flavor="erp"] h2,
+body[data-flavor="bot"] h1,
+body[data-flavor="bot"] h2 {
+  font-family: "Cormorant Garamond", "Noto Serif TC", Georgia, serif;
+}
+
+body[data-flavor="orbit"] .pay-intro,
+body[data-flavor="orbit"] .erp-intro,
+body[data-flavor="orbit"] .pay-card,
+body[data-flavor="orbit"] .erp-card,
+body[data-flavor="payment"] .pay-card,
+body[data-flavor="erp"] .erp-card,
+body[data-flavor="bot"] .bot-panel,
+body[data-flavor="bot"] .dc-shell {
+  background: rgb(22 30 48 / 88%) !important;
+  border: 1px solid rgb(255 255 255 / 12%) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 18px 44px rgb(4 8 18 / 38%) !important;
+  backdrop-filter: blur(12px);
+}
+
+/* 5. Finish Toast Polish */
+.dk-finish {
+  border-radius: 16px !important;
+  background: rgb(19 25 38 / 94%) !important;
+  border: 1px solid rgb(232 180 84 / 45%) !important;
+  color: #f3f1ec !important;
+  box-shadow: 0 24px 56px rgb(4 8 18 / 55%) !important;
+  backdrop-filter: blur(16px);
+}
+
+.dk-finish a {
+  color: #f5cc7d !important;
+}
+
+/* 6. Living Ken Burns + Beacon Pulse (Reduced Motion Safe) */
+@keyframes demoStageDrift {
+  0% { transform: scale(1.03) translate3d(0, 0, 0); }
+  50% { transform: scale(1.1) translate3d(-1.4%, -1%, 0); }
+  100% { transform: scale(1.03) translate3d(0, 0, 0); }
+}
+
+@keyframes demoBeacon {
+  0%, 100% { box-shadow: 0 0 0 0 rgb(232 180 84 / 70%), 0 0 10px rgb(232 180 84 / 80%); }
+  60% { box-shadow: 0 0 0 8px rgb(232 180 84 / 0%), 0 0 14px rgb(232 180 84 / 90%); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .demo-stage-media img,
+  .studio-hero-photo img,
+  .shop-hero-photo img {
+    animation: demoStageDrift 22s ease-in-out infinite;
+    will-change: transform;
+  }
+  .demo-stage-pill::before {
+    animation: demoBeacon 2.6s ease-out infinite;
+  }
+}
+
+@media (max-width: 720px) {
+  .demo-stage-brand-row {
+    flex-direction: column;
+    gap: 0.85rem;
+  }
+  .demo-stage-emblem {
+    width: 48px;
+    height: 48px;
+  }
+  .demo-stage-emblem img {
+    width: 28px;
+    height: 28px;
+  }
+}

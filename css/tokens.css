@@ -1,37 +1,41 @@
-/* Nero Portfolio v4 — Orbit Hero / cold precise. Source: Q12=3 Q13=A */
+/* Nero Portfolio — Deep Architectural Indigo-Slate (Continuous Editorial Atelier)
+   Lifts the old pitch-black #06080d into a breathable, atmospheric slate palette
+   with zero dark/light jumping across all 12 main-site pages. */
 :root {
-  --bg-0: #06080d;
-  --bg-1: #0c121c;
-  --bg-2: #141c2a;
+  --bg-0: #131926;
+  --bg-1: #1a2234;
+  --bg-2: #212b40;
   --bg: var(--bg-0);
   --bg-elev: var(--bg-1);
   --bg-soft: var(--bg-2);
-  --line: #243044;
-  --line-strong: #31425a;
-  --text: #e8eef7;
+  --line: rgb(255 255 255 / 11%);
+  --line-strong: rgb(232 180 84 / 34%);
+  --text: #f3f1ec;
   --ink: var(--text);
-  --muted: #8b9bb0;
-  --accent: #5ee7ff;
-  --accent-hover: #8af3ff;
-  --accent-ink: #041018;
-  --accent-soft: rgb(94 231 255 / 12%);
-  --silver: #c5d0de;
-  --warn: #e0b35a;
-  --danger: #ff8a7a;
-  --glow: rgb(94 231 255 / 28%);
-  --gradient-cta: linear-gradient(120deg, #7af0ff 0%, #2bb8d6 100%);
-  --radius: 10px;
-  --max: 76rem;
-  --read: 40em;
+  --muted: #aab6ca;
+  --silver: #d2dbe8;
+  --accent: #e8b454;
+  --accent-hover: #f5cc7d;
+  --accent-ink: #111622;
+  --accent-soft: rgb(232 180 84 / 13%);
+  --mark-ink: #e8b454;
+  --warn: #e8b454;
+  --danger: #f06a5f;
+  --glow: rgb(232 180 84 / 24%);
+  --gradient-cta: linear-gradient(135deg, #e8b454 0%, #f5cc7d 100%);
+  --radius: 14px;
+  --max: 78rem;
+  --read: 38em;
   --font: "IBM Plex Sans", "Noto Sans TC", "PingFang TC", sans-serif;
+  --font-display: "Cormorant Garamond", "Noto Serif TC", Georgia, serif;
   --mono: "IBM Plex Mono", ui-monospace, monospace;
-  --shadow: 0 18px 48px #00000080;
+  --shadow: 0 22px 54px rgb(5 9 18 / 42%);
   --flavor-accent: var(--accent);
   --flavor-accent-ink: var(--accent-ink);
-  --flavor-glow: rgb(94 231 255 / 22%);
-  --flavor-surface: rgb(94 231 255 / 6%);
-  --motion-fast: 160ms;
-  --motion-base: 200ms;
-  --motion-slow: 280ms;
+  --flavor-glow: rgb(232 180 84 / 24%);
+  --flavor-surface: rgb(232 180 84 / 10%);
+  --motion-fast: 200ms;
+  --motion-base: 300ms;
+  --motion-slow: 500ms;
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
 }
